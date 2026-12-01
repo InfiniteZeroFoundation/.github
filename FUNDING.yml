@@ -1,1 +1,7 @@
+# Shown as the "Sponsor" button on every InfiniteZero repository that has no
+# FUNDING.yml of its own. GitHub reads at most 4 custom URLs.
+#
+# To add once they exist:
+#   github: [InfiniteZeroFoundation]    # after GitHub Sponsors is approved for the org
+#   open_collective: infinitezero       # after a fiscal host (e.g. Open Source Collective) accepts the project
 custom: ["https://giveth.io/project/infinitezero-network"]
