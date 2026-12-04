@@ -11,15 +11,14 @@
 
 <p align="center">
 
-🌐 [English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
+🌐 [English](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundating/.github/blob/main/profile/README.zh.md)
 
 </p>
 
-> The internet gave everyone a voice.\
-> Open source gave everyone a tool.\
-> Yet AI learns from only a fraction of the world's data.
->
-> **InfiniteZero lets AI learn from the rest — where it lives, for everyone.**
+> The internet connected everyone.\
+> Open source let everyone build.\
+> **InfiniteZero lets everyone teach.**
+
 <div align="center">
 
 ### 🧪 [Try the DevNet](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md) · 🛠 [Contribute](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) · 💬 [Join the chat](https://t.me/+h46VS3AnO384ZGI8)
@@ -56,6 +55,18 @@ We're building edge infrastructure that unlocks data where it lives. No intermed
 
 ---
 
+## 🌌 A Hypothesis About Open AGI
+
+Most AGI research assumes the path runs through bigger models, more compute, and more centralised data. They may be right.
+
+But there's another hypothesis worth taking seriously: that intelligence which reflects all of humanity probably needs to come from all of humanity. Not just the data that's easy to collect, or the populations that happen to be online in the right way.
+
+InfiniteZero is built to test that hypothesis. It's not a claim. It's an architecture — one that makes it possible for the collective to contribute to what gets built, on hardware the world actually has, without handing control to anyone in the middle.
+
+Whether or not it leads to AGI, it makes AI more open. That's worth building either way.
+
+---
+
 ## ⚙️ How It Works
 
 You keep using the apps you already use — messaging, health tracking, farming tools, education platforms. Nothing changes about your day.
@@ -88,18 +99,7 @@ When AI is trained collectively, in the open, it stops being a product and start
 
 *This is what AI looks like when it's built* for *humanity rather than* about *it.*
 
-
 ---
-
-## 🧠 A Hypothesis About Open AGI
-
-Most AGI research assumes the path runs through bigger models, more compute, and more centralised data. They may be right.
-
-But there's another hypothesis worth taking seriously: that intelligence which reflects all of humanity probably needs to come from all of humanity. Not just the data that's easy to collect, or the populations that happen to be online in the right way.
-
-InfiniteZero is built to test that hypothesis. It's not a claim. It's an architecture — one that makes it possible for the collective to contribute to what gets built, on hardware the world actually has, without handing control to anyone in the middle.
-
-Whether or not it leads to AGI, it makes AI more open. That's worth building either way.
 
 ## 🔧 For Developers
 
