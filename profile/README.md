@@ -91,6 +91,16 @@ When AI is trained collectively, in the open, it stops being a product and start
 
 ---
 
+## 🧠 A Hypothesis About Open AGI
+
+Most AGI research assumes the path runs through bigger models, more compute, and more centralised data. They may be right.
+
+But there's another hypothesis worth taking seriously: that intelligence which reflects all of humanity probably needs to come from all of humanity. Not just the data that's easy to collect, or the populations that happen to be online in the right way.
+
+InfiniteZero is built to test that hypothesis. It's not a claim. It's an architecture — one that makes it possible for the collective to contribute to what gets built, on hardware the world actually has, without handing control to anyone in the middle.
+
+Whether or not it leads to AGI, it makes AI more open. That's worth building either way.
+
 ## 🔧 For Developers
 
 Apps are built the same way they always have been — but with InfiniteZero plugged in as a backend layer. Users opt in to contribute model updates. Raw data stays local. The goal is for apps to earn a share of network fees. The models improve for everyone.
