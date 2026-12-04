@@ -47,6 +47,14 @@ Today, access means trusting middlemen, signing contracts, and handing value to 
 
 So AI that could improve health, farming, and education stays starved.
 
+## InfiniteZero removes the bottleneck.
+
+We're building edge infrastructure that unlocks data where it lives. No intermediaries. No gatekeepers. Trainers get data. Applications deliver. AI is open source by default — not ideology, architecture.
+
+**The model isn't the product. The data isn't the product. Utility is: applications that actually improve lives.**
+
+---
+
 ## 🌌 A Hypothesis About Open AGI
 
 Most AGI research assumes the path runs through bigger models, more compute, and more centralised data. They may be right.
@@ -56,14 +64,6 @@ But there's another hypothesis worth taking seriously: that intelligence which r
 InfiniteZero is built to test that hypothesis. It's not a claim. It's an architecture — one that makes it possible for the collective to contribute to what gets built, on hardware the world actually has, without handing control to anyone in the middle.
 
 Whether or not it leads to AGI, it makes AI more open. That's worth building either way.
-
----
-
-## InfiniteZero removes the bottleneck.
-
-We're building edge infrastructure that unlocks data where it lives. No intermediaries. No gatekeepers. Trainers get data. Applications deliver. AI is open source by default — not ideology, architecture.
-
-**The model isn't the product. The data isn't the product. Utility is: applications that actually improve lives.**
 
 ---
 
