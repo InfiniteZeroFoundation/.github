@@ -183,8 +183,9 @@ A small team of researchers, developers, and open-source contributors spanning 4
 | Award | Detail |
 |-------|--------|
 | 🎓 **University of Oxford** | Founded in Computer Science, Division of Human-Centered Computing — home to Sir Nigel Shadbolt and Emeritus Sir Tim Berners-Lee, inventor of the World Wide Web |
-| 🏅 **Edge City Grant** | Supported by Vitalik Buterin and co. via SHIFT Grants |
+| 🏅 **Edge City Grant** | Supported by the Edge City team via SHIFT Grants |
 | 🎓 **UC Berkeley RDI Summit** | Selected for Speaker Presentation at the Summit on Responsible Decentralized Intelligence |
+| 🔬 **Foresight Institute** | Selected for the AI Nodes Programme |
 | 🔬 **Decentralized Research Center** | Featured by the DRC, recently funded by the Ethereum Foundation |
 | 🏅 **Cosmos Institute — Grantee** | Early development grant, supported by Brendan McCord |
 
