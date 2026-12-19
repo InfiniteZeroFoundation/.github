@@ -6,15 +6,15 @@ federated learning coordinated by smart contracts on Ethereum.<br>
 <b><i>Bring AI to the data, not the data to AI.</i></b>
 </p>
 
-<div align="center">
+<p align="center">
+🧪 <a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Try the DevNet</a> · 🛠 <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Contribute</a> · 💬 <a href="https://t.me/+h46VS3AnO384ZGI8">Join the chat</a> · ❤️ <a href="https://giveth.io/project/infinitezero-network">Support</a>
+</p>
 
-### 🧪 [Try the DevNet](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md) · 🛠 [Contribute](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) · 💬 [Join the chat](https://t.me/+h46VS3AnO384ZGI8) · ❤️ [Support](https://giveth.io/project/infinitezero-network)
-
-![Ethereum](https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white)
-![License](https://img.shields.io/badge/License-Apache--2.0-blue?style=flat)
-![Oxford](https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat)
-
-</div>
+<p align="center">
+<img alt="Built on Ethereum" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
+<img alt="License: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
+<img alt="Founded at University of Oxford" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
+</p>
 
 > The internet connected everyone.\
 > Open source let everyone build.\
