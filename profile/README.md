@@ -1,4 +1,4 @@
-# InfiniteZero Network
+# InfiniteZero
 
 <p align="center">
 An open protocol for training shared AI models on data where it lives:<br>
