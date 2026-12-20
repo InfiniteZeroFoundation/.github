@@ -40,10 +40,13 @@
 
 ## Where we are today
 
+> **Our first DevNet 2.0 round is under way.** In December 2026, nine aggregators, nine auditors and nine clients, running on contributors' own machines including a Raspberry Pi 5, began training a shared model together. Early local models scored 92 to 95%.
+
 - **DevNet 1.0 is live** on the Optimism Sepolia test network, with test tokens only. Expect bugs and resets.
-- **DevNet 2.0 is being tested live.** Our first candidate run began in December 2026, with nine aggregators, nine auditors and nine clients on participants' own machines, including a Raspberry Pi 5.
 - **Privacy is still in progress.** Model updates are public today; encryption and differential privacy are being designed in the open.
 - **Next:** an invite-only cohort, then a public testnet, then mainnet.
+
+**Join the first cohort.** Once DevNet 2.0 launches, we'll invite about ten validators to run the network with us. Want one of the places? [Tell us in the cohort issue](https://github.com/InfiniteZeroFoundation/DevNet/issues/423).
 
 ## Get started
 
