@@ -1,96 +1,89 @@
-# Decentralized Intelligence Network (DIN)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
+  <img alt="InfiniteZero：データをAIへ運ぶのではなく、AIをデータのもとへ。Ethereum上のスマートコントラクトで調整される、連合学習のためのオープンなプロトコル。" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+</picture>
+<sub>このページは<a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">英語版</a>からAIの支援を受けて翻訳されました。ネイティブスピーカーによる修正を歓迎します。</sub>
 
-**Decentralized Intelligence Network (DIN)**は、**プライバシー保護型で分散化されたインフラストラクチャ**で、個人に**自分のデータの完全な所有権と管理権**を提供しながら、**倫理的でスケーラブルなAI開発**を可能にします。中央集権型のシステムとは異なり、DINは**データがユーザーのデバイス（スマートフォン、ラップトップ、タブレット）から出ることなく**、**個人情報を利益として抽出する仲介者を排除**します。
+<p align="center">
+<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">DevNetを試す</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">貢献する</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">チャットに参加</a> · <a href="https://giveth.io/project/infinitezero-network">支援する</a></b>
+</p>
 
-DINは、**安全で主権的なデータ保存**、**相互運用可能なAIパイプライン**、および**分散型インセンティブ**のための**基本的なアーキテクチャ**を提供し、研究者、開発者、および組織が**プライバシーを損なうことなくAIツールを構築できる**ようにします。その**モジュール設計**により、**さまざまな分野で適用可能**です。
+<p align="center">
+<img alt="Ethereum上に構築" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
+<img alt="ライセンス：Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
+<img alt="オックスフォード大学で創設" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
+<img alt="4大陸のコントリビューターが構築" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
+</p>
 
-要するに、DINは**最先端のAI研究と現実世界のアプリケーションの橋渡し**をしながら、**データ所有権、プライバシー、倫理的なAI、および公共の利益のインフラ**を最優先にします。
+> インターネットは情報を共有した。\
+> オープンソースはコードを共有した。\
+> **InfiniteZeroはデータではなく、学習を共有する。**
 
----
+<details>
+<summary>他の言語で読む</summary>
 
-## **Sovereign Data & AI Developmentを力強くサポート**
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
 
-DINは、分散型データエコシステムと自己主権型IDネットワークをサポートしており、データ所有者とAI開発者が信頼を必要としない協力を行うことを容易にします。それにより、以下を実現します：
+</details>
 
-- **データ所有者とAI開発者向け**：プライバシーを守りながら安全にデータを収益化します。生データを共有する代わりに、参加者は暗号化されたモデルアップデートを交換することで、データ主権とプライバシーの両方を保護します。
-- **分散型インフラ**：ネットワークは分散型バリデーターシステムによって保護されているため、中央サーバーや第三者仲介者に依存することはありません。これにより、エコシステム全体の信頼性とセキュリティが確保されます。
+## 仕組み
 
-**近年、大規模なGPUベースのモデルに注目が集まっていますが、小規模で効率的なモデルを優先することは経済的にも研究的にも理にかなっています。ムーアの法則と基本的な経済学は、少ないもので多くを成し遂げ、より大きなスケールと低コストでより良い成果を得られることを示唆しています。DINは、中央集権的なコンピュータに依存することなく、効率的でスケーラブルなAIインフラが発展する未来をサポートします。**
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
+  <img alt="トレーニングラウンドの流れ：モデルオーナーがラウンドを開始し、クライアントが自分のデータで学習してモデル更新を送信し、監査者が各更新を採点し、集約者が承認された更新を共有モデルに統合します。共有モデルは次のラウンドのためにクライアントへ戻ります。Ethereum上のスマートコントラクトがステークを保持し、各ラウンドを記録します。" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+</picture>
+</p>
 
----
+- **学習はデータのある場所で行われます。** デバイスから出るのはモデル更新だけで、生データが出ることはありません。
+- **結果を左右する単一の門番はいません。** ステークしたバリデーターがすべての更新を検証・統合し、不正をしたバリデーターはステークを失う可能性があります。
+- **公開された記録。** コードと各ラウンドのオンチェーン記録は、誰でも見ることができます。
 
-## **インクルーシブなデータ経済**
+## 現在の状況
 
-ブロックチェーン技術は、社会的および経済的なシステムを再構築する新しい可能性を開きました。仲介者を排除することで、よりインクルーシブで協力的なモデルを実現しました。DINはこれらの革新を活用し、データエコシステム内で個人を力強く支援し、価値が中央集権的な組織に搾取されるのではなく、貢献者に還元されるようにします。
+> **最初のDevNet 2.0ラウンドが進行中です。** 2026年12月、Raspberry Pi 5を含むコントリビューター自身のマシンで動く9つの集約者、9つの監査者、9つのクライアントが、共有モデルの共同学習を開始しました。初期のローカルモデルのスコアは92〜95%でした。
 
-特に、**分散型ネットワークアーキテクチャ**によってこれが可能になります。ネットワークはバリデーターによって保護され、Sybil攻撃に対して強固です。この構造により、単一のエンティティがネットワークの過半数（>50％）を支配しない限り、システムを支配したり操作したりすることはできません。これにより、**セキュリティ、公正性、信頼**が確保されます。
+- **DevNet 1.0は稼働中です**（Optimism Sepoliaテストネットワーク上、テストトークンのみ）。バグやリセットが起こり得ます。
+- **プライバシー保護はまだ開発中です。** 現在、モデル更新は公開されています。暗号化と差分プライバシーはオープンな形で設計が進められています。
+- **次のステップ：** 招待制のコホート、続いて公開テストネット、そしてメインネット。
 
-DINは**公共の利益**として機能し、**分散型の利益**に整合しています。そのアーキテクチャは、単一の当事者や企業に利益をもたらすことを目的としていませんが、集合体にサービスを提供し、透明性、インクルーシブさ、中央集権に対する耐性のある価値創造と分配のインフラを提供します。
+**最初のコホートに参加しませんか。** DevNet 2.0の開始時に、ネットワークを一緒に運営するバリデーターを約10名招待します。参加を希望される方は、[コホートのissueでお知らせください](https://github.com/InfiniteZeroFoundation/DevNet/issues/423)。
 
-伝統的なデータ経済では、富は集中し、貢献者が適切な報酬を得られないことが多いです。DINは、データ所有者がステーブルコインで報酬を得、AI駆動の洞察が商品やサービスに再投資され、エコシステム全体で価値を創出する**インクルーシブで循環的な経済**を実現します。
+## はじめに
 
----
+<table>
+<tr>
+<td width="33%" valign="top"><b>使う</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">ノードを動かす</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">モデルを学習させる</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">アプリを接続する</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">コミュニティを連れてくる</a></td>
+<td width="33%" valign="top"><b>学ぶ</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/White-Paper">ホワイトペーパー</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">ドキュメント</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">ロードマップ</a></td>
+<td width="33%" valign="top"><b>参加する</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">初心者向けissue</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">コントリビューションガイド</a><br>
+<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">ディスカッション</a><br>
+<a href="https://giveth.io/project/infinitezero-network">Givethで支援する</a></td>
+</tr>
+</table>
 
-## 🛠️ **安定したインフラとステーブルコイン取引**
+<p>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="コントリビューター" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="初心者向けissue" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="最新のコミット" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
+</p>
 
-私たちの分散型ネットワークは、**Proof of Stake**メカニズムを使用して保護されており、バリデーターは**ネイティブトークン**をステークしてネットワークの信頼性と完全性を維持します。このトークンは投機的な資産として設計されているわけではなく、インフラの基本的な運営をサポートするためのユーティリティです。
+## つくっている人たち
 
-**ピアツーピア（P2P）交換**（データ所有者とAIモデル開発者の間など）において、ネットワークは**ステーブルコイン**の使用をサポートしています。これらの通貨はエコシステムにネイティブではなく、予測可能な価値を提供し、参加者にとってボラティリティを低減します。
+4つの大陸にまたがる研究者と開発者のオープンなコミュニティです。InfiniteZeroはオックスフォード大学のHuman-Centred Computing（人間中心コンピューティング）グループで始まり、今ではその枠を大きく超えて広がっています。
 
-このアーキテクチャにより、開発者は**データを直接収益化**できるアプリケーションを構築できます。Web3ネイティブトークンを管理したり、ユーザーをブロックチェーンの複雑さに晒したりすることなく、より簡単に収益化を行うことができます。アプリケーションビルダーは、**ネットワーク手数料**から収益を得ることができ、その手数料は自動的にアプリケーション層に戻されます。これにより、エコシステムの成長と持続可能なインセンティブの調整が実現します。
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="DevNetのコントリビューター" />
+</a>
 
-インフラ運営（ネイティブトークンのステーキングによって保護される）と経済活動（ステーブルコインによって駆動される）を分離することで、ネットワークは**技術的な堅牢性、財務的な安定性、開発者に優しい収益化**を保証し、現実のAI駆動の分散型アプリケーションを支えるために不可欠な要素となります。
+**支援：** Edge City (SHIFT Grants) および Cosmos Institute。また、UC Berkeley RDI Summit と Decentralized Research Center で紹介されました。ありがとうございます。
 
----
-
-## **DINの主な特徴**
-
-- **自己主権的データ所有**  
-  データを制御し、所有し、分散型インフラ内でAIモデルを安全にトレーニングできます。中央の権限はデータを監視したり制御したりしません。
-
-- **フェデレーテッドラーニングによる分散型AIトレーニング**  
-  AIモデルをトレーニングする際、暗号化された更新のみが共有され、プライバシーが保護されます。これにより、分散型の参加者間での協力が可能になります。
-
-- **高頻度の信頼不要なインセンティブ**  
-  中間業者がカットすることなく、ネットワークへの参加によってステーブルコインの報酬を得られます。信頼不要な取引により、すべての貢献者が公平に報酬を得ます。
-
----
-
-## **進捗と認識**
-
-DINはすでに多くの進展を遂げており、私たちの仕事の質と潜在能力を示しています。
-
-- **Cosmos Institute**（オックスフォード）から**5,000ドルのマイクログラント**を受け取り、初期開発とチーム形成に重要な支援を受けました。Cosmos Instituteの詳細はこちら：[https://cosmos-institute.org/](https://cosmos-institute.org/)。
-- **責任ある分散型知能サミット（RDI）バークレー**でプレゼンテーションに選ばれ、100を超える応募者の中で際立っていました。私たちのプレゼンテーションはオックスフォード大学のコンピュータサイエンス部門によっても強調されました：[LinkedIn Post](https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)。
-- **Decentralized Research Center (DRC)**（Ethereum Foundationから2025年第1四半期に資金提供を受けた）により、私たちの分散化とAIに関する貢献が認められました。[LinkedIn Post](https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)。
-
-これらのマイルストーンは、研究の卓越性とコミュニティとの協力に基づく分散型AIエコシステムの構築に対する私たちのコミットメントを強化しています。
-
----
-
-## **Foundation & Governance**
-
-**DIN Foundation**は、このプロトコルの成長と進化を担う非営利団体です。Ethereumのように、ネットワークには中央の権限がなく、管理するエンティティは存在しません。プロトコルはグローバルなコミュニティによって維持され、分散型のバリデーターネットワークによって保護されています。これにより、現在と未来において、エコシステムは弾力性があり自律的に持続可能であることが保証されます。
-
----
-
-## **White Paperを探る**
-
-私たちのビジョンと技術的詳細を含むDINのホワイトペーパーを探ることができます：
-
-[DIN White Paper](https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf)
-
----
-
-## **参加する**
-
-分散型AIと自己主権型データ経済の未来を共に築きましょう。開発者、研究者、エンスージアストの皆さんの貢献が必要です。
-
-- **貢献する**：プロトコルの開発と改善に参加 – 貢献ガイドラインをご覧ください。  
-- **関わる**：プロジェクトの詳細については公式サイトをご覧ください。  
-- **協力する**：[abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com)までご連絡ください。  
-
----
-
-© 2025 Decentralized Intelligence Network (DIN)  
-*AIの分散化、自己主権データの実現、そして信頼を持つ革新の促進*
+<sub>InfiniteZeroは以前DINという名前でした。この名前は今もコードに残っています。連絡先：[abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

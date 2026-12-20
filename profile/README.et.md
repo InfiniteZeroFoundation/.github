@@ -1,99 +1,89 @@
-# **Detsentraliseeritud Tehisintellekti Võrk (DIN)**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
+  <img alt="InfiniteZero: vii tehisintellekt andmete juurde, mitte andmed tehisintellekti juurde. Avatud föderatiivse õppe protokoll, mida koordineerivad Ethereumi nutilepingud." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+</picture>
+<sub>See leht on tõlgitud <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">ingliskeelsest versioonist</a> tehisintellekti abil. Emakeelsete kõnelejate parandused on teretulnud.</sub>
 
-**Detsentraliseeritud Tehisintellekti Võrk (DIN)** on **privaatsust kaitsev, detsentraliseeritud infrastruktuur**, mis on loodud andma üksikisikutele **täieliku omandiõiguse ja kontrolli oma isikuandmete üle**, võimaldades samal ajal **eetilist ja skaleeritavat tehisintellekti arendamist**. Erinevalt tsentraliseeritud süsteemidest tagab DIN, et **andmed ei lahku kunagi kasutaja seadmest** (telefon, sülearvuti või tahvelarvuti) ja **eemaldab vahendajad**, kes teenivad kasumit isikuandmete põhjal.
+<p align="center">
+<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Proovi DevNet-võrku</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Panusta</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">Liitu vestlusega</a> · <a href="https://giveth.io/project/infinitezero-network">Toeta</a></b>
+</p>
 
-DIN pakub **alustavat infrastruktuuri** **turvaliseks, suveräänseks andmete salvestamiseks**, **ülalpeetavate tehisintellekti voogude** ja **detsentraliseeritud stiimulite** loomiseks, võimaldades teadlastel, arendajatel ja organisatsioonidel **ehitada tehisintellekti tööriistu, ilma et isikuandmed oleksid ohus**. Selle **modulaarne disain** muudab selle **rakendatavaks erinevates valdkondades**.
+<p align="center">
+<img alt="Ehitatud Ethereumile" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
+<img alt="Litsents: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
+<img alt="Asutatud: University of Oxford" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
+<img alt="Ehitavad panustajad neljalt mandrilt" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
+</p>
 
-Kokkuvõttes **ühendab DIN** tipptehnoloogia teadusuuringud ja reaalsed rakendused, andes prioriteedi **andmete omandiõigusele, privaatsusele, eetilisele tehisintellektile ja avaliku heaolu infrastruktuurile**.
+> Internet jagas teavet.\
+> Avatud lähtekood jagas koodi.\
+> **InfiniteZero jagab õppimist, mitte andmeid.**
 
----
+<details>
+<summary>Loe teistes keeltes</summary>
 
-## **Suveräänse Andmete ja Tehisintellekti Arendamine**
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
 
-DIN toetab detsentraliseeritud andmeökosüsteeme ja isejuhtivaid identiteedi võrgustikke, muutes andmete omanikele ja tehisintellekti arendajatele usaldusväärse koostöö lihtsamaks. See võimaldab:
+</details>
 
-- **Andmete omanikele ja tehisintellekti arendajatele:** Turvalist andmete rahaks tegemist, samal ajal privaatsust säilitades. Selle asemel, et jagada toorandmeid, vahetavad osalejad krüpteeritud mudeli uuendusi, tagades, et nii andmete suveräänsus kui ka privaatsus on kaitstud.
-- **Detsentraliseeritud infrastruktuur:** Võrk on kaitstud detsentraliseeritud valideerimissüsteemiga, mis tähendab, et ei ole sõltuvust tsentraliseeritud serveritest ega kolmandatest osapooltest. See tagab usaldusväärsuse ja turvalisuse kogu ökosüsteemis.
+## Kuidas see toimib
 
-**Enne hiljutisi suundi, mis keskenduvad suurte GPU-põhistele mudelitele, on alati olnud majanduslikult ja teaduslikult mõistlik eelistada väiksemaid, tõhusamaid mudeleid. Moore'i seadus ja põhitõed näitavad, et rohkem tegemine vähemaga — suuremas mastaabis ja madalamate kuludega — toob paremaid tulemusi. DIN on loodud selleks, et toetada tulevikku, kus skaleeritav ja tõhus tehisintellekti infrastruktuur õitseb, ilma et oleks sõltuvuses tsentraliseeritud arvutusvõimsusest.**
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
+  <img alt="Kuidas treeningvoor toimib: mudeli omanik avab vooru, kliendid treenivad oma andmetel ja saadavad mudeli uuendusi, audiitorid hindavad iga uuendust, agregaatorid ühendavad heakskiidetud uuendused ühiseks mudeliks, mis läheb järgmiseks vooruks klientidele tagasi. Ethereumi nutilepingud hoiavad panuseid ja salvestavad iga vooru." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+</picture>
+</p>
 
----
+- **Treenimine toimub seal, kus andmed asuvad.** Seadmest lahkuvad ainult mudeli uuendused, toorandmed mitte kunagi.
+- **Tulemustel pole üht väravavahti.** Panuse teinud valideerijad kontrollivad ja ühendavad iga uuenduse ning petvad valideerijad võivad oma panuse kaotada.
+- **Avalik kirje.** Kood ja iga vooru plokiahelasse salvestatud kirje on kõigile avatud.
 
-## **Kaasavad Andmeökonoomiad**
+## Kus me täna oleme
 
-Blockchain-tehnoloogia on avanud uusi võimalusi sotsiaalsete ja majanduslike süsteemide ümberkujundamiseks. Eemaldades vahendajad, on see võimaldanud kaasavamaid, koostööl põhinevaid mudeleid. DIN kasutab neid uuendusi, et anda inimestele rohkem mõju andmeökosüsteemides, tagades, et väärtus naaseb osalejatele, mitte ei korjata tsentraliseeritud osapoolte poolt.
+> **Meie esimene DevNet 2.0 voor on käimas.** 2026. aasta detsembris alustasid üheksa agregaatorit, üheksa audiitorit ja üheksa klienti, mis töötavad panustajate endi masinatel, sealhulgas Raspberry Pi 5-l, koos ühise mudeli treenimist. Esimesed kohalikud mudelid saavutasid tulemuse 92 kuni 95%.
 
-Kriitiliselt on see võimalik **detsentraliseeritud võrgu arhitektuuri** abil, mida kaitsevad valideerijad ja kaitstakse Sybil-rünnakute eest. See struktuur tagab, et ükski üksik osapool ei saa süsteemi domineerida ega manipuleerida ilma, et kontrolliks üle 50% võrgust — säilitades **turvalisuse, õiglust ja usaldust**.
+- **DevNet 1.0 töötab** Optimism Sepolia testvõrgus, ainult testžetoonidega. Arvesta vigade ja lähtestamistega.
+- **Privaatsus on veel töös.** Mudeli uuendused on praegu avalikud; krüpteerimist ja diferentsiaalset privaatsust kavandatakse avalikult.
+- **Edasi:** ainult kutsetega kohort, seejärel avalik testvõrk ja siis põhivõrk (mainnet).
 
-DIN toimib **avaliku heaolu** teenistuses, olles kooskõlas **detsentraliseeritud huvidega**. Selle arhitektuur ei ole mõeldud ühe osapoole või ettevõtte kasuks, vaid teenima kollektiivi — pakkudes infrastruktuuri väärtuse loomiseks ja jagamiseks, mis on läbipaistev, kaasav ja vastupidav keskitumise vastu.
+**Liitu esimese kohordiga.** Kui DevNet 2.0 käivitub, kutsume umbes kümme valideerijat koos meiega võrku käitama. Soovid üht kohtadest? [Anna sellest teada kohordi teemas (issue)](https://github.com/InfiniteZeroFoundation/DevNet/issues/423).
 
-Traditsioonilistes andmeökosüsteemides kipub varandus olema kontsentreeritud, jättes sageli osalejad õiglaselt tasustamata. DIN muudab seda, võimaldades **kaasavaid ja tsüklilisi ökosüsteeme**, kus andmete omanikud saavad tasu stablecoinide kaudu ja tehisintellekti loodud teadmised reinvesteeritakse kaupadesse ja teenustesse — luues väärtust kogu ökosüsteemis.
+## Alusta
 
----
+<table>
+<tr>
+<td width="33%" valign="top"><b>Kasuta</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Käivita sõlm</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">Treeni mudelit</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">Ühenda rakendus</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">Too kaasa kogukond</a></td>
+<td width="33%" valign="top"><b>Õpi tundma</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/White-Paper">Valge raamat (white paper)</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">Dokumentatsioon</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">Tegevuskava</a></td>
+<td width="33%" valign="top"><b>Liitu</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Ülesanded algajatele</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">Panustamise juhend</a><br>
+<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">Arutelud</a><br>
+<a href="https://giveth.io/project/infinitezero-network">Toeta Giveth-platvormil</a></td>
+</tr>
+</table>
 
-## 🛠️ **Stabiilne Infrastruktuur, Stablecoin Tehingud**
+<p>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="Panustajad" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="Ülesanded algajatele" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="Viimane muudatus" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
+</p>
 
-Meie detsentraliseeritud võrk on kaitstud **Proof of Stake** mehhanismiga, kus valideerijad panustavad **kohalikku tokenit** võrgu töökindluse ja terviklikkuse tagamiseks. See token ei ole mõeldud spekulatiivseks varaks, vaid tööriistaks, mis toetab infrastruktuuri põhitegevusi.
+## Kes seda ehitab
 
-**P2P (peer-to-peer) vahetused** — näiteks andmete omanike ja tehisintellekti mudelite koolitajate vahel — toetavad **stablecoinide** kasutamist. Need valuutad ei ole **kohalikud** ökosüsteemi tokenid, kuid nad on tuttavad, fiatiga seotud digitaalsed varad, mis pakuvad ennustatavat väärtust ja vähendavad osalejate jaoks volatiilsust.
+Avatud teadlaste ja arendajate kogukond neljal mandril. InfiniteZero sai alguse Oxfordi Ülikooli Human-Centred Computing (inimkeskse andmetöötluse) uurimisrühmas ja on sellest tänaseks kaugele välja kasvanud.
 
-See arhitektuur võimaldab arendajatel luua rakendusi, mis **rahastavad andmeid otse** — ilma, et neil peaks olema vaja hallata Web3-põhiseid tokeneid või tuua kasutajad kokku blokiahela keerukusega. Rakenduste arendajad saavad lihtsamalt teenida tulu, teenides osa **võrgutasudest**, mis tekivad teenuste kasutamisest. Need tasud tagastatakse automaatselt rakenduse tasemele, luues **win-win** dünaamikat, mis toetab nii ökosüsteemi kasvu kui ka säästlikku stiimulite kohandamist.
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="DevNeti panustajad" />
+</a>
 
-Eraldades infrastruktuuri operatsioonid (mida kaitseb kohaliku tokeni panustamine) majanduslikest tegevustest (mis juhitakse stablecoinide kaudu), tagab võrk **tehnilise töökindluse, majandusliku stabiilsuse ja arendajasõbraliku rahastamise** — kõik kriitilised tegurid reaalse maailma tehisintellekti-põhiste detsentraliseeritud rakenduste võimaldamiseks.
+**Toetavad** Edge City (SHIFT Grants) ja Cosmos Institute; projekti on tutvustanud UC Berkeley RDI Summit ja Decentralized Research Center. Aitäh.
 
----
-
-## **DIN-i Põhifunktsioonid**
-
-- **Isejuhtiv Andmete Omandamine**  
-  Kontrollige ja omage oma andmeid, võimaldades turvalist tehisintellekti koolitust detsentraliseeritud infrastruktuuris. Ei ole keskset ametivõimu, mis kontrolliks ega jälgiks teie andmeid.
-
-- **Detsentraliseeritud Tehisintellekti Koolitus Föderatiivse Õppimisega**  
-  Koolitage tehisintellekti mudeleid Föderatiivse Õppimise (FL) meetodiga, kus jagatakse ainult krüpteeritud uuendusi (mitte toorandmeid). See tagab privaatsuse ja hõlbustab koostööd detsentraliseeritud osalejate vahel.
-
-- **Kõrgsageduslikud Usaldusväärsed Stiimulid**  
-  Teenige stablecoinide preemiaid otse oma osalemise eest võrgus, ilma vahendajateta, kes võtavad oma osa. Usaldusväärsed tehingud tagavad kõigile osalejatele õiglaselt tasustatud panuse.
-
----
-
-## **Meie Edusammud ja Tunnustused**
-
-DIN on juba teinud olulisi edusamme, mis peegelduvad meie töö kvaliteedis ja potentsiaalis:
-
-- **5000 USD mikrograudid Cosmos Instituudilt** Oxfordist, mis andis olulist toetust meie algarendusele ja meeskonna loomisele. Lisainformatsioon Cosmos Instituudist: [https://cosmos-institute.org/](https://cosmos-institute.org/)
-- **Valitud esitamiseks Summit on Responsible Decentralized Intelligence (RDI) Berkeleys**, eristudes rohkem kui 100 kandidaadist. Meie esitus oli esile tõstetud ka Oxfordi arvutiteaduse osakonna poolt selle LinkedIn postituses:  
-  [https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-- Tunnustatud **Detsentraliseeritud Uuringute Keskuse (DRC)** poolt — mille rahastamine toimus 2025. aasta esimeses kvartalis Ethereumi Sihtasutuse poolt — meie töö eest detsentraliseerimise ja tehisintellekti valdkonnas. DRC tõi meie panuse esile järgmises LinkedIn postituses:  
-  [https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-
-Need verstapostid tugevdavad meie pühendumust detsentraliseeritud tehisintellekti ökosüsteemi ülesehitamisele, mis on juurdunud teadusuuringute tipptaseme ja kogukonna koostöös.
-
----
-
-## **Sihtasutus & Halduse Alus**
-
-**DIN Sihtasutus** on mittetulundusühing, mis on pühendunud protokolli kasvu ja arengu tagamisele. Nagu Ethereum, ei oma võrku ükski keskne ametivõim, vaid see on detsentraliseeritud kogukonna hallatav ja turvatud detsentraliseeritud valideerijate võrgu kaudu. See tagab, et ökosüsteem on vastupidav ja iseendale toetuv nüüd ja tulevikus.
-
----
-
-## **Tutvu White Paperiga**
-
-Sa saad tutvuda meie täieliku visiooniga ja tehniliste detailidega DIN White Paperis:
-
-[https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf](https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf)
-
----
-
-## **Liitu Meiega**
-
-Liitu meiega, et kujundada detsentraliseeritud tehisintellekti ja isejuhtivate andmeökosüsteemide tulevikku. Olgu sa arendaja, teadlane või entusiast, sinu panus võib teha vahet.
-
-- **Panusta:** Aita arendada ja täiustada protokolli – vaata panustamisjuhiseid.  
-- **Osale:** Uuri rohkem projekti kohta meie veebilehelt.  
-- **Koostöö:** Võta ühendust aadressil [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com).
-
----
-
-© 2025 Detsentraliseeritud Tehisintellekti Võrk (DIN)  
-*Detsentraliseerime tehisintellekti, võimaldame isejuhtivat andmete omamist ja edendame usaldusväärset innovatsiooni.*
-
+<sub>InfiniteZero kandis varem nime DIN; see nimi esineb koodis endiselt. Kontakt: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

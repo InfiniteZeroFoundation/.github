@@ -1,98 +1,89 @@
-# **Decentralizovana Inteligentna Mreža (DIN)**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
+  <img alt="InfiniteZero: донесите ВИ до података, а не податке до ВИ. Отворени протокол за федеративно учење, који координишу паметни уговори на Ethereum-у." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+</picture>
+<sub>Ова страница је преведена са <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">енглеске верзије</a> уз помоћ вештачке интелигенције. Исправке изворних говорника су добродошле.</sub>
 
-**Decentralizovana Inteligentna Mreža (DIN)** je **infrastruktura koja štiti privatnost i decentralizovana**, dizajnirana da omogući pojedincima **potpunu kontrolu i vlasništvo nad ličnim podacima**, dok omogućava **etički i skalabilni razvoj veštačke inteligencije (AI)**. Za razliku od centralizovanih sistema, DIN osigurava da **podatci nikada ne napuste korisnički uređaj** (telefon, laptop, tablet) i **eliminše posrednike** koji zarađuju na ličnim podacima.
+<p align="center">
+<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Испробајте DevNet</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Допринесите</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">Придружите се разговору</a> · <a href="https://giveth.io/project/infinitezero-network">Подржите</a></b>
+</p>
 
-DIN pruža **temeljnu arhitekturu** za **sigurno, suvereno skladištenje podataka**, **interoperabilne AI tokove podataka** i **decentralizovane podsticaje**, omogućavajući istraživačima, developerima i organizacijama da **prave AI alate bez ugrožavanja privatnosti**. Njegov **modularni dizajn** omogućava **primenu u različitim domenima**.
+<p align="center">
+<img alt="Изграђено на Ethereum-у" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
+<img alt="Лиценца: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
+<img alt="Основано на University of Oxford" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
+<img alt="Граде га сарадници са 4 континента" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
+</p>
 
-Ukratko, DIN **spaja najnovija istraživanja u AI sa realnim svetom**, uz prioritizovanje **vlasništva podataka, privatnosti, etičkog AI i infrastrukture za javno dobro**.
+> Интернет је поделио информације.\
+> Отворени код је поделио код.\
+> **InfiniteZero дели учење, а не податке.**
 
----
+<details>
+<summary>Прочитајте на другим језицима</summary>
 
-## **Osnaživanje Suverenih Podataka i Razvoja AI-a**
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
 
-DIN podržava **decentralizovane ekosisteme podataka** i **samo-suverene identitetske mreže**, olakšavajući saradnju između vlasnika podataka i AI developera. Omogućava:
+</details>
 
-- **Za vlasnike podataka i AI developere:** Sigurna monetizacija podataka uz očuvanje privatnosti. Umesto da se dele sirovi podaci, učesnici razmenjuju **šifrovane ažuriranja modela**, čime se osigurava da su i suverenost podataka i privatnost očuvani.
-- **Decentralizovana infrastruktura:** Mreža je zaštićena **decentralizovanim sistemom validatora**, što znači da nema potrebe za poverenjem u centralizovane servere ili treće strane. Ovo osigurava poverenje i sigurnost u celoj ekosistemu.
+## Како функционише
 
-**Pre nego što su postali popularni modeli zasnovani na velikim GPU mrežama, uvek je bilo ekonomičnije i istraživački ispravno davati prioritet manjim, efikasnijim modelima. Mooreov zakon i osnovna ekonomija sugerišu da je bolje raditi više sa manje — na većem skalabilitetu i nižim troškovima — što daje bolje rezultate. DIN je dizajniran sa tim u vidu, podržavajući budućnost u kojoj skalabilna, efikasna AI infrastruktura uspeva bez zavisnosti od centralizovanih računarskih resursa.**
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
+  <img alt="Како функционише круг тренирања: власник модела отвара круг, клијенти тренирају на сопственим подацима и шаљу ажурирања модела, ревизори оцењују свако ажурирање, агрегатори обједињују одобрена ажурирања у заједнички модел, који се враћа клијентима за следећи круг. Паметни уговори на Ethereum-у чувају заложена средства и бележе сваки круг." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+</picture>
+</p>
 
----
+- **Тренирање се одвија тамо где су подаци.** Уређај напуштају само ажурирања модела; сирови подаци никада.
+- **Нема једног чувара капије за резултате.** Валидатори који су заложили средства проверавају и обједињују свако ажурирање, а валидатори који варају могу изгубити свој улог.
+- **Јавни запис.** Код и ончејн запис сваког круга доступни су свима.
 
-## **Inkluzivne Ekonomije Podataka**
+## Где смо данас
 
-Blockchain tehnologija je otvorila nove mogućnosti za prestrukturiranje društvenih i ekonomskih sistema. Uklanjanjem posrednika omogućila je inkluzivnije i saradničke modele. DIN koristi ove inovacije da osnaži pojedince u ekosistemima podataka, obezbeđujući da se vrednost vraća učesnicima, a ne izvlači od strane centralizovanih entiteta.
+> **Наш први круг DevNet 2.0 је у току.** У децембру 2026. девет агрегатора, девет ревизора и девет клијената, покренутих на сопственим рачунарима сарадника, укључујући Raspberry Pi 5, почело је заједно да тренира заједнички модел. Први локални модели постигли су резултат од 92 до 95%.
 
-Ovo je omogućeno zahvaljujući **decentralizovanoj mrežnoj arhitekturi**, koju štite validatori i koja je zaštićena od Sybil napada. Ova struktura osigurava da nijedna strana ne može dominirati ili manipulisati sistemom bez kontrole većine mreže (>50%) — čime se održava **sigurnost, pravičnost i poverenje**.
+- **DevNet 1.0 ради** на тест мрежи Optimism Sepolia, искључиво са тест токенима. Очекујте грешке и ресетовања.
+- **Приватност је још у изради.** Ажурирања модела су за сада јавна; шифровање и диференцијална приватност осмишљавају се јавно.
+- **Следеће:** група само по позиву, затим јавна тест мрежа, па главна мрежа (mainnet).
 
-DIN funkcioniše kao **javna dobra**, usklađena sa **decentralizovanim interesima**. Njegova arhitektura nije dizajnirana da koristi jednoj strani ili korporaciji, već da služi kolektivu — obezbeđujući infrastrukturu za kreiranje i raspodelu vrednosti koja je transparentna, inkluzivna i otporna na centralizaciju.
+**Придружите се првој групи.** Када DevNet 2.0 буде покренут, позваћемо десетак валидатора да заједно са нама воде мрежу. Желите једно од места? [Јавите нам у issue-у о групи](https://github.com/InfiniteZeroFoundation/DevNet/issues/423).
 
-U tradicionalnim ekonomijama podataka, bogatstvo je često koncentrisano, ostavljajući učesnike bez pravedne nadoknade. DIN menja ovo omogućavajući **inkluzivne i cirkularne ekonomije**, gde vlasnici podataka bivaju nagrađeni stablecoin-ima, a AI generisani uvidi reinvestirani u robu i usluge — stvarajući vrednost kroz celu ekosistem.
+## Почните
 
----
+<table>
+<tr>
+<td width="33%" valign="top"><b>Користите</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Покрените чвор</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">Тренирајте модел</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">Повежите апликацију</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">Доведите заједницу</a></td>
+<td width="33%" valign="top"><b>Упознајте</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/White-Paper">Бела књига (White paper)</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">Документација</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">Мапа пута</a></td>
+<td width="33%" valign="top"><b>Придружите се</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Задаци за почетнике</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">Водич за сараднике</a><br>
+<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">Дискусије</a><br>
+<a href="https://giveth.io/project/infinitezero-network">Подржите преко Giveth</a></td>
+</tr>
+</table>
 
-## 🛠️ **Stabilna Infrastruktura, Stablecoin Transakcije**
+<p>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="Сарадници" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="Задаци за почетнике" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="Последња измена" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
+</p>
 
-Naša decentralizovana mreža je zaštićena putem **Proof of Stake** mehanizma, gde validatori stavljaju na kocku **nativnu tokenu** da bi održali pouzdanost i integritet mreže. Ovaj token nije dizajniran kao spekulativna imovina, već kao alat koji podržava osnovne operacije infrastrukture.
+## Ко га гради
 
-Za **peer-to-peer (P2P) razmene** — kao što su one između vlasnika podataka i trenera AI modela — mreža podržava korišćenje **stablecoin-ova**. Ove valute nisu **nativne** ekosistemu, ali su poznati, fiat povezani digitalni resursi koji obezbeđuju predvidljivost i smanjuju volatilnost za učesnike.
+Отворена заједница истраживача и програмера на четири континента. InfiniteZero је настао у групи Human-Centred Computing (рачунарство усмерено на човека) на Универзитету у Оксфорду и од тада је далеко превазишао њене оквире.
 
-Ova arhitektura omogućava developerima da prave aplikacije koje **monetizuju podatke direktno** — bez potrebe za upravljanjem Web3-nativnim tokenima ili uvođenjem korisnika u složenost blockchain-a. Razvijači aplikacija mogu lakše ostvariti prihod tako što zarađuju deo od **naknada za mrežu** koje se generišu kroz upotrebu njihovih usluga. Ove naknade se automatski vraćaju aplikacijama, stvarajući **win-win dinamiku** koja podržava kako rast ekosistema, tako i održivo usklađivanje podsticaja.
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="Сарадници DevNet-а" />
+</a>
 
-Razdvajanjem operacija infrastrukture (koje se štite putem stakinga nativnim tokenima) od ekonomske aktivnosti (koju pokreću stablecoin-ovi), mreža obezbeđuje **tehničku pouzdanost, finansijsku stabilnost i developer-friendly monetizaciju** — što je ključno za pokretanje stvarnog decentralizovanog AI aplikacija.
+**Подршку пружају** Edge City (SHIFT Grants) и Cosmos Institute, а пројекат су представили UC Berkeley RDI Summit и Decentralized Research Center. Хвала вам.
 
----
-
-## **Glavne Karakteristike DIN-a**
-
-- **Samostalno Vlasništvo Podataka**  
-  Kontrolišite i posedujte svoje podatke, omogućavajući sigurnu obuku AI modela unutar decentralizovane infrastrukture. Nema centralne vlasti koja upravlja ili kontroliše vaše podatke.
-
-- **Decentralizovana Obuka AI-a sa Federisanom Obukom**  
-  Obučite AI modele koristeći Federisanu Obuku (FL), gde se razmenjuju samo **šifrovana ažuriranja** (ne sirovi podaci). Ovo osigurava privatnost, dok olakšava saradnju između decentralizovanih učesnika.
-
-- **Visoka Frekvencija Bezposrednih Podsticaja**  
-  Zarađujte stablecoin nagrade direktno za vaše učešće u mreži, bez posrednika koji uzimaju deo. Transakcije bez poverenja osiguravaju pravednu naknadu za sve učesnike.
-
----
-
-## **Naš Napredak i Prepoznavanje**
-
-DIN je već postigao značajne korake, što odražava kvalitetu i potencijal našeg rada:
-
-- Dodeljen je **5.000 USD mikrogrant od Cosmos Instituta** u Oksfordu, koji je pružio ključnu podršku za našu ranu razvojnu fazu i formiranje tima. Saznajte više o Cosmos Institutu ovde: [https://cosmos-institute.org/](https://cosmos-institute.org/).
-- **Izabrani smo za prezentaciju na Samitu o Odgovornoj Decentralizovanoj Inteligenciji (RDI) u Berkli**, izdvajajući se među više od 100 prijavljenih. Naša prezentacija je dodatno istaknuta na LinkedIn postu Oksfordskog univerziteta:  
-  [https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-- Prepoznat je od strane **Decentralizovanog Istraživačkog Centra (DRC)** — nedavno finansiranog u Q1 2025. od strane Ethereum Fondacije — za naš rad na decentralizaciji i AI-u. DRC je podelio naš doprinos u ovom LinkedIn postu:  
-  [https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-
-Ovi trenuci potvrđuju našu posvećenost izgradnji decentralizovane AI ekosisteme zasnovane na istraživačkoj izvrsnosti i saradnji zajednice.
-
----
-
-## **Osnivanje i Upravljanje**
-
-**DIN Fondacija** je neprofitna organizacija posvećena rastu i razvoju protokola. Kao i Ethereum, mreža je bez vlasnika, bez centralnog autoriteta koji je kontroliše. Protokol podržava globalna zajednica i štiti ga decentralizovana mreža validatora. To osigurava da ekosistem bude otporan i samoodrživ, kako sada, tako i u budućnosti.
-
----
-
-## **Istražite Belu Knjigu**
-
-Puni uvid u našu viziju i tehničke detalje možete istražiti u DIN Beloj Knjizi:
-
-[https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf](https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf)
-
----
-
-## **Uključite se**
-
-Pridružite nam se u oblikovanju budućnosti decentralizovanih AI i samo-suverenih ekonomija podataka. Bilo da ste developer, istraživač ili entuzijasta, vaš doprinos može napraviti razliku.
-
-- **Pridružite se:** Pomozite u razvoju i unapređenju protokola — pogledajte smernice za doprinos.  
-- **Angažujte se:** Saznajte više o projektu na našem sajtu.  
-- **Saradnja:** Kontaktirajte nas putem e-pošte [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com).
-
----
-
-© 2025 Decentralizovana Inteligentna Mreža (DIN)  
-*Decentralizujemo AI, omogućavamo samo-suverene podatke i podstičemo inovacije bez poverenja.*
+<sub>InfiniteZero се раније звао DIN; тај назив се још увек појављује у коду. Контакт: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

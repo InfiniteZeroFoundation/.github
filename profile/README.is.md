@@ -1,73 +1,89 @@
-# **Decentralized Intelligence Network (DIN)**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
+  <img alt="InfiniteZero: færum gervigreindina til gagnanna, ekki gögnin til gervigreindarinnar. Opin samskiptaregla fyrir dreifðan lærdóm (federated learning), samhæfð af snjallsamningum á Ethereum." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+</picture>
+<sub>Þessi síða var þýdd úr <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">ensku útgáfunni</a> með aðstoð gervigreindar. Leiðréttingar frá móðurmálshöfum eru vel þegnar.</sub>
 
-**Decentralized Intelligence Network (DIN)** er **privacy-preserving, decentralized infrastructure** hannað til að veita einstaklingum **fulla eignarétt og stjórn á persónuupplýsingum sínum** á meðan það gerir **eetíska og skalanlega AI þróun** kleift. Ólíkt miðstýrtum kerfum tryggir DIN að **gögnin fari aldrei af tæki notandans** (sími, fartölva eða spjaldtölva) og **útrýmir milliliðum** sem græða á persónuupplýsingum.
+<p align="center">
+<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Prófaðu DevNet</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Leggðu þitt af mörkum</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">Taktu þátt í spjallinu</a> · <a href="https://giveth.io/project/infinitezero-network">Styrktu okkur</a></b>
+</p>
 
-DIN veitir **grunninn infrastúktúr** fyrir **öryggilega, sjálfstæða gögn geymslu**, **samvirk AI rásir** og **detsentralized incentives**, sem gerir rannsakendum, forriturum og stofnunum kleift að **byggja AI verkfæri án þess að fórna persónuvernd**. Það er með **módulega uppbyggingu** sem gerir það **viðeigandi fyrir mörg svið**.
+<p align="center">
+<img alt="Byggt á Ethereum" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
+<img alt="Leyfi: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
+<img alt="Stofnað við Oxford-háskóla" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
+<img alt="Byggt af þátttakendum í 4 heimsálfum" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
+</p>
 
-Í stuttu máli, DIN **brúar nýjustu AI rannsóknir og raunveruleg forrit** á meðan það forgangsraðar **eignarhaldi á gögnum, persónuvernd, siðferðilegri AI og almennum velferðaruppbyggingu**.
+> Netið deildi upplýsingum.\
+> Opinn hugbúnaður deildi kóða.\
+> **InfiniteZero deilir lærdómi, ekki gögnum.**
 
----
+<details>
+<summary>Lesa á öðrum tungumálum</summary>
 
-## **Stuðningur við Sjálfstæði Gagna og AI Þróun**
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
 
-DIN styður **detsentralized data ecosystems** og **sjálfstæða auðkenningarnet**, sem gerir það auðveldara fyrir gögn eigendur og AI þróunaraðila að eiga viðskipti í traustum samstarfi. Það býður upp á:
+</details>
 
-- **Fyrir Gagnaeigendur og AI þróunaraðila:** Örugg gögn sem hægt er að græða á, á meðan persónuvernd er viðhaldið. Í stað þess að deila hráum gögnum, skipta þátttakendur yfir í **kóðuð** módel uppfærslur, sem tryggir að bæði gögnin séu sjálfstæð og persónuverndin vernduð.
-- **Detsentralized Infrastructure:** Kerfið er verndað með **detsentralized validator kerfi**, sem þýðir að það er ekki hægt að treysta á miðlæga þjónustu eða milliliði. Þetta tryggir öryggi og traust yfir allt netið.
+## Hvernig þetta virkar
 
-**Áður en nýjustu straumar sem leggja áherslu á stórar GPU byggðar módela, hefur það alltaf verið bæði hagkvæmt og vísindalegt að leggja áherslu á minni, skilvirkari módela. Moore's lögmál og grunn hagfræði segja að það sé betra að gera meira með minna — í meiri mælikvarða og lægri kostnaði — sem leiðir til betri árangurs. DIN er hannað með þetta í huga, styðja framtíð þar sem skalanleg og skilvirk AI innviði blómstra án þess að treysta á miðlæga útreikninga.**
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
+  <img alt="Svona gengur þjálfunarlota fyrir sig: eigandi líkans opnar lotu, biðlarar þjálfa á eigin gögnum og senda líkansuppfærslur, endurskoðendur gefa hverri uppfærslu einkunn og samantektaraðilar sameina samþykktu uppfærslurnar í sameiginlega líkanið, sem fer aftur til biðlaranna fyrir næstu lotu. Snjallsamningar á Ethereum halda utan um veð og skrá hverja lotu." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+</picture>
+</p>
 
----
+- **Þjálfunin fer fram þar sem gögnin eru.** Aðeins líkansuppfærslur fara af tækinu; hrágögnin gera það aldrei.
+- **Enginn einn hliðvörður yfir niðurstöðum.** Staðfestingaraðilar sem hafa lagt fram veð yfirfara og sameina hverja uppfærslu, og staðfestingaraðilar sem svindla geta tapað veðinu sínu.
+- **Opinber skráning.** Kóðinn og skráning hverrar lotu á bálkakeðjunni eru öllum opin.
 
-## **Innkallanlegar Gagnaefnahagskrár**
+## Staðan í dag
 
-Blockchain tækni hefur opnað nýjar möguleika fyrir uppbyggingu félagslegra og efnahagslegra kerfa. Með því að fjarlægja milliliði hefur það gert kleift að búa til meira innbyggða, samstarfskjarnkerfi. DIN nýtir þessa nýjungar til að styrkja einstaklinga innan gagnakerfa og tryggir að verðmæti sé skilað til þeirra sem taka þátt, en ekki tekið af miðlægum aðilum.
+> **Fyrsta DevNet 2.0 lotan okkar er hafin.** Í desember 2026 hófu níu samantektaraðilar, níu endurskoðendur og níu biðlarar, sem keyra á eigin vélum þátttakenda, þar á meðal á Raspberry Pi 5, að þjálfa sameiginlegt líkan saman. Fyrstu staðbundnu líkönin fengu 92 til 95%.
 
-Það sem er sérstaklega mikilvægt er **detsentralized netuppbygging**, sem er tryggð af validatorum og er varið fyrir Sybil árásum. Þetta tryggir að enginn einn aðili geti stjórnað kerfinu án þess að hafa yfir 50% stjórn á netinu—sem viðheldur **öryggi, sanngirni og trausti**.
+- **DevNet 1.0 er í gangi** á Optimism Sepolia prófunarnetinu, eingöngu með prófunartókum. Búast má við villum og endurræsingum.
+- **Persónuvernd er enn í vinnslu.** Líkansuppfærslur eru opinberar í dag; dulkóðun og mismunarpersónuvernd (differential privacy) eru hannaðar fyrir opnum tjöldum.
+- **Næst:** hópur sem aðeins er boðið í, síðan opinbert prófunarnet og loks aðalnet.
 
-DIN starfar sem **almannaþjónusta**, samræmd með **detsentralized hagsmuni**. Arktitektúrinn er ekki hannaður til að vinna fyrir einn aðila eða fyrirtæki, heldur til að þjóna heildinni—gefa uppbyggingu fyrir virðismyndun og dreifingu sem er gegnsæ, innifalið og mótspyrnt við miðlægum kerfum.
+**Vertu með í fyrsta hópnum.** Þegar DevNet 2.0 fer í loftið munum við bjóða um tíu staðfestingaraðilum að reka netið með okkur. Viltu fá eitt af plássunum? [Láttu okkur vita í málinu um hópinn](https://github.com/InfiniteZeroFoundation/DevNet/issues/423).
 
-Í hefðbundnum gagnanotkunarkerfum er auðlindin oft sameinuð, sem skilur þátttakendur eftir án réttmæts greiðslna. DIN brýtur þessa hefð með því að bjóða upp á **innifalið og hringlaga hagkerfi**, þar sem gögn eigendur fá greitt með stablecoins, og AI færir innsýn aftur í vöru og þjónustu—sem býr til verðmæti í kerfinu.
+## Komdu þér af stað
 
----
+<table>
+<tr>
+<td width="33%" valign="top"><b>Notaðu það</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Keyrðu hnút</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">Þjálfaðu líkan</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">Tengdu forrit</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">Komdu með samfélag</a></td>
+<td width="33%" valign="top"><b>Kynntu þér það</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/White-Paper">Hvítbók</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">Skjölun</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">Vegvísir</a></td>
+<td width="33%" valign="top"><b>Vertu með</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Góð fyrstu verkefni</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">Leiðbeiningar fyrir þátttakendur</a><br>
+<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">Umræður</a><br>
+<a href="https://giveth.io/project/infinitezero-network">Styrktu okkur á Giveth</a></td>
+</tr>
+</table>
 
-## 🛠️ **Stöðug Infrastrúktúr, Stablecoin Viðskipti**
+<p>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="Þátttakendur" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="Góð fyrstu verkefni" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="Síðasta breyting" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
+</p>
 
-Detsentralized net okkar er tryggt með **Proof of Stake** kerfi þar sem validatorar leggja **innfæddan token** til að viðhalda áreiðanleika og heilindum netins. Þessi token er ekki hönnuð sem fjárfestingarmarkaðsvara, heldur sem tæki til að styðja grunnvirkni innviða.
+## Hver smíðar þetta
 
-**P2P (peer-to-peer) viðskipti** — eins og þau sem eiga sér stað milli gagn eigenda og AI þjálfara — styðja notkun **stablecoins**. Þessar gjaldmiðlar eru ekki **innfæddir** tilkerfi, en þeir eru algengir, fiat-tengdir stafrænir eignir sem bjóða upp á fyrirsjáanlega gildi og draga úr sveiflum fyrir þátttakendur.
+Opið samfélag rannsakenda og forritara í fjórum heimsálfum. InfiniteZero hófst í Human-Centred Computing hópnum við Oxford-háskóla og hefur vaxið langt út fyrir hann.
 
-Þessi uppbygging gerir þróunaraðilum kleift að byggja forrit sem **græða á gögnum beint**—án þess að þurfa að stjórna Web3-pakkaðri tokens eða kynna notendur fyrir blockchain flækjum. Forritsmenn geta auðveldlega aflað tekna með því að fá hlutdeild í **netgjöldum** sem myndast við notkun þjónustunnar þeirra. Þessi gjöld eru sjálfkrafa skilað til forritaniviðlagsins, og býr til **vin-vin** ástand sem styður bæði vöxt kerfisins og sjálfbærar hvatningu til að endurskapa það.
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="Þátttakendur í DevNet" />
+</a>
 
-Með því að skilja á milli innviða starfssemi (sem eru tryggðir með innfæddum token panustunum) frá fjárhagslegum viðskiptum (sem drifin eru af stablecoins), tryggir kerfið **tæknilegan öryggi, fjármálastöðugleika og þróunarvinna viðskiptavina**—allt mjög mikilvægt til að knýja raunverulega AI dreifingarforrit.
+**Stuðningsaðilar eru** Edge City (SHIFT Grants) og Cosmos Institute, og verkefnið hefur verið kynnt af UC Berkeley RDI Summit og Decentralized Research Center. Takk fyrir.
 
----
-
-## **DIN Lykil Eiginleikar**
-
-- **Sjálfstæður Gagnagrunnur**  
-  Stjórnaðu og eigðu eigin gögn, sem gerir það kleift að þjálfa AI innan öruggra og óháðra innviða. Ekki er til miðlæg stjórnun eða yfirsýn yfir gögnin þín.
-
-- **Detsentralized AI Þjálfun með Federated Learning**  
-  Þjálfaðu AI módel með Federated Learning (FL) þar sem aðeins eru deilt með **kóðuðum uppfærslum** (ekki hráum gögnum). Þetta tryggir persónuvernd á meðan það gerir samvinnu mögulegt meðal þátttakenda.
-
-- **Háþrýstna Traustlausa Hvatningar**  
-  Þú færð greitt í stablecoins fyrir þátttöku þína, án milliliða sem taka afslátt. Traustlausar viðskipti tryggja að allar þátttökuflokkar fá sanngjarnan hlutdeild.
-
----
-
-## **Vinna og Viðurkenning**
-
-DIN hefur þegar gert mikilvæg skref fram á við, sem endurspeglar gæði og möguleika á verkefninu:
-
-- Hlaut **5000 USD mikrograud fyrir Cosmos Institute** í Oxford, sem stuðlaði að því að byggja upp fyrsta þróun og mynda okkar hóp. Lestu meira um Cosmos Institute hér: [https://cosmos-institute.org/](https://cosmos-institute.org/)
-- **Valið til að kynna á Summit on Responsible Decentralized Intelligence (RDI) í Berkeley**, sem var valið úr meira en 100 umsækjendum. Kynningin okkar var einnig valin af Oxford University í þessum LinkedIn pósti:  
-  [https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-- Viðurkenning frá **Decentralized Research Center (DRC)** — nýlega fjármagnað í fyrsta fjórðungi 2025 af Ethereum Foundation — fyrir vinnu okkar við tækni og þróun. DRC færði á framfæri viðurkenningar okkar í þessu LinkedIn pósti:  
-  [https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-
----
-
-## **Stofnun og Stjórnun**
-
-**DIN Stofnun** er ekki-kröfuhagsýning sem hvetur áfram og þróar þessi verkefni. 
+<sub>InfiniteZero hét áður DIN; það nafn birtist enn í kóðanum. Samband: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

@@ -1,65 +1,89 @@
-# **شبکه هوش غیرمتمرکز (DIN)**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
+  <img alt="InfiniteZero: هوش مصنوعی را به سراغ داده ببرید، نه داده را به سراغ هوش مصنوعی. پروتکلی باز برای یادگیری فدرال، که قراردادهای هوشمند روی Ethereum آن را هماهنگ می‌کنند." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+</picture>
+<sub>این صفحه با کمک هوش مصنوعی از <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">نسخهٔ انگلیسی</a> ترجمه شده است. از اصلاحات فارسی‌زبانان استقبال می‌کنیم.</sub>
 
-**شبکه هوش غیرمتمرکز (DIN)** یک **زیرساخت غیرمتمرکز و حفظ حریم خصوصی** است که برای دادن **مالکیت کامل و کنترل داده‌های شخصی** به افراد طراحی شده است، در حالی که امکان **توسعه اخلاقی و مقیاس‌پذیر هوش مصنوعی** را فراهم می‌کند. برخلاف سیستم‌های متمرکز، DIN تضمین می‌کند که **داده‌ها هیچ‌گاه از دستگاه کاربر** (موبایل، لپ‌تاپ یا تبلت) خارج نمی‌شوند و **واسطه‌ها** را که از اطلاعات شخصی سود می‌برند، حذف می‌کند.
+<p align="center">
+<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">DevNet را امتحان کنید</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">مشارکت کنید</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">به گفت‌وگو بپیوندید</a> · <a href="https://giveth.io/project/infinitezero-network">حمایت کنید</a></b>
+</p>
 
-DIN **زیرساخت اصلی** برای **ذخیره‌سازی امن و مستقل داده‌ها**، **خط لوله‌های AI قابل تعامل** و **مشوق‌های غیرمتمرکز** را فراهم می‌کند که به محققان، توسعه‌دهندگان و سازمان‌ها امکان می‌دهد **ابزارهای AI را بدون آسیب رساندن به حریم خصوصی بسازند**. طراحی **ماژولار** آن باعث می‌شود که این شبکه در **تمامی حوزه‌ها قابل استفاده** باشد.
+<p align="center">
+<img alt="ساخته‌شده روی Ethereum" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
+<img alt="مجوز: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
+<img alt="تأسیس‌شده در University of Oxford" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
+<img alt="ساخته‌شده به دست مشارکت‌کنندگانی در 4 قاره" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
+</p>
 
-به طور خلاصه، DIN **تحقیقات پیشرفته AI را با کاربردهای دنیای واقعی ترکیب می‌کند**، در حالی که اولویت‌های آن شامل **مالکیت داده‌ها، حریم خصوصی، AI اخلاقی و زیرساخت عمومی برای خیر عمومی** است.
+> اینترنت اطلاعات را به اشتراک گذاشت.\
+> متن‌باز کد را به اشتراک گذاشت.\
+> **InfiniteZero یادگیری را به اشتراک می‌گذارد، نه داده را.**
 
----
+<details>
+<summary>به زبان‌های دیگر بخوانید</summary>
 
-## **توانمندسازی داده‌های مستقل و توسعه AI**
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
 
-DIN از **اکوسیستم‌های داده غیرمتمرکز** و **شبکه‌های هویت خودمختار** پشتیبانی می‌کند که باعث می‌شود همکاری بدون اعتماد بین صاحبان داده و توسعه‌دهندگان AI آسان‌تر شود. این پلتفرم امکان می‌دهد:
+</details>
 
-- **برای صاحبان داده و توسعه‌دهندگان AI:** کسب درآمد از داده‌ها با حفظ حریم خصوصی. به جای به اشتراک گذاشتن داده‌های خام، شرکت‌کنندگان **به‌روزرسانی‌های رمزگذاری‌شده مدل را مبادله می‌کنند** که باعث می‌شود **حاکمیت داده‌ها و حریم خصوصی** حفظ شود.
-- **زیرساخت غیرمتمرکز:** شبکه توسط سیستم **تأییدکنندگان غیرمتمرکز** محافظت می‌شود، به این معنی که نیازی به اعتماد به سرورهای متمرکز یا واسطه‌های شخص ثالث نیست. این موضوع اعتماد و امنیت را در سراسر اکوسیستم تضمین می‌کند.
+## چگونه کار می‌کند
 
-**قبل از روند اخیر که مدل‌های مبتنی بر GPU بزرگ مقیاس را به‌عنوان ترند معرفی کرده است، همیشه از نظر اقتصادی و تحقیقاتی منطقی بود که مدل‌های کوچکتر و کارآمدتر در اولویت قرار گیرند. قانون مور و اقتصاد ابتدایی نشان می‌دهد که انجام بیشتر با منابع کمتر — در مقیاس بزرگ‌تر و با هزینه پایین‌تر — نتایج بهتری به همراه خواهد داشت. DIN با این درک طراحی شده است و از آینده‌ای پشتیبانی می‌کند که در آن زیرساخت‌های مقیاس‌پذیر و کارآمد AI بدون وابستگی به محاسبات متمرکز رشد می‌کند.**
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
+  <img alt="یک دور آموزش چگونه انجام می‌شود: مالک مدل یک دور را باز می‌کند، کلاینت‌ها روی داده‌های خودشان آموزش می‌دهند و به‌روزرسانی‌های مدل را می‌فرستند، ممیزها به هر به‌روزرسانی امتیاز می‌دهند، تجمیع‌کننده‌ها به‌روزرسانی‌های تأییدشده را در مدل مشترک ترکیب می‌کنند، و این مدل برای دور بعد به کلاینت‌ها بازمی‌گردد. قراردادهای هوشمند روی Ethereum سپرده‌ها را نگه می‌دارند و هر دور را ثبت می‌کنند." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+</picture>
+</p>
 
----
+- **آموزش همان‌جایی انجام می‌شود که داده هست.** فقط به‌روزرسانی‌های مدل از دستگاه خارج می‌شوند؛ داده‌های خام هرگز.
+- **هیچ دروازه‌بان واحدی بر نتایج نیست.** اعتبارسنج‌هایی که سپرده گذاشته‌اند هر به‌روزرسانی را بررسی و ترکیب می‌کنند، و اعتبارسنج‌هایی که تقلب کنند ممکن است سپردهٔ خود را از دست بدهند.
+- **سابقهٔ عمومی.** کد و سابقهٔ روی زنجیرهٔ هر دور برای همه در دسترس است.
 
-## **اقتصادهای داده‌ی فراگیر**
+## امروز کجا هستیم
 
-تکنولوژی بلاک‌چین امکانات جدیدی را برای بازساخت سیستم‌های اجتماعی و اقتصادی فراهم کرده است. با حذف واسطه‌ها، مدل‌های همکاری و فراگیرتری را ممکن ساخته است. DIN از این نوآوری‌ها استفاده می‌کند تا به افراد در اکوسیستم‌های داده قدرت بدهد و اطمینان حاصل کند که ارزش به مشارکت‌کنندگان باز می‌گردد نه اینکه توسط نهادهای متمرکز استخراج شود.
+> **نخستین دور ما روی DevNet 2.0 در جریان است.** در دسامبر 2026، نُه تجمیع‌کننده، نُه ممیز و نُه کلاینت، که روی دستگاه‌های خود مشارکت‌کنندگان از جمله یک Raspberry Pi 5 اجرا می‌شوند، با هم آموزش یک مدل مشترک را آغاز کردند. مدل‌های محلی اولیه امتیاز 92 تا 95% گرفتند.
 
-این امر به لطف **معماری شبکه غیرمتمرکز** امکان‌پذیر است که توسط تأییدکنندگان محافظت شده و در برابر حملات سیبیل مقاوم است. این ساختار تضمین می‌کند که هیچ نهاد واحدی نمی‌تواند سیستم را بدون کنترل اکثریت (>50%) شبکه دستکاری کند — که منجر به **امنیت، انصاف و اعتماد** می‌شود.
+- **DevNet 1.0 فعال است** روی شبکهٔ آزمایشی Optimism Sepolia، فقط با توکن‌های آزمایشی. منتظر باگ و بازنشانی باشید.
+- **حریم خصوصی هنوز در دست کار است.** به‌روزرسانی‌های مدل امروز عمومی‌اند؛ رمزنگاری و حریم خصوصی تفاضلی به‌صورت علنی در حال طراحی‌اند.
+- **گام بعدی:** یک گروه فقط با دعوت، سپس یک شبکهٔ آزمایشی عمومی، سپس شبکهٔ اصلی.
 
-DIN به عنوان **یک کالای عمومی** عمل می‌کند که با **منافع غیرمتمرکز** هم‌راستا است. معماری آن برای منفعت رساندن به یک طرف یا شرکت خاص طراحی نشده است، بلکه برای خدمت به جمع طراحی شده است — فراهم‌آوری زیرساخت‌هایی برای ایجاد و توزیع ارزش که شفاف، فراگیر و مقاوم در برابر متمرکزشدگی است.
+**به نخستین گروه بپیوندید.** پس از راه‌اندازی DevNet 2.0، حدود ده اعتبارسنج را دعوت می‌کنیم تا شبکه را با ما اجرا کنند. یکی از این جایگاه‌ها را می‌خواهید؟ [در issue گروه به ما بگویید](https://github.com/InfiniteZeroFoundation/DevNet/issues/423).
 
-در اکوسیستم‌های داده‌ی سنتی، ثروت معمولاً متمرکز می‌شود و مشارکت‌کنندگان بدون جبران عادلانه باقی می‌مانند. DIN این وضعیت را تغییر می‌دهد و امکان **اقتصادهای فراگیر و دایره‌ای** را فراهم می‌کند که در آن صاحبان داده‌ها با **استیبل‌کوین‌ها** پاداش می‌گیرند و بینش‌های مبتنی بر AI دوباره در کالاها و خدمات سرمایه‌گذاری می‌شوند — که موجب ایجاد ارزش در سراسر اکوسیستم می‌شود.
+## شروع کنید
 
----
+<table>
+<tr>
+<td width="33%" valign="top"><b>استفاده کنید</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">یک نود اجرا کنید</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">یک مدل آموزش دهید</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">یک برنامه را متصل کنید</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">یک جامعه بیاورید</a></td>
+<td width="33%" valign="top"><b>بیاموزید</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/White-Paper">وایت‌پیپر</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">مستندات</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">نقشهٔ راه</a></td>
+<td width="33%" valign="top"><b>بپیوندید</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">کارهای مناسب برای شروع</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">راهنمای مشارکت</a><br>
+<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">گفت‌وگوها</a><br>
+<a href="https://giveth.io/project/infinitezero-network">حمایت در Giveth</a></td>
+</tr>
+</table>
 
-## 🛠️ **زیرساخت پایدار، تراکنش‌های استیبل‌کوین**
+<p>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="مشارکت‌کنندگان" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="کارهای مناسب برای شروع" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="آخرین کامیت" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
+</p>
 
-شبکه غیرمتمرکز ما از طریق **مکانیسم Proof of Stake** محافظت می‌شود، جایی که تأییدکنندگان با **توکن بومی** خود برای حفظ قابلیت اطمینان و یکپارچگی شبکه شرط‌بندی می‌کنند. این توکن به عنوان یک دارایی سفته‌بازی طراحی نشده است، بلکه به عنوان ابزاری برای پشتیبانی از عملیات بنیادی زیرساخت طراحی شده است.
+## چه کسانی آن را می‌سازند
 
-برای **تبادلات همتا به همتا (P2P)**، مانند آن‌هایی که بین صاحبان داده و مربیان مدل AI انجام می‌شود، شبکه از استفاده از **استیبل‌کوین‌ها** پشتیبانی می‌کند. این ارزها **بومی** اکوسیستم نیستند، اما دارایی‌های دیجیتال مرتبط با ارزهای فیات هستند که ارزش قابل پیش‌بینی و نوسان کمتری برای شرکت‌کنندگان فراهم می‌آورند.
+جامعه‌ای باز از پژوهشگران و توسعه‌دهندگان در چهار قاره. InfiniteZero در گروه رایانش انسان‌محور (Human-Centred Computing) دانشگاه آکسفورد آغاز شد و اکنون بسیار فراتر از آن رشد کرده است.
 
-این معماری به توسعه‌دهندگان این امکان را می‌دهد که **اپلیکیشن‌هایی بسازند که داده‌ها را به طور مستقیم درآمدزا کنند** — بدون نیاز به مدیریت توکن‌های بومی وب3 یا آشنا کردن کاربران با پیچیدگی‌های بلاک‌چین. سازندگان اپلیکیشن می‌توانند به راحتی از **هزینه‌های شبکه** که از طریق استفاده از خدمات آن‌ها به دست می‌آید، درآمد کسب کنند. این هزینه‌ها به طور خودکار به لایه اپلیکیشن باز می‌گردد و یک **دینامیک برد-برد** را ایجاد می‌کند که هم از رشد اکوسیستم و هم از هم‌راستایی پایدار انگیزه‌ها پشتیبانی می‌کند.
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="مشارکت‌کنندگان DevNet" />
+</a>
 
-با جدا کردن عملیات زیرساخت (که توسط استیکینگ توکن‌های بومی تأمین می‌شود) از فعالیت‌های اقتصادی (که توسط استیبل‌کوین‌ها هدایت می‌شود)، شبکه **پایداری فنی، ثبات مالی و درآمدزایی دوستانه با توسعه‌دهنده** را تضمین می‌کند — که همه این‌ها برای فعال‌سازی اپلیکیشن‌های غیرمتمرکز مبتنی بر AI در دنیای واقعی ضروری است.
+**با حمایت** Edge City (SHIFT Grants) و Cosmos Institute، و معرفی‌شده در UC Berkeley RDI Summit و Decentralized Research Center. سپاسگزاریم.
 
----
-
-## **ویژگی‌های کلیدی DIN**
-
-- **مالکیت داده‌های خودمختار**  
-  کنترل و مالکیت داده‌های خود را در اختیار داشته باشید و امکان آموزش AI امن را در یک زیرساخت غیرمتمرکز فراهم کنید. هیچ مقام مرکزی بر داده‌های شما نظارت یا آن‌ها را کنترل نمی‌کند.
-
-- **آموزش غیرمتمرکز AI با یادگیری فدرال**  
-  مدل‌های AI را با استفاده از **یادگیری فدرال (FL)** آموزش دهید، جایی که تنها **به‌روزرسانی‌های رمزگذاری‌شده** (نه داده‌های خام) به اشتراک گذاشته می‌شود. این تضمین می‌کند که حریم خصوصی حفظ شده و همکاری میان مشارکت‌کنندگان غیرمتمرکز تسهیل می‌شود.
-
-- **مشوق‌های بی‌اعتماد با فرکانس بالا**  
-  مستقیماً از مشارکت خود در شبکه با **استیبل‌کوین‌ها** پاداش دریافت کنید، بدون اینکه واسطه‌ها سهمی از آن ببرند. تراکنش‌های بدون اعتماد تضمین‌کننده جبران منصفانه برای همه مشارکت‌کنندگان هستند.
-
----
-
-## **پیشرفت‌ها و شناخته شدن ما**
-
-DIN قبلاً گام‌های مهمی برداشته است که کیفیت و پتانسیل کار ما را منعکس می‌کند:
-
-- دریافت **کمک‌هزینه میکرو به مبلغ ۵۰۰۰ دلار از موسسه کازموس** در آکسفورد که از توسعه اولیه و تشکیل تیم ما حمایت کرد. برای کسب اطلاعات بیشتر درباره موسسه کازموس اینجا را ببینید: [https://cosmos-institute.org/](https://cosmos-institute.org/).
-- انتخاب برای ارائه در **نشست هوش غیرمتمرکز مسئولانه (RDI) در برکلی** که از بین بیش از ۱۰۰ درخواست، درخشید. ارائه ما در این پست LinkedIn دانشگاه آکسفورد برجسته شده است:  
-  [https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rc=p1](https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rc=p1)
+<sub>نام پیشین InfiniteZero، DIN بود؛ این نام هنوز در کد دیده می‌شود. تماس: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
