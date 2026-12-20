@@ -28,222 +28,100 @@ federated learning coordinated by smart contracts on Ethereum.<br>
 
 </details>
 
-## 📍 Where We Are Today
+## What InfiniteZero is
 
-- **DevNet 1.0 is live and experimental.** It runs on the Optimism Sepolia test network and uses test ETH, so nothing has real-money value yet. Expect bugs, changes and resets.
-- **DevNet 2.0 is next.** It adds the full economic layer (commit-reveal scoring, rewards, fee routing and emissions) and is being built on the DevNet `develop` branch.
-- **One tested example so far:** an MNIST image model runs end to end. Other model types are supported by design but not yet tested.
-- **Next:** a public testnet, then mainnet with a fully decentralised fair launch: no ICO and no VC allocation. Tokens go to the people who run the network.
-- **The names:** **InfiniteZero** is the protocol, built by the InfiniteZero Foundation. It was previously called DIN (Decentralized Intelligence Network), and that name still appears in the code while the rename is completed. **DevNet** is the live test network, and **`dincli`** is the command-line tool participants use.
-
-📄 [White Paper](https://github.com/InfiniteZeroFoundation/White-Paper) · 🗺 [Roadmap](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)
-
----
-
-## 💡 The Idea
-
-**Data is AI's fuel. Without it, the most sophisticated engines ever built are dead weight.**
-
-Most useful data is stranded at the edge — phones, sensors, hospital devices, farm equipment. No way to train where it lives. No one paid to build it. So it sits unused.
-
-Today, access means trusting middlemen, signing contracts, and handing value to platforms that give little back. Even federated learning needs a central coordinator — a gatekeeper deciding who joins, when, and how. Not a philosophical problem. An engineering bottleneck.
-
-So AI that could improve health, farming, and education stays starved.
-
-## InfiniteZero removes the bottleneck.
-
-We're building edge infrastructure that unlocks data where it lives. No intermediaries. No gatekeepers. Trainers get data. Applications deliver. AI is open source by default — not ideology, architecture.
-
-**The model isn't the product. The data isn't the product. Utility is: applications that actually improve lives.**
-
----
-
-## 🌌 A Hypothesis About Open AGI
-
-Most AGI research assumes the path runs through bigger models, more compute, and more centralised data. They may be right.
-
-But there's another hypothesis worth taking seriously: that intelligence which reflects all of humanity probably needs to come from all of humanity. Not just the data that's easy to collect, or the populations that happen to be online in the right way.
-
-InfiniteZero is built to test that hypothesis. It's not a claim. It's an architecture — one that makes it possible for the collective to contribute to what gets built, on hardware the world actually has, without handing control to anyone in the middle.
-
-Whether or not it leads to AGI, it makes AI more open. That's worth building either way.
-
----
-
-## ⚙️ How It Works
-
-You keep using the apps you already use — messaging, health tracking, farming tools, education platforms. Nothing changes about your day.
-
-Behind the scenes, those apps plug in to InfiniteZero. Instead of sending your data to a central server, they keep it stored locally on your device. InfiniteZero plugs into that local data — enabling applications to securely contribute to collective AI training without building expensive infrastructure or moving massive datasets around.
-
-As you go about your routine, your device quietly contributes what it has learned — model updates, not your raw data — to the network. Those updates help shared AI models grow smarter for everyone. Protecting them with encryption and privacy techniques is a core part of the design, and that work is still in progress.
+- **Training happens where the data lives.** Phones, sensors, clinics and farms train a shared model on their own data. Only model updates leave the device; raw data never does.
+- **No central coordinator.** Smart contracts on Ethereum run each training round, and staked validators check and combine the updates. Validators who cheat can lose their stake.
+- **Open by default.** The protocol, the models it trains and the record of every round are public.
 
 ```
 Your device learns locally  →  Model updates join the network  →  Shared AI models improve for everyone
 ```
 
-The more people use apps that plug in to InfiniteZero, the better the AI gets — for everyone. You don't have to do anything. You just keep living your life, and the network grows. This is what AI for an open-decentralized internet looks like.
+## Principles
 
-Like a library that gets better every time someone reads from it, but no one has to think about how the shelves are organised.
+- **Open source.** The code is Apache-2.0 and built in public.
+- **Data stays where it lives.** We move models, not data.
+- **Owned by the people who run it.** No ICO and no VC allocation. Tokens go to the people who run the network.
+- **Decided in the open.** Proposals, decisions and call summaries live in public issues and discussions.
+- **Runs on hardware people already have,** down to a Raspberry Pi.
 
----
+## Where we are today
 
-## 🌍 What Becomes Possible
+- **DevNet 1.0 is live and experimental** on the Optimism Sepolia test network. It uses test tokens only, so nothing has real-money value. Expect bugs, changes and resets.
+- **DevNet 2.0 is being tested live.** It adds the full economic layer (commit-reveal scoring, staking and slashing, fee routing). Our first candidate run began in December 2026, with nine aggregators, nine auditors and nine clients on participants' own machines, including a Raspberry Pi 5.
+- **One tested example so far:** an MNIST image model runs end to end. Other model types are supported by design but not yet tested.
+- **Next:** an invite-only cohort, then a public testnet, then mainnet with a fair launch.
+- **Still in progress:** privacy protections for model updates (encryption and differential privacy) are being designed in the open. Today, model updates are public.
+- **The names:** InfiniteZero was previously called DIN (Decentralized Intelligence Network), and that name still appears in the code. **DevNet** is the test network; **`dincli`** is the command-line tool.
 
-When AI is trained collectively, in the open, it stops being a product and starts being infrastructure.
+📄 [White paper](https://github.com/InfiniteZeroFoundation/White-Paper) · 🗺 [Roadmap](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md) · 📘 [All documentation](https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation)
 
-| Domain | What changes |
-|--------|--------------|
-| 🏥 **Health** | A model trained across millions of people worldwide — not just those who can pay for premium care |
-| 🌱 **Agriculture** | AI that learns from farmers across every climate and continent |
-| 📚 **Education** | Tools that improve from the experience of students everywhere, not just in well-funded schools |
-| ⚡ **Energy** | Grids and devices that learn from every home, factory, and region — not just the ones with smart meters and capital |
-| 🤖 **Devices & Robotics** | Sensors, machines, and robots owned by whoever runs them — training together without handing control to a central operator |
-
-*This is what AI looks like when it's built* for *humanity rather than* about *it.*
-
----
-
-## 🔧 For Developers
-
-Apps are built the same way they always have been — but with InfiniteZero plugged in as a backend layer. Users opt in to contribute model updates. Raw data stays local. The goal is for apps to earn a share of network fees. The models improve for everyone.
-
-### 1️⃣ Model Trainers
-*You bring the brains. InfiniteZero brings the network.*
-
-- Deploy your AI models to the protocol.
-- Users' devices train them locally on real-world data.
-- Receive model updates that make your model smarter — without collecting raw user data.
-- Your work improves the AI for everyone, everywhere.
-
-> **What can be trained?**
-> In principle, anything. The protocol coordinates phases, stakes, and IPFS CIDs on-chain — it doesn't care about model type, and gas costs don't grow with model size. Each model brings its own services for training, auditing, and aggregation.
->
-> - **Model families:** classical ML, CNNs, MobileNets and other on-device architectures, RNNs/LSTMs, transformers
-> - **LLMs:** fine-tuned with federated parameter-efficient methods (FedLoRA / FedQLoRA) — only adapter weights move, not the full base model
-> - **Frameworks:** PyTorch, TensorFlow/Keras, scikit-learn, JAX — anything Python can call
-> - **FL algorithms:** FedAvg, FedProx, FedOpt variants, SCAFFOLD, FedNova, q-FFL, plus Byzantine-robust aggregators
-> - **FL types:** horizontal (default), vertical, heterogeneity-aware, personalized, transfer
->
-> The practical limit is hardware and participant availability, not the protocol. Today the MNIST reference is the only end-to-end tested example — everything else is supported by design and needs the model owner to write and test the services.
->
-> 📘 [Full details →](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md)
-
-### 2️⃣ Application Developers
-*You bring the utility. The network brings the scale.*
-
-- Build apps that connect your users to the AI commons.
-- Users benefit automatically — smarter recommendations, better predictions, personalized insights.
-- Every interaction feeds back to the shared models, so your app **grows smarter with the global network**, without users ever seeing the protocol.
-- Apps are intended to earn a share of network fees (not yet built), while users' raw data stays on their devices.
-
-### ⚡ Why This Matters: The Shift to InfiniteZero
-
-| Feature | Traditional AI (Big Tech & Frontier Labs) | Existing Federated Learning | InfiniteZero |
-| :--- | :--- | :--- | :--- |
-| **Data Location & Privacy** | Centralized servers. You build your own dataset and manage raw user data. | Partially distributed, still siloed. | **Raw data stays with you.** Training happens on devices; only model updates are shared. Optional privacy protections exist and are being strengthened. |
-| **Control & Ownership** | One company controls the process. The platform owns the data. | A third-party orchestrator. The platform still manages it. | **Coordinated on a public blockchain.** Smart contracts enforce the rules, not a company. During testing, the core team still manages protocol settings. |
-| **Transparency** | None. | Limited. | **Full, immutable blockchain record.** |
-| **Scalability & Impact** | High (centralized). AI improves your product only. | Limited. | **Designed for hundreds of millions to billions of devices.** AI improves every app, every user, every model. |
-| **Access & Value** | Gatekept by budget. The platform captures all value. | Controlled by third parties. | **Open to all.** Anyone can join as a participant; new models pass an approval step during testing. Rewards go to the people who run the network. |
-
----
-
-## 🚀 Getting Started — Pick Your Path
-
-Start with the guide that matches what you already do.
+## Pick your path
 
 | You are… | Start here |
 | :--- | :--- |
-| **DevNet participant** — you want to run a node or join a training round | 📘 [Getting started on DevNet 1.0](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md) |
-| **Model trainer** — you have a model + dataset | 📘 [What can I train?](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md) — fit, what to bring, the training round, pre-start checklist |
-| **Application developer** — you want to plug an app in | 📘 [Client onboarding](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md) and [Services](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/services.md) — custom training/audit/aggregation services per model |
-| **Partner or community** — evaluating whether to join | 📘 [Partner introduction](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md) — roles, hardware, costs, what's settled vs. undecided |
-| **Contributor** — code, docs, research, translation | 🛠 [Good first issues](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) · [Contributing guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md) · [Roadmap](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md) |
+| **Node operator**: you want to run a validator or join a training round | [Getting started on DevNet 1.0](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md) |
+| **Model trainer**: you have a model and a dataset | [What can I train?](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md) |
+| **App developer**: you want to plug an app in | [Client onboarding](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md) · [Services](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/services.md) |
+| **Partner or community**: you're weighing up a trial | [Partner introduction](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md) |
+| **Contributor**: code, docs, research or translation | [Good first issues](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) · [Contributing guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md) |
 
-📘 [All documentation](https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation)
+## Why it matters
 
----
+Most of the world's useful data sits at the edge: on phones, in clinics, on farms and in sensors. Today, using it means moving it to someone else's servers and trusting whoever runs them. Even federated learning usually needs a central coordinator deciding who joins and how.
 
-## 💻 For Users
+InfiniteZero replaces that coordinator with an open protocol, so anyone can train a model with data they never see, and anyone can contribute without giving their data away.
 
-When you use an app that plugs in to InfiniteZero, your everyday activity — movement, choices, patterns — quietly helps train AI that belongs to everyone.
+| Domain | What becomes possible |
+| :--- | :--- |
+| 🏥 **Health** | Models that learn from patients everywhere, not only those who can pay for premium care |
+| 🌱 **Agriculture** | AI that learns from farmers in every climate |
+| 📚 **Education** | Tools that improve from students everywhere, not only in well-funded schools |
+| ⚡ **Energy** | Grids and devices that learn from every home and region |
+| 🤖 **Devices and robotics** | Machines that train together without handing control to a central operator |
 
-Your raw data stays on your device. You're not a product. You're a contributor to something shared.
+We also take one bigger question seriously: whether intelligence that reflects all of humanity needs to be built with all of humanity. InfiniteZero is a way to test that. Either way, it makes AI more open.
 
-*Think of it less like using a service, and more like leaving a book better than you found it.*
+## How we work
 
----
+- **Out in the open.** Plans, proposals and decisions are written up in [issues](https://github.com/InfiniteZeroFoundation/DevNet/issues) and [discussions](https://github.com/InfiniteZeroFoundation/DevNet/discussions), including summaries of our calls.
+- **Contributors own their work.** Each issue has an owner, and anyone can pick up an open one.
+- **Governance grows with the network.** During testing, the core team manages protocol settings. On-chain community governance is planned after mainnet.
 
-## 🔷 Built on Ethereum
+## Who builds it
 
-InfiniteZero builds on Ethereum — open, decentralised, with no central authority. The network is secured by validators. Governance happens in the open today, with on-chain community governance planned after mainnet.
+InfiniteZero is built by an open community of researchers, developers and contributors on four continents. It began in the University of Oxford's Human-Centred Computing group, and it has grown well beyond it.
 
-#### 🍓 Built for Low-Cost Hardware
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="DevNet contributors" />
+</a>
 
-We're aiming for validators to run on affordable, energy-efficient hardware like the [Raspberry Pi](https://www.raspberrypi.com/), lowering barriers to participation and enabling a more decentralised network. This hasn't been tested on a Raspberry Pi yet.
+**Supported by** Edge City (SHIFT Grants), Cosmos Institute and Foresight Institute (AI Nodes). Thank you, and thanks also to the UC Berkeley RDI Summit and the Decentralized Research Center for featuring our work.
 
----
+## Get involved
 
-## 👥 The Team
+There's a place for you whatever you're good at:
 
-A small team of researchers, developers, and open-source contributors spanning 4 continents — humble origins, rooted in Oxford's Human-Centered Computing division, home to Emeritus Sir Tim Berners-Lee and Sir Nigel Shadbolt. Many years of quiet building. Now it's live.
+- 🔹 **Protocol and core:** consensus, coordination, smart contracts
+- 🔹 **Cryptography and privacy:** encryption, differential privacy
+- 🔹 **Developer experience:** SDKs, docs, integration paths
+- 🔹 **Applied AI:** training pipelines, evaluation, federated optimisation
+- 🔹 **Community and governance:** onboarding, translation, open deliberation
 
----
-
-## 🏆 Recognition
-
-| Award | Detail |
-|-------|--------|
-| 🎓 **University of Oxford** | Founded in Computer Science, Division of Human-Centered Computing — home to Sir Nigel Shadbolt and Emeritus Sir Tim Berners-Lee, inventor of the World Wide Web |
-| 🏅 **Edge City Grant** | Supported by the Edge City team via SHIFT Grants |
-| 🎓 **UC Berkeley RDI Summit** | Selected for Speaker Presentation at the Summit on Responsible Decentralized Intelligence |
-| 🔬 **Foresight Institute** | Selected for the AI Nodes Programme |
-| 🔬 **Decentralized Research Center** | Featured by the DRC, recently funded by the Ethereum Foundation |
-| 🏅 **Cosmos Institute — Grantee** | Early development grant, supported by Brendan McCord |
-
----
-
-## 🤝 Get Involved
-
-In addition to our core team, a small group of open-source builders already work with us. Each contributes in the area they know best. Some write protocol code. Some work on the cryptography. Some design the developer experience. No one does everything. Each does a small piece.
-
-Individually, these are small contributions. Together, they've made something none of us could have built alone.
-
-These builders join because the network addresses something for them missing in AI today, and their work reflects the values they already hold.
-
-If that resonates, there's a place for you here — matched to what you already do best.
-
-**Ways to build with us:**
-
-- 🔹 **Protocol & Core** — consensus, privacy, edge coordination
-- 🔹 **Cryptography & Privacy** — encrypted pattern aggregation, local-first guarantees
-- 🔹 **Developer Experience** — SDKs, docs, integration paths for app builders
-- 🔹 **Applied AI** — model training pipelines, evaluation, federated optimisation
-- 🔹 **Community & Governance** — open deliberation, contributor onboarding, grants
-
-→ **Start contributing:** [good first issues](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) · [contributing guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md)\
-→ **Questions and chat:** [Telegram](https://t.me/+h46VS3AnO384ZGI8) (main channel) · [Signal](https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky)\
-→ **Bugs and ideas:** [GitHub issues](https://github.com/InfiniteZeroFoundation/DevNet/issues)\
+→ **Start:** [good first issues](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) · [contributing guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md)\
+→ **Talk to us:** [Telegram](https://t.me/+h46VS3AnO384ZGI8) · [Signal](https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky) · [GitHub discussions](https://github.com/InfiniteZeroFoundation/DevNet/discussions)\
 → **Partnerships:** [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com)
 
-*You don't have to ask permission to start. Pick the area that's already yours, and build.*
+**Support the work:** donations fund test infrastructure and contributor time. [Donate on Giveth](https://giveth.io/project/infinitezero-network), where donations are often matched.
 
----
-
-## 🌱 Support Us
-
-We're raising funds to scale the network on [Giveth](https://giveth.io/project/infinitezero-network) — a zero-fee crypto donation platform. Donations are regularly matched, meaning a small contribution goes a long way.
-
-Every dollar you contribute doesn't just fund the work — it helps prove that AI infrastructure built for everyone, by everyone, is possible. You're not a donor. You're a founding contributor to something that belongs to no one and benefits everyone.
-
-➡️ [Support us on Giveth](https://giveth.io/project/infinitezero-network)
+*You don't need permission to start. Pick the part that's already yours, and build.*
 
 ---
 
 <div align="center">
 
-*InfiniteZero Foundation — open AI infrastructure, built by everyone, for everyone.*  
-*Open protocol · Built in the open · © 2026*
+*InfiniteZero: open AI infrastructure, built by everyone, for everyone.*<br>
+*Open protocol · Built in the open · Apache-2.0*
 
 </div>
