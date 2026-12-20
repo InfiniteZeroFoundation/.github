@@ -28,15 +28,24 @@ federated learning coordinated by smart contracts on Ethereum.<br>
 
 </details>
 
-## What InfiniteZero is
+## InfiniteZero at a glance
 
-- **Training happens where the data lives.** Phones, sensors, clinics and farms train a shared model on their own data. Only model updates leave the device; raw data never does.
-- **No central coordinator.** Smart contracts on Ethereum run each training round, and staked validators check and combine the updates. Validators who cheat can lose their stake.
-- **Open by default.** The protocol, the models it trains and the record of every round are public.
+One network, one loop: people train a shared model on their own data, validators check and combine the results, and smart contracts on Ethereum keep everyone honest.
 
+```mermaid
+flowchart LR
+    A["Data owners<br/>train on their own data"] -->|model updates| B["Auditors<br/>score each update"]
+    B -->|approved updates| C["Aggregators<br/>combine them"]
+    C --> D["Shared model"]
+    D -->|next round| A
+    E["Smart contracts on Ethereum<br/>run each round, hold stakes,<br/>record every step"] -.- A
+    E -.- B
+    E -.- C
 ```
-Your device learns locally  →  Model updates join the network  →  Shared AI models improve for everyone
-```
+
+- **Training happens where the data lives.** Only model updates leave the device; raw data never does.
+- **No central coordinator.** Staked validators do the checking and combining, and validators who cheat can lose their stake.
+- **Open by default.** The code, the models and the record of every round are public.
 
 ## Principles
 
@@ -45,6 +54,17 @@ Your device learns locally  →  Model updates join the network  →  Shared AI 
 - **Owned by the people who run it.** No ICO and no VC allocation. Tokens go to the people who run the network.
 - **Decided in the open.** Proposals, decisions and call summaries live in public issues and discussions.
 - **Runs on hardware people already have,** down to a Raspberry Pi.
+
+## One project, many parts
+
+| Part | What it is | Where |
+| :--- | :--- | :--- |
+| **Protocol** | The smart contracts that run each training round, hold stakes and record results | [DevNet](https://github.com/InfiniteZeroFoundation/DevNet) · [`foundry/`](https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/foundry) |
+| **Network** | DevNet, the live test network on Optimism Sepolia | [Getting started](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md) |
+| **Tools** | `dincli` (command line) and `dind` (node daemon) for running each role | [DevNet docs](https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation) |
+| **Research** | The white paper and open design notes | [White paper](https://github.com/InfiniteZeroFoundation/White-Paper) · [Design notes](https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Developer/design) |
+| **Proposals** | How changes to the protocol are put forward and agreed | [Issues](https://github.com/InfiniteZeroFoundation/DevNet/issues) and [discussions](https://github.com/InfiniteZeroFoundation/DevNet/discussions) · [Protocol proposals (DPP)](https://github.com/InfiniteZeroFoundation/DIN-Protocol-Proposals-DPP) |
+| **People** | Everyone who builds, tests and runs it | [Contributors](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) · [Chat](https://t.me/+h46VS3AnO384ZGI8) |
 
 ## Where we are today
 
