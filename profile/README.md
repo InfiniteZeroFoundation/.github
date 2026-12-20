@@ -1,13 +1,10 @@
-# InfiniteZero
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
+  <img alt="InfiniteZero: bring AI to the data, not the data to AI. An open protocol for federated learning, coordinated by smart contracts on Ethereum." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+</picture>
 
 <p align="center">
-An open protocol for training shared AI models on data where it lives:<br>
-federated learning coordinated by smart contracts on Ethereum.<br>
-<b><i>Bring AI to the data, not the data to AI.</i></b>
-</p>
-
-<p align="center">
-🧪 <a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Try the DevNet</a> · 🛠 <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Contribute</a> · 💬 <a href="https://t.me/+h46VS3AnO384ZGI8">Join the chat</a> · ❤️ <a href="https://giveth.io/project/infinitezero-network">Support</a>
+<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Try the DevNet</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Contribute</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">Join the chat</a> · <a href="https://giveth.io/project/infinitezero-network">Support</a></b>
 </p>
 
 <p align="center">
@@ -22,7 +19,7 @@ federated learning coordinated by smart contracts on Ethereum.<br>
 > **InfiniteZero shares learning, not data.**
 
 <details>
-<summary>🌐 Read in 25 other languages</summary>
+<summary>Read in 25 other languages</summary>
 
 [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
 
@@ -32,17 +29,12 @@ federated learning coordinated by smart contracts on Ethereum.<br>
 
 One network, one loop. A model owner opens a training round, clients train the shared model on their own data, staked validators check and combine the results, and smart contracts on Ethereum hold the stakes and record each round.
 
-```mermaid
-flowchart LR
-    M["Model owner<br/>funds and opens a round"] --> A["Clients<br/>train on their own data"]
-    A -->|model updates| B["Auditors<br/>score each update"]
-    B -->|approved updates| C["Aggregators<br/>combine them"]
-    C --> D["Shared model"]
-    D -->|next round| A
-    E["Smart contracts on Ethereum<br/>hold stakes and record each round"] -.- M
-    E -.- B
-    E -.- C
-```
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
+  <img alt="How a training round works: a model owner opens a round, clients train on their own data and send model updates, auditors score each update, aggregators combine the approved ones into the shared model, which goes back to clients for the next round. Smart contracts on Ethereum hold stakes and record each round." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+</picture>
+</p>
 
 - **Training happens where the data lives.** Only model updates leave the device; raw data never does.
 - **No single gatekeeper for results.** Staked validators check and combine every update, and validators who cheat can lose their stake.
@@ -58,11 +50,11 @@ InfiniteZero puts that coordination in an open protocol, so a model can learn fr
 
 | Where this could help | |
 | :--- | :--- |
-| 🏥 **Health** | Models that learn from patients everywhere, not only those who can pay for premium care |
-| 🌱 **Agriculture** | AI that learns from farmers in every climate |
-| 📚 **Education** | Tools that improve from students everywhere, not only in well-funded schools |
-| ⚡ **Energy** | Grids and devices that learn from every home and region |
-| 🤖 **Devices and robotics** | Machines that train together without handing control to a central operator |
+| **Health** | Models that learn from patients everywhere, not only those who can pay for premium care |
+| **Agriculture** | AI that learns from farmers in every climate |
+| **Education** | Tools that improve from students everywhere, not only in well-funded schools |
+| **Energy** | Grids and devices that learn from every home and region |
+| **Devices and robotics** | Machines that train together without handing control to a central operator |
 
 We think AI that reflects all of humanity may need to be built with all of humanity. InfiniteZero is one open way to find out.
 
@@ -74,20 +66,30 @@ We think AI that reflects all of humanity may need to be built with all of human
 - **Privacy is still in progress.** Model updates are public today; encryption and differential privacy are being designed in the open.
 - **Next:** an invite-only cohort, then a public testnet, then mainnet. No ICO and no VC allocation are planned; rewards are designed to go to the people who run the network.
 
-📄 [White paper](https://github.com/InfiniteZeroFoundation/White-Paper) · 🗺 [Roadmap](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md) · 📘 [All documentation](https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation)
+[White paper](https://github.com/InfiniteZeroFoundation/White-Paper) · [Roadmap](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md) · [All documentation](https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation)
 
 ## Get involved
 
-| Start here | |
-| :--- | :--- |
-| **Run a node**: validate or join a training round | [Getting started on DevNet 1.0](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md) |
-| **Train a model**: you have a model and a dataset | [What can I train?](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md) |
-| **Connect an app**: your users' devices become clients | [Client onboarding](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md) · [Services](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/services.md) |
-| **Bring a community**: you have data and a problem to work on | [Partner introduction](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md) |
-| **Contribute**: code, cryptography, research, docs, translation or community | [Good first issues](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) · [Contributing guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md) |
+<table>
+<tr>
+<td width="33%" valign="top"><b>Run a node</b><br>Validate updates or join a training round on the test network.<br><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Getting started →</a></td>
+<td width="33%" valign="top"><b>Train a model</b><br>Bring a model and a dataset, and train it across the network.<br><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">What can I train? →</a></td>
+<td width="33%" valign="top"><b>Connect an app</b><br>Let your users' devices take part as clients.<br><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">Client onboarding →</a></td>
+</tr>
+<tr>
+<td valign="top"><b>Bring a community</b><br>You have data and a problem worth solving together.<br><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">Partner introduction →</a></td>
+<td valign="top"><b>Contribute</b><br>Code, cryptography, research, docs, translation or community.<br><a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Good first issues →</a></td>
+<td valign="top"><b>Talk to us</b><br><a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">Discussions</a><br><a href="mailto:abrahamnash@protonmail.com">abrahamnash@protonmail.com</a></td>
+</tr>
+</table>
 
-**Talk to us:** [Telegram](https://t.me/+h46VS3AnO384ZGI8) · [Signal](https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky) · [GitHub discussions](https://github.com/InfiniteZeroFoundation/DevNet/discussions) · [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com)\
-**Support the work:** donations fund test infrastructure and contributor time. [Donate on Giveth](https://giveth.io/project/infinitezero-network), where donations are often matched.
+<p>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="Good first issues" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="Last commit" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
+</p>
+
+New here? Read the [contributing guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md). **Support the work:** donations fund test infrastructure and contributor time. [Donate on Giveth](https://giveth.io/project/infinitezero-network), where donations are often matched.
 
 ## How we work
 

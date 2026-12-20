@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="t d">
+<title id="t">How an InfiniteZero training round works</title>
+<desc id="d">A model owner opens a round. Clients train on their own data and send model updates. Auditors score each update, aggregators combine the approved ones into the shared model, which goes back to clients for the next round. Smart contracts on Ethereum hold stakes and record each round.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#59636E"/></marker></defs>
+<rect x="1" y="1" width="1198" height="538" rx="20" fill="#F6F8FA" stroke="#D0D7DE"/>
+<circle r="9" fill="#0969DA" opacity="0"><set attributeName="opacity" to="1" begin="0s"/><animateMotion dur="7s" repeatCount="indefinite" path="M480,118 L920,118 L920,318 L480,318 Z"/></circle>
+<circle r="9" fill="#0969DA" opacity="0"><set attributeName="opacity" to="0.5" begin="3.5s"/><animateMotion dur="7s" begin="3.5s" repeatCount="indefinite" path="M480,118 L920,118 L920,318 L480,318 Z"/></circle>
+<line x1="262" y1="118" x2="356" y2="118" stroke="#59636E" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="602" y1="118" x2="798" y2="118" stroke="#59636E" stroke-width="2.5" marker-end="url(#ah)"/><text x="700" y="100" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#59636E">model updates</text>
+<line x1="920" y1="168" x2="920" y2="268" stroke="#59636E" stroke-width="2.5" marker-end="url(#ah)"/><text x="936" y="224" text-anchor="start" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#59636E">approved</text>
+<line x1="798" y1="318" x2="602" y2="318" stroke="#59636E" stroke-width="2.5" marker-end="url(#ah)"/><text x="700" y="346" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#59636E">combined</text>
+<line x1="480" y1="268" x2="480" y2="168" stroke="#59636E" stroke-width="2.5" marker-end="url(#ah)"/><text x="464" y="224" text-anchor="end" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#59636E">next round</text>
+<rect x="40" y="70" width="222" height="96" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+<text x="151.0" y="112.0" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#1F2328">Model owner</text>
+<text x="151.0" y="142.0" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#59636E">opens a round</text>
+<rect x="360" y="70" width="240" height="96" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+<text x="480.0" y="112.0" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#1F2328">Clients</text>
+<text x="480.0" y="142.0" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#59636E">train on their own data</text>
+<rect x="800" y="70" width="240" height="96" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+<text x="920.0" y="112.0" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#1F2328">Auditors</text>
+<text x="920.0" y="142.0" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#59636E">score each update</text>
+<rect x="800" y="270" width="240" height="96" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+<text x="920.0" y="312.0" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#1F2328">Aggregators</text>
+<text x="920.0" y="342.0" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#59636E">combine approved ones</text>
+<rect x="360" y="270" width="240" height="96" rx="14" fill="#DDF4FF" stroke="#0969DA" stroke-width="2"/>
+<text x="480.0" y="312.0" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#1F2328">Shared model</text>
+<text x="480.0" y="342.0" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#59636E">improves every round</text>
+<line x1="151" y1="166" x2="151" y2="470" stroke="#59636E" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="920" y1="366" x2="920" y2="430" stroke="#59636E" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="151" y1="470" x2="260" y2="470" stroke="#59636E" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="260" y="430" width="880" height="80" rx="14" fill="#FFFFFF" stroke="#1F2328" stroke-width="2"/>
+<text x="700" y="464" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2328">Smart contracts on Ethereum</text>
+<text x="700" y="492" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#59636E">hold stakes, check each phase, record every round in public</text>
+</svg>
