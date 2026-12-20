@@ -1,96 +1,89 @@
-# विकेंद्रीकृत इंटेलिजेंस नेटवर्क (DIN)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
+  <img alt="InfiniteZero: AI को डेटा तक ले जाएँ, डेटा को AI तक नहीं। फ़ेडरेटेड लर्निंग के लिए एक खुला प्रोटोकॉल, जिसका समन्वय Ethereum पर स्मार्ट कॉन्ट्रैक्ट करते हैं।" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+</picture>
+<sub>यह पृष्ठ AI की सहायता से <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">अंग्रेज़ी संस्करण</a> से अनूदित किया गया है। हिन्दी भाषियों के सुधारों का स्वागत है।</sub>
 
-**विकेंद्रीकृत इंटेलिजेंस नेटवर्क (DIN)** एक **गोपनीयता-संरक्षित, विकेंद्रीकृत अवसंरचना** है जिसे व्यक्तियों को उनके व्यक्तिगत डेटा पर **पूर्ण स्वामित्व और नियंत्रण** देने के लिए डिज़ाइन किया गया है, जबकि **नैतिक और स्केलेबल ए.आई. विकास** को सक्षम बनाता है। केंद्रीयकृत प्रणालियों के विपरीत, DIN यह सुनिश्चित करता है कि **डेटा कभी भी उपयोगकर्ता के डिवाइस (फोन, लैपटॉप, या टैबलेट) से बाहर न जाए** और **मध्यस्थों को समाप्त कर देता है** जो व्यक्तिगत जानकारी से लाभ प्राप्त करते हैं।
+<p align="center">
+<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">DevNet आज़माएँ</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">योगदान दें</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">चैट से जुड़ें</a> · <a href="https://giveth.io/project/infinitezero-network">सहयोग करें</a></b>
+</p>
 
-DIN **सुरक्षित, संप्रभु डेटा संग्रहण**, **परस्पर जुड़ने योग्य ए.आई. पाइपलाइनों** और **विकेंद्रीकृत प्रोत्साहनों** के लिए **आधारभूत संरचना** प्रदान करता है, जो शोधकर्ताओं, डेवलपर्स और संगठनों को **गोपनीयता से समझौता किए बिना ए.आई. उपकरणों का निर्माण** करने की अनुमति देता है। इसका **मॉड्यूलर डिज़ाइन** इसे **विभिन्न क्षेत्रों में लागू करने योग्य** बनाता है।
+<p align="center">
+<img alt="Ethereum पर निर्मित" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
+<img alt="लाइसेंस: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
+<img alt="University of Oxford में स्थापित" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
+<img alt="4 महाद्वीपों के योगदानकर्ताओं द्वारा निर्मित" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
+</p>
 
-संक्षेप में, DIN **अग्रणी ए.आई. अनुसंधान और वास्तविक दुनिया के अनुप्रयोगों** को **डेटा स्वामित्व, गोपनीयता, नैतिक ए.आई. और सार्वजनिक भलाई अवसंरचना** को प्राथमिकता देते हुए जोड़ता है।
+> इंटरनेट ने जानकारी साझा की।\
+> ओपन सोर्स ने कोड साझा किया।\
+> **InfiniteZero सीख साझा करता है, डेटा नहीं।**
 
----
+<details>
+<summary>अन्य भाषाओं में पढ़ें</summary>
 
-## संप्रभु डेटा और ए.आई. विकास को सक्षम बनाना
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
 
-DIN विकेंद्रीकृत डेटा पारिस्थितिकी तंत्र और **स्व-शासित पहचान नेटवर्क** का समर्थन करता है, जिससे डेटा मालिकों और ए.आई. डेवलपर्स को विश्वासहीन सहयोग में शामिल होना आसान होता है। यह सक्षम बनाता है:
+</details>
 
-- **डेटा मालिकों और ए.आई. डेवलपर्स के लिए:** गोपनीयता बनाए रखते हुए **सुरक्षित डेटा मुद्रीकरण**। कच्चे डेटा को साझा करने के बजाय, प्रतिभागी **एन्क्रिप्टेड मॉडल अपडेट्स** का आदान-प्रदान करते हैं, यह सुनिश्चित करते हुए कि **डेटा की संप्रभुता और गोपनीयता** संरक्षित रहे।
-- **विकेंद्रीकृत अवसंरचना:** नेटवर्क को एक विकेंद्रीकृत वैलिडेटर सिस्टम द्वारा संरक्षित किया जाता है, जिसका अर्थ है कि **केंद्रीकृत सर्वरों या तृतीय-पक्ष मध्यस्थों पर निर्भरता नहीं** है। यह पारिस्थितिकी तंत्र में विश्वास और सुरक्षा सुनिश्चित करता है।
+## यह कैसे काम करता है
 
-**हालिया रुझानों से पहले, जो बड़े GPU-आधारित मॉडलों को महत्व देते हैं, यह हमेशा आर्थिक और अनुसंधान दृष्टिकोण से छोटे और अधिक कुशल मॉडलों को प्राथमिकता देना समझदारी थी। मूर के नियम और मौलिक अर्थशास्त्र यह सुझाते हैं कि कम संसाधनों में अधिक काम करना—बड़ी मात्रा में और कम लागत पर—बेहतर परिणाम देता है। DIN इस दृष्टिकोण को ध्यान में रखते हुए डिज़ाइन किया गया है, और यह एक ऐसे भविष्य का समर्थन करता है जहाँ स्केलेबल, कुशल ए.आई. अवसंरचना केंद्रीयकृत कंप्यूटेशन पर निर्भर हुए बिना फल-फूल सकती है।**
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
+  <img alt="एक ट्रेनिंग राउंड कैसे चलता है: मॉडल का मालिक एक राउंड खोलता है, क्लाइंट अपने डेटा पर ट्रेनिंग करके मॉडल अपडेट भेजते हैं, ऑडिटर हर अपडेट को स्कोर देते हैं, एग्रीगेटर स्वीकृत अपडेट को साझा मॉडल में मिलाते हैं, जो अगले राउंड के लिए क्लाइंट के पास वापस जाता है। Ethereum पर स्मार्ट कॉन्ट्रैक्ट स्टेक रखते हैं और हर राउंड को रिकॉर्ड करते हैं।" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+</picture>
+</p>
 
----
+- **ट्रेनिंग वहीं होती है जहाँ डेटा रहता है।** डिवाइस से सिर्फ़ मॉडल अपडेट बाहर जाते हैं; कच्चा डेटा कभी नहीं।
+- **नतीजों पर किसी एक द्वारपाल का नियंत्रण नहीं।** स्टेक रखने वाले वैलिडेटर हर अपडेट की जाँच करते हैं और उन्हें मिलाते हैं, और धोखा देने वाले वैलिडेटर अपना स्टेक खो सकते हैं।
+- **सार्वजनिक रिकॉर्ड।** कोड और हर राउंड का ऑन-चेन रिकॉर्ड सभी के लिए खुला है।
 
-## समावेशी डेटा अर्थव्यवस्थाएँ
+## आज हम कहाँ हैं
 
-**ब्लॉकचेन** प्रौद्योगिकी ने सामाजिक और आर्थिक प्रणालियों को फिर से संरचित करने के लिए नई संभावनाओं को खोला है। मध्यस्थों को हटाकर, इसने अधिक **समावेशी, सहयोगात्मक मॉडल** को सक्षम किया है। DIN इन नवाचारों का लाभ उठाता है ताकि डेटा पारिस्थितिकी तंत्रों में व्यक्तियों को सशक्त बनाया जा सके, यह सुनिश्चित करते हुए कि योगदानकर्ताओं को मूल्य वापस किया जाए, बजाय इसके कि केंद्रीकृत संस्थाएँ इसका शोषण करें।
+> **DevNet 2.0 पर हमारा पहला राउंड चल रहा है।** दिसंबर 2026 में, नौ एग्रीगेटर, नौ ऑडिटर और नौ क्लाइंट ने, जो योगदानकर्ताओं की अपनी मशीनों पर चल रहे हैं, जिनमें एक Raspberry Pi 5 भी शामिल है, मिलकर एक साझा मॉडल की ट्रेनिंग शुरू की। शुरुआती स्थानीय मॉडलों ने 92 से 95% स्कोर किया।
 
-यह **विकेंद्रीकृत नेटवर्क संरचना** द्वारा संभव है, जिसे वैलिडेटर्स द्वारा संरक्षित किया जाता है और **साइबिल हमलों** से बचाया जाता है। यह संरचना यह सुनिश्चित करती है कि कोई एकल संस्था प्रणाली को हावी या हेरफेर नहीं कर सकती जब तक कि वह नेटवर्क के बहुमत (>50%) पर नियंत्रण न कर ले—**सुरक्षा, निष्पक्षता और विश्वास** बनाए रखते हुए।
+- **DevNet 1.0 लाइव है** Optimism Sepolia टेस्ट नेटवर्क पर, केवल टेस्ट टोकन के साथ। बग और रीसेट की उम्मीद रखें।
+- **प्राइवेसी पर काम अभी जारी है।** मॉडल अपडेट आज सार्वजनिक हैं; एन्क्रिप्शन और डिफ़रेंशियल प्राइवेसी खुले तौर पर डिज़ाइन की जा रही हैं।
+- **आगे:** केवल आमंत्रण वाला एक समूह, फिर एक सार्वजनिक टेस्टनेट, फिर मेननेट।
 
-DIN एक **सार्वजनिक भलाई** के रूप में कार्य करता है, जो **विकेंद्रीकृत हितों** के साथ संरेखित है। इसकी संरचना एकल पार्टी या निगम को लाभ पहुंचाने के लिए नहीं बनाई गई है, बल्कि यह सामूहिक रूप से सेवा करने के लिए डिज़ाइन की गई है—ऐसी अवसंरचना प्रदान करती है जो मूल्य सृजन और वितरण के लिए पारदर्शी, समावेशी और केंद्रीयकरण के खिलाफ प्रतिरोधी है।
+**पहले समूह से जुड़ें।** DevNet 2.0 लॉन्च होने के बाद, हम लगभग दस वैलिडेटर को अपने साथ नेटवर्क चलाने के लिए आमंत्रित करेंगे। इनमें से एक जगह चाहिए? [समूह वाले issue में हमें बताएँ](https://github.com/InfiniteZeroFoundation/DevNet/issues/423)।
 
-पारंपरिक डेटा अर्थव्यवस्थाओं में, संपत्ति अक्सर संकेंद्रित हो जाती है, जिससे योगदानकर्ताओं को उचित रूप से मुआवजा नहीं मिलता। DIN इसे बदलता है, **समावेशी और वृत्ताकार अर्थव्यवस्थाएँ** सक्षम करता है, जहाँ **डेटा मालिकों** को **स्थिरकॉइन** के रूप में पुरस्कार मिलते हैं, और **ए.आई.-आधारित अंतर्दृष्टियाँ** पुनः **सामान और सेवाओं** में पुनर्निवेश की जाती हैं—पारिस्थितिकी तंत्र में मूल्य सृजन करती हैं।
+## शुरू करें
 
----
+<table>
+<tr>
+<td width="33%" valign="top"><b>इस्तेमाल करें</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">नोड चलाएँ</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">मॉडल ट्रेन करें</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">ऐप जोड़ें</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">कोई समुदाय लाएँ</a></td>
+<td width="33%" valign="top"><b>समझें</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/White-Paper">व्हाइट पेपर</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">दस्तावेज़ीकरण</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">रोडमैप</a></td>
+<td width="33%" valign="top"><b>जुड़ें</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">नए लोगों के लिए आसान काम</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">योगदान गाइड</a><br>
+<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">चर्चाएँ</a><br>
+<a href="https://giveth.io/project/infinitezero-network">Giveth पर सहयोग करें</a></td>
+</tr>
+</table>
 
-## 🛠️ स्थिर अवसंरचना, स्थिरकॉइन लेन-देन
+<p>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="योगदानकर्ता" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="नए लोगों के लिए आसान काम" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="आख़िरी कमिट" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
+</p>
 
-हमारा विकेंद्रीकृत नेटवर्क एक **प्रूफ-ऑफ-स्टेक** तंत्र द्वारा संरक्षित है, जिसमें वैलिडेटर्स **नेटवर्क की विश्वसनीयता और अखंडता** बनाए रखने के लिए **एक नATIVE टोकन** पर दांव लगाते हैं। यह टोकन एक अटकल-आधारित संपत्ति के रूप में नहीं डिज़ाइन किया गया है, बल्कि एक उपयोगिता के रूप में डिज़ाइन किया गया है जो अवसंरचना के मौलिक संचालन का समर्थन करता है।
+## इसे कौन बनाता है
 
-**पीयर-टू-पीयर (P2P) लेन-देन**—जैसे डेटा मालिकों और ए.आई. मॉडल प्रशिक्षकों के बीच—के लिए नेटवर्क **स्थिरकॉइन** के उपयोग का समर्थन करता है। ये मुद्राएँ **नेटिव** नहीं हैं, लेकिन **फियाट-पीग्ड डिजिटल एसेट्स** हैं जो **पारदर्शिता** और **वित्तीय स्थिरता** प्रदान करती हैं, जिससे प्रतिभागियों के लिए मूल्य अनुमानित होता है और वोलाटिलिटी कम होती है।
+चार महाद्वीपों के शोधकर्ताओं और डेवलपर्स का एक खुला समुदाय। InfiniteZero की शुरुआत ऑक्सफ़र्ड विश्वविद्यालय के ह्यूमन-सेंटर्ड कंप्यूटिंग (Human-Centred Computing) समूह में हुई थी और अब यह उससे बहुत आगे बढ़ चुका है।
 
-यह संरचना डेवलपर्स को ऐसे ऐप्स बनाने की अनुमति देती है जो **सिस्टम का उपयोग करके डेटा को सीधे मुद्रीकरण** करते हैं—बिना Web3-नेटिव टोकन्स का प्रबंधन किए या उपयोगकर्ताओं को ब्लॉकचेन जटिलता से अवगत कराए। ऐप बिल्डर्स **नेटवर्क शुल्कों** का एक हिस्सा कमाकर राजस्व उत्पन्न कर सकते हैं, जो स्वचालित रूप से ऐप्लिकेशन स्तर पर लौटता है, जिससे **विन-विन डायनेमिक** बनती है जो पारिस्थितिकी तंत्र की वृद्धि और स्थिर प्रोत्साहन को सुनिश्चित करती है।
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="DevNet योगदानकर्ता" />
+</a>
 
----
+**सहयोग मिला** Edge City (SHIFT Grants) और Cosmos Institute से, और UC Berkeley RDI Summit तथा Decentralized Research Center ने इसे प्रस्तुत किया। धन्यवाद।
 
-## DIN की प्रमुख विशेषताएँ
-
-- **स्व-शासित डेटा स्वामित्व**  
-  अपने डेटा पर नियंत्रण रखें और स्व-शासित अवसंरचना में सुरक्षित रूप से ए.आई. ट्रेनिंग करें। कोई केंद्रीय प्राधिकरण आपके डेटा को नियंत्रित नहीं करता।
-
-- **फेडरेटेड लर्निंग के साथ विकेंद्रीकृत ए.आई. ट्रेनिंग**  
-  **फेडरेटेड लर्निंग (FL)** का उपयोग करके ए.आई. मॉडल प्रशिक्षित करें, जहाँ केवल एन्क्रिप्टेड अपडेट्स (कच्चे डेटा नहीं) साझा किए जाते हैं। यह गोपनीयता सुनिश्चित करता है और विकेंद्रीकृत प्रतिभागियों के बीच सहयोग को सक्षम बनाता है।
-
-- **उच्च-आवृत्ति विश्वासहीन प्रोत्साहन**  
-  नेटवर्क में सीधे अपनी भागीदारी के लिए स्थिरकॉइन पुरस्कार अर्जित करें, बिना किसी मध्यस्थ के। विश्वासहीन लेन-देन यह सुनिश्चित करते हैं कि सभी योगदानकर्ताओं को उचित मुआवजा मिले।
-
----
-
-## हमारी प्रगति और मान्यता
-
-DIN ने पहले ही महत्वपूर्ण प्रगति की है, जो हमारे काम की गुणवत्ता और क्षमता को दर्शाता है:
-
-- हमें **कॉसमॉस इंस्टीट्यूट** से **$5,000 का माइक्रोग्रांट** प्राप्त हुआ, जिसने हमारे प्रारंभिक विकास और टीम गठन में महत्वपूर्ण समर्थन प्रदान किया। कॉसमॉस इंस्टीट्यूट के बारे में और जानें: [https://cosmos-institute.org/](https://cosmos-institute.org/)
-- हम **ज़िम्मेदार विकेंद्रीकृत इंटेलिजेंस (RDI) समिट** में **प्रस्तुत करने के लिए चयनित** हुए थे, जहाँ हम **100 से अधिक आवेदकों** में से चुने गए थे। हमारी प्रस्तुति को **ऑक्सफोर्ड विश्वविद्यालय के कंप्यूटर विज्ञान विभाग** द्वारा इस लिंक्डइन पोस्ट में हाइलाइट किया गया:  
-  [https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-- **डिसेंट्रलाइज्ड रिसर्च सेंटर (DRC)** द्वारा मान्यता प्राप्त, जो **Q1 2025 में Ethereum Foundation** द्वारा वित्तपोषित हुआ है, हमारे विकेंद्रीकरण और ए.आई. पर किए गए कार्य के लिए। DRC ने हमारे योगदान को इस लिंक्डइन पोस्ट में प्रदर्शित किया:  
-  [https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-
-ये मील के पत्थर हमारे प्रतिबद्धता को दर्शाते हैं कि हम एक विकेंद्रीकृत ए.आई. पारिस्थितिकी तंत्र बना रहे हैं जो अनुसंधान उत्कृष्टता और सामुदायिक सहयोग पर आधारित है।
-
----
-
-## फाउंडेशन और शासन
-
-**DIN फाउंडेशन** एक गैर-लाभकारी संगठन है जो प्रोटोकॉल की वृद्धि और विकास के लिए समर्पित है। जैसे Ethereum की तरह, नेटवर्क **स्वामित्वहीन** है, जिसमें कोई केंद्रीय प्राधिकरण इसे नियंत्रित नहीं करता है। प्रोटोकॉल को एक वैश्विक समुदाय द्वारा बनाए रखा जाता है और विकेंद्रीकृत वैलिडेटर नेटवर्क द्वारा संरक्षित किया जाता है। यह सुनिश्चित करता है कि पारिस्थितिकी तंत्र लचीला और स्व-निर्भर हो, अब और भविष्य में भी।
-
----
-
-## श्वेत पत्र अन्वेषण करें
-
-आप हमारे पूरे दृष्टिकोण और तकनीकी विवरणों को DIN श्वेत पत्र में देख सकते हैं:
-
-[https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf](https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf)
-
----
-
-## शामिल हों
-
-विकेंद्रीकृत ए.आई. और **स्व-शासित डेटा अर्थव्यवस्थाओं** के भविष्य को आकार देने में हमारा साथ दें। चाहे आप एक डेवलपर, शोधकर्ता या उत्साही हों, आपकी भागीदारी अंतर ला सकती है।
-
-- **योगदान करें:** प्रोटोकॉल को विकसित और सुधारने में मदद करें – योगदान दिशानिर्देश देखें।  
-- **साझा करें:** हमारे प्रोजेक्ट के बारे में और जानें।  
-- **संपर्क करें:** हमसे [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) पर संपर्क करें।
-
----
-
-© 2025 विकेंद्रीकृत इंटेलिजेंस नेटवर्क (DIN)  
-*ए.आई. का विकेंद्रीकरण, स्व-शासित डेटा सक्षम करना, और भरोसेमंद नवाचार को बढ़ावा देना।*
+<sub>InfiniteZero का पुराना नाम DIN था; यह नाम अब भी कोड में दिखता है। संपर्क: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

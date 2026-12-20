@@ -1,98 +1,89 @@
-# **Decentralizēta Intelekta Tīkls (DIN)**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
+  <img alt="InfiniteZero: nogādājiet MI pie datiem, nevis datus pie MI. Atvērts federētās mācīšanās protokols, ko koordinē viedlīgumi Ethereum tīklā." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+</picture>
+<sub>Šī lapa ir tulkota no <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">angļu valodas versijas</a> ar mākslīgā intelekta palīdzību. Dzimtās valodas runātāju labojumi ir laipni gaidīti.</sub>
 
-**Decentralizēta Intelekta Tīkls (DIN)** ir **privātumu aizsargājoša, decentralizēta infrastruktūra**, kas izstrādāta, lai dotu indivīdiem **pilnu īpašumtiesību un kontroli pār viņu personīgajiem datiem**, vienlaikus veicinot **ētisku un mērogojamu mākslīgā intelekta (MI) attīstību**. Atšķirībā no centralizētām sistēmām, DIN nodrošina, ka **dati nekad nepamet lietotāja ierīci** (tālrunis, portatīvais dators vai planšetdators) un **novērš starpniekus**, kuri pelna uz personīgās informācijas rēķina.
+<p align="center">
+<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Izmēģiniet DevNet</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Piedalieties</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">Pievienojieties sarunai</a> · <a href="https://giveth.io/project/infinitezero-network">Atbalstiet</a></b>
+</p>
 
-DIN nodrošina **pamatu arhitektūru** **drošai, suverēnai datu glabāšanai**, **savietojamiem MI datu plūsmām** un **decentralizētām motivācijām**, kas ļauj pētniekiem, izstrādātājiem un organizācijām **veidot MI rīkus, neiznīcinot privātumu**. Tās **modulārais dizains** ļauj to **pielāgot dažādās jomās**.
+<p align="center">
+<img alt="Veidots uz Ethereum" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
+<img alt="Licence: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
+<img alt="Dibināts University of Oxford" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
+<img alt="Veido dalībnieki 4 kontinentos" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
+</p>
 
-Īsumā, DIN **savieno jaunākos MI pētījumus un reālo pasauli**, vienlaikus piešķirot priekšroku **datu īpašumtiesībām, privātumam, ētiskajam MI un sabiedriskajām labumiem**.
+> Internets dalījās ar informāciju.\
+> Atvērtais kods dalījās ar kodu.\
+> **InfiniteZero dalās ar mācīšanos, nevis ar datiem.**
 
----
+<details>
+<summary>Lasīt citās valodās</summary>
 
-## **Pilnvarojoši Suverēni Dati un MI Attīstība**
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
 
-DIN atbalsta **decentralizētas datu ekosistēmas** un **pašpārvaldes identitātes tīklus**, padarot vieglāku datu īpašniekiem un MI izstrādātājiem uzticēties savstarpējai sadarbībai. Tas ļauj:
+</details>
 
-- **Datu īpašniekiem un MI izstrādātājiem:** Droša datu monetizācija, saglabājot privātumu. Tā vietā, lai dalītos ar neapstrādātiem datiem, dalībnieki apmainās ar **šifrētiem modeļu atjauninājumiem**, nodrošinot, ka tiek saglabātas gan datu suverenitāte, gan privātums.
-- **Decentralizēta infrastruktūra:** Tīklu aizsargā **decentralizēta validatori sistēma**, tas nozīmē, ka nav nepieciešama uzticēšanās centralizētiem serveriem vai trešajām pusēm. Tas nodrošina uzticamību un drošību visā ekosistēmā.
+## Kā tas darbojas
 
-**Pirms jaunākajiem trendiem, kas akcentē lielu mērogu GPU balstītos modeļus, vienmēr ir bijusi gan ekonomiska, gan pētnieciska jēga dot priekšroku mazākiem, efektīvākiem modeļiem. Moore likums un pamatota ekonomika liecina, ka darīt vairāk ar mazāk — lielākā mērogā un zemākām izmaksām — nodrošina labākus rezultātus. DIN ir izstrādāts, ņemot to vērā, atbalstot nākotni, kur mērogojama, efektīva MI infrastruktūra var uzplaukt bez atkarības no centralizētiem skaitļošanas resursiem.**
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
+  <img alt="Kā notiek apmācības kārta: modeļa īpašnieks atver kārtu, klienti apmāca modeli ar saviem datiem un nosūta modeļa atjauninājumus, auditori novērtē katru atjauninājumu, agregatori apvieno apstiprinātos atjauninājumus kopīgā modelī, kas atgriežas pie klientiem nākamajai kārtai. Viedlīgumi Ethereum tīklā glabā ķīlas un reģistrē katru kārtu." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+</picture>
+</p>
 
----
+- **Apmācība notiek tur, kur atrodas dati.** Ierīci atstāj tikai modeļa atjauninājumi; neapstrādātie dati – nekad.
+- **Nav viena rezultātu vārtsarga.** Validatori, kas iemaksājuši ķīlu, pārbauda un apvieno katru atjauninājumu, un validatori, kas krāpjas, var zaudēt savu ķīlu.
+- **Publisks ieraksts.** Kods un katras kārtas ieraksts blokķēdē ir pieejami ikvienam.
 
-## **Iekļaujošas Datu Ekonomikas**
+## Kur esam šodien
 
-Blockchain tehnoloģija ir atvērusi jaunas iespējas pārbūvēt sociālās un ekonomiskās sistēmas. Izmantojot starpnieku noņemšanu, tā ļāvusi radīt iekļaujošus un sadarbības modeļus. DIN izmanto šīs inovācijas, lai pilnvarotu indivīdus datu ekosistēmās, nodrošinot, ka vērtība tiek atgriezta dalībniekiem, nevis iegūta no centralizētiem subjektiem.
+> **Pašlaik notiek mūsu pirmā DevNet 2.0 kārta.** 2026. gada decembrī deviņi agregatori, deviņi auditori un deviņi klienti, kas darbojas pašu dalībnieku datoros, tostarp uz Raspberry Pi 5, sāka kopā apmācīt kopīgu modeli. Pirmie lokālie modeļi sasniedza rezultātu no 92 līdz 95 %.
 
-Tas ir iespējams pateicoties **decentralizētai tīkla arhitektūrai**, kuru aizsargā validatori un kura ir aizsargāta pret Sybil uzbrukumiem. Šī struktūra nodrošina, ka nevienai pusei nav iespējas dominēt vai manipulēt ar sistēmu, ja tai nav vairāk nekā 50% tīkla kontroli — tas nodrošina **drošību, taisnīgumu un uzticēšanos**.
+- **DevNet 1.0 darbojas** Optimism Sepolia testa tīklā, tikai ar testa žetoniem. Gaidiet kļūdas un atiestatīšanu.
+- **Privātums vēl tiek veidots.** Pašlaik modeļa atjauninājumi ir publiski; šifrēšana un diferenciālais privātums tiek izstrādāti atklāti.
+- **Tālāk:** grupa tikai ar ielūgumiem, pēc tam publisks testa tīkls, tad pamattīkls (mainnet).
 
-DIN darbojas kā **sabiedriskais labums**, kas ir saskaņots ar **decentralizētiem interesēm**. Tās arhitektūra nav izstrādāta, lai kalpotu kādai vienai pusei vai korporācijai, bet gan kalpotu kolektīvam — nodrošinot infrastruktūru vērtības radīšanai un izplatīšanai, kas ir caurspīdīga, iekļaujoša un izturīga pret centralizāciju.
+**Pievienojieties pirmajai grupai.** Kad DevNet 2.0 tiks palaists, mēs uzaicināsim aptuveni desmit validatorus kopā ar mums uzturēt tīklu. Vēlaties kādu no vietām? [Paziņojiet mums grupas pieteikumā (issue)](https://github.com/InfiniteZeroFoundation/DevNet/issues/423).
 
-Tradicionālās datu ekonomikās bagātība parasti koncentrējas, bieži atstājot dalībniekus bez taisnīgas atlīdzības. DIN to maina, nodrošinot **iekļaujošu un cirkulāru ekonomiku**, kur datu īpašnieki tiek apbalvoti ar stablecoin, un MI nodrošinātās atziņas tiek reinvestētas precēs un pakalpojumos — radot vērtību visā ekosistēmā.
+## Sāciet
 
----
+<table>
+<tr>
+<td width="33%" valign="top"><b>Lietojiet</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Palaidiet mezglu</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">Apmāciet modeli</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">Pievienojiet lietotni</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">Atvediet kopienu</a></td>
+<td width="33%" valign="top"><b>Iepazīstiet</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/White-Paper">Baltā grāmata (white paper)</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">Dokumentācija</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">Attīstības plāns</a></td>
+<td width="33%" valign="top"><b>Pievienojieties</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Uzdevumi iesācējiem</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">Līdzdalības ceļvedis</a><br>
+<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">Diskusijas</a><br>
+<a href="https://giveth.io/project/infinitezero-network">Atbalstiet platformā Giveth</a></td>
+</tr>
+</table>
 
-## 🛠️ **Stabila Infrastruktūra, Stablecoin Transakcijas**
+<p>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="Dalībnieki" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="Uzdevumi iesācējiem" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="Pēdējā izmaiņa" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
+</p>
 
-Mūsu decentralizētais tīkls tiek nodrošināts, izmantojot **Proof of Stake** mehānismu, kur validatori iegulda **vietējo žetonu**, lai uzturētu tīkla uzticamību un integritāti. Šis žetons nav paredzēts spekulatīviem ieguldījumiem, bet kā lietderīgs rīks, kas atbalsta infrastruktūras pamatdarbību.
+## Kas to veido
 
-**P2P (peer-to-peer) apmaiņa** — piemēram, starp datu īpašniekiem un MI modeļu treneriem — atbalsta **stablecoin** izmantošanu. Šie valūtas vienības **nav vietējās** ekosistēmā, bet tie ir pazīstami, fiat piesaistīti digitālie aktīvi, kas nodrošina prognozējamu vērtību un samazina svārstības dalībniekiem.
+Atvērta pētnieku un izstrādātāju kopiena četros kontinentos. InfiniteZero aizsākās Oksfordas Universitātes Human-Centred Computing (uz cilvēku orientētas skaitļošanas) grupā un kopš tā laika ir krietni pāraudzis tās robežas.
 
-Šī arhitektūra ļauj izstrādātājiem izveidot lietojumprogrammas, kas **monetizē datus tieši** — bez nepieciešamības pārvaldīt Web3 vietējos žetonus vai iepazīstināt lietotājus ar blockchain sarežģītību. Lietojumprogrammu izstrādātāji var viegli gūt ienākumus, iegūstot daļu no **tīkla maksu**, kas tiek ģenerētas, izmantojot viņu pakalpojumus. Šīs maksas automātiski tiek atgrieztas lietojumprogrammu slānim, radot **win-win dinamiku**, kas atbalsta gan ekosistēmas izaugsmi, gan ilgtspējīgu motivācijas saskaņošanu.
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="DevNet dalībnieki" />
+</a>
 
-Izdalot infrastruktūras darbības (nodrošinātas ar vietējiem žetonu likmēm) no ekonomiskās aktivitātes (ko virza stablecoin), tīkls nodrošina **tehnisko uzticamību, finanšu stabilitāti un izstrādātājiem draudzīgu monetizāciju** — tas viss ir svarīgi, lai darbinātu reālās pasaules MI iespēju decentralizētās lietojumprogrammas.
+**Atbalsta** Edge City (SHIFT Grants) un Cosmos Institute, un projektu ir prezentējuši UC Berkeley RDI Summit un Decentralized Research Center. Paldies.
 
----
-
-## **DIN Galvenās Īpašības**
-
-- **Pašpārvaldes Datu Īpašums**  
-  Kontrolējiet un piederiet saviem datiem, ļaujot droši apmācīt MI decentralizētā infrastruktūrā. Nav nevienas centrālās iestādes, kas uzraudzītu vai kontrolētu jūsu datus.
-
-- **Decentralizēta MI Apmācība ar Federētu Mācīšanos**  
-  Apmāciet MI modeļus, izmantojot Federēto Mācīšanos (FL), kur tiek dalīti tikai **šifrēti atjauninājumi** (ne neapstrādāti dati). Tas nodrošina privātumu un atvieglo sadarbību starp decentralizētiem dalībniekiem.
-
-- **Augstfrekvences Bezatbildes Motivācijas**  
-  Iegūstiet stablecoin atlīdzību tieši par dalību tīklā, bez starpniekiem, kas ņem procentus. Bezatbildes transakcijas nodrošina taisnīgu atlīdzību visiem dalībniekiem.
-
----
-
-## **Mūsu Sasniegumi un Atzīšana**
-
-DIN jau ir guvusi ievērojamus panākumus, kas atspoguļo mūsu darba kvalitāti un potenciālu:
-
-- Piešķirta **5 000 USD mikrogrants no Cosmos institūta** Oksfordā, kas nodrošināja būtisku atbalstu mūsu sākotnējai attīstībai un komandas izveidei. Uzziniet vairāk par Cosmos institūtu šeit: [https://cosmos-institute.org/](https://cosmos-institute.org/).
-- Bijām **izvēlēti prezentēšanai Summitē par Atbildīgu Decentralizētu Intelektu (RDI) Berklijā**, izceļoties starp vairāk nekā 100 pieteicējiem. Mūsu prezentācija tika papildus izcelta Oksfordas universitātes Datorzinātņu departamenta LinkedIn ierakstā:  
-  [https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-- Atzīts **Decentralizētā Pētījumu Centra (DRC)** — nesen finansēts 2025. gada pirmajā ceturksnī ar Ethereum Foundation — par mūsu ieguldījumu decentralizācijā un MI. DRC dalījās ar mūsu ieguldījumu šajā LinkedIn ierakstā:  
-  [https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-
-Šie sasniegumi nostiprina mūsu apņemšanos veidot decentralizētu MI ekosistēmu, kas balstīta uz izcilību pētījumos un kopienas sadarbību.
-
----
-
-## **Fonds un Pārvaldība**
-
-**DIN Fonds** ir bezpeļņas organizācija, kas veltīta protokola izaugsmei un attīstībai. Tāpat kā Ethereum, tīkls ir bez īpašnieka, bez centrālās iestādes, kas to kontrolē. Protokolu uztur globāla kopiena un aizsargā decentralizēta validatori sistēma. Tas nodrošina, ka ekosistēma ir izturīga un pašpietiekama, gan tagad, gan nākotnē.
-
----
-
-## **Izpētiet Baltu Grāmatu**
-
-Pilnu mūsu vīziju un tehniskos datus varat izpētīt DIN Baltajā Grāmatā:
-
-[https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf](https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf)
-
----
-
-## **Piedalieties**
-
-Pievienojieties mums, lai veidotu decentralizēta MI un pašpārvaldes datu ekonomikas nākotni. Neatkarīgi no tā, vai esat izstrādātājs, pētnieks vai entuziasts, jūsu ieguldījums var padarīt atšķirību.
-
-- **Piedalieties:** Palīdziet attīstīt un uzlabot protokolu — skatīt ieguldījumu vadlīnijas.  
-- **Iesaistieties:** Uzziniet vairāk par projektu mūsu tīmekļa vietnē.  
-- **Sadarbojieties:** Sazinieties ar mums pa e-pastu [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com).  
-
----
-
-© 2025 Decentralizēta Intelekta Tīkls (DIN)  
-*Decentralizējam MI, nodrošinām pašpārvaldes datus un veicinām uzticības inovācijas.*
+<sub>Agrāk InfiniteZero sauca par DIN; šis nosaukums joprojām parādās kodā. Kontakti: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

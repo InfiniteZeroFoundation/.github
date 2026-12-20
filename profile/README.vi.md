@@ -1,99 +1,89 @@
-# **Mạng Lưới Trí Tuệ Phi Tập Trung (DIN)**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
+  <img alt="InfiniteZero: đưa AI đến với dữ liệu, chứ không đưa dữ liệu đến với AI. Một giao thức mở cho học liên kết (federated learning), được điều phối bởi các hợp đồng thông minh trên Ethereum." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+</picture>
+<sub>Trang này được dịch từ <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">bản tiếng Anh</a> với sự hỗ trợ của AI. Chúng tôi hoan nghênh người bản ngữ góp ý chỉnh sửa.</sub>
 
-**Mạng Lưới Trí Tuệ Phi Tập Trung (DIN)** là một **hệ thống phi tập trung bảo vệ quyền riêng tư** được thiết kế để cung cấp cho cá nhân **quyền sở hữu và kiểm soát đầy đủ dữ liệu cá nhân** của họ, đồng thời thúc đẩy **phát triển AI có đạo đức và có thể mở rộng**. Khác với các hệ thống tập trung, DIN đảm bảo rằng **dữ liệu không bao giờ rời khỏi thiết bị của người dùng** (điện thoại, máy tính xách tay hoặc máy tính bảng) và **loại bỏ các trung gian** kiếm lời từ thông tin cá nhân.
+<p align="center">
+<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Dùng thử DevNet</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Đóng góp</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">Tham gia trò chuyện</a> · <a href="https://giveth.io/project/infinitezero-network">Ủng hộ</a></b>
+</p>
 
-DIN cung cấp **kiến trúc nền tảng** cho **lưu trữ dữ liệu bảo mật và chủ quyền**, **các pipeline AI có thể tương tác**, và **các phần thưởng phi tập trung**, cho phép các nhà nghiên cứu, nhà phát triển và tổ chức **xây dựng các công cụ AI mà không làm tổn hại đến quyền riêng tư**. Thiết kế **mô-đun** của nó làm cho nó **có thể áp dụng ở nhiều lĩnh vực khác nhau**.
+<p align="center">
+<img alt="Xây dựng trên Ethereum" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
+<img alt="Giấy phép: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
+<img alt="Thành lập tại Đại học Oxford" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
+<img alt="Được xây dựng bởi những người đóng góp trên 4 châu lục" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
+</p>
 
-Tóm lại, DIN **kết nối nghiên cứu AI tiên tiến với các ứng dụng thực tế** trong khi ưu tiên **quyền sở hữu dữ liệu, quyền riêng tư, AI có đạo đức và cơ sở hạ tầng vì lợi ích cộng đồng**.
+> Internet đã chia sẻ thông tin.\
+> Mã nguồn mở đã chia sẻ mã.\
+> **InfiniteZero chia sẻ việc học, không chia sẻ dữ liệu.**
 
----
+<details>
+<summary>Đọc bằng các ngôn ngữ khác</summary>
 
-## **Trao quyền cho Dữ liệu Chủ quyền và Phát triển AI**
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
 
-DIN hỗ trợ các hệ sinh thái dữ liệu phi tập trung và mạng lưới danh tính tự chủ, giúp chủ sở hữu dữ liệu và nhà phát triển AI dễ dàng hợp tác mà không cần tin tưởng. Nó cho phép:
+</details>
 
-- **Dành cho Chủ Sở Hữu Dữ Liệu và Nhà Phát Triển AI:** Kiếm tiền từ dữ liệu trong khi bảo vệ quyền riêng tư. Thay vì chia sẻ dữ liệu thô, các bên tham gia trao đổi **cập nhật mô hình đã mã hóa**, đảm bảo cả **chủ quyền dữ liệu và quyền riêng tư** đều được bảo vệ.
-- **Hạ Tầng Phi Tập Trung:** Mạng được bảo vệ bởi một hệ thống **các xác thực viên phi tập trung**, có nghĩa là không phụ thuộc vào các máy chủ tập trung hoặc các bên trung gian. Điều này đảm bảo sự tin cậy và bảo mật trong toàn hệ sinh thái.
+## Cách hoạt động
 
-**Trước những xu hướng gần đây nhấn mạnh các mô hình GPU quy mô lớn, từ lâu việc ưu tiên các mô hình nhỏ gọn và hiệu quả hơn đã có lý về mặt kinh tế và nghiên cứu. Định lý Moore và các nguyên lý kinh tế cơ bản chỉ ra rằng việc làm nhiều hơn với ít hơn — ở quy mô lớn hơn và chi phí thấp hơn — sẽ mang lại kết quả tốt hơn. DIN được thiết kế với điều này trong tâm trí, hỗ trợ một tương lai nơi hạ tầng AI hiệu quả và có thể mở rộng phát triển mà không phụ thuộc vào tính toán tập trung.**
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
+  <img alt="Cách một vòng huấn luyện diễn ra: chủ sở hữu mô hình mở một vòng, các máy khách huấn luyện trên dữ liệu của chính mình và gửi bản cập nhật mô hình, các kiểm toán viên chấm điểm từng bản cập nhật, các bộ tổng hợp kết hợp những bản được chấp thuận vào mô hình chung, và mô hình này quay lại các máy khách cho vòng tiếp theo. Các hợp đồng thông minh trên Ethereum giữ tiền đặt cọc và ghi lại từng vòng." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+</picture>
+</p>
 
----
+- **Việc huấn luyện diễn ra ở nơi dữ liệu nằm.** Chỉ các bản cập nhật mô hình rời khỏi thiết bị; dữ liệu thô thì không bao giờ.
+- **Không có người gác cổng duy nhất cho kết quả.** Các trình xác thực đã đặt cọc kiểm tra và kết hợp mọi bản cập nhật, và trình xác thực gian lận có thể mất tiền đặt cọc.
+- **Hồ sơ công khai.** Mã nguồn và hồ sơ trên chuỗi của mỗi vòng đều mở cho bất kỳ ai.
 
-## **Nền Kinh Tế Dữ Liệu Bao Quát**
+## Chúng tôi đang ở đâu
 
-Công nghệ blockchain đã mở ra những khả năng mới trong việc tái cấu trúc các hệ thống xã hội và kinh tế. Bằng cách loại bỏ các trung gian, nó đã mở đường cho những mô hình hợp tác và bao quát hơn. DIN tận dụng những đổi mới này để trao quyền cho cá nhân trong các hệ sinh thái dữ liệu, đảm bảo rằng giá trị được trả lại cho các đóng góp thay vì bị các thực thể tập trung chiếm đoạt.
+> **Vòng DevNet 2.0 đầu tiên của chúng tôi đang diễn ra.** Vào tháng 12 năm 2026, chín bộ tổng hợp, chín kiểm toán viên và chín máy khách, chạy trên chính máy của những người đóng góp, trong đó có một chiếc Raspberry Pi 5, đã bắt đầu cùng nhau huấn luyện một mô hình chung. Các mô hình cục bộ ban đầu đạt 92 đến 95%.
 
-Điều này có thể thực hiện được nhờ vào **kiến trúc mạng phi tập trung**, được bảo vệ bởi các xác thực viên và chống lại các cuộc tấn công Sybil. Cấu trúc này đảm bảo rằng không có một thực thể đơn lẻ nào có thể chi phối hoặc thao túng hệ thống mà không kiểm soát được phần lớn (>50%) mạng — đảm bảo **bảo mật, công bằng và niềm tin**.
+- **DevNet 1.0 đang hoạt động** trên mạng thử nghiệm Optimism Sepolia, chỉ với token thử nghiệm. Có thể gặp lỗi và việc đặt lại mạng.
+- **Quyền riêng tư vẫn đang được hoàn thiện.** Hiện nay các bản cập nhật mô hình là công khai; mã hóa và quyền riêng tư vi sai (differential privacy) đang được thiết kế một cách công khai.
+- **Tiếp theo:** một nhóm chỉ dành cho người được mời, sau đó là testnet công khai, rồi đến mainnet.
 
-DIN hoạt động như một **hàng hóa công cộng**, phù hợp với **lợi ích phi tập trung**. Kiến trúc của nó không được thiết kế để mang lại lợi ích cho một bên hay công ty duy nhất, mà là để phục vụ tập thể — cung cấp cơ sở hạ tầng cho việc tạo ra và phân phối giá trị minh bạch, bao quát và chống lại sự tập trung hóa.
+**Tham gia nhóm đầu tiên.** Khi DevNet 2.0 ra mắt, chúng tôi sẽ mời khoảng mười trình xác thực cùng vận hành mạng với chúng tôi. Bạn muốn một trong những vị trí đó? [Hãy cho chúng tôi biết trong issue về nhóm này](https://github.com/InfiniteZeroFoundation/DevNet/issues/423).
 
-Trong các nền kinh tế dữ liệu truyền thống, tài sản thường bị tập trung, khiến người đóng góp không được đền bù công bằng. DIN thay đổi điều này bằng cách cho phép **các nền kinh tế bao quát và tuần hoàn**, nơi các chủ sở hữu dữ liệu nhận phần thưởng bằng **stablecoins**, và các thông tin do AI tạo ra được tái đầu tư vào hàng hóa và dịch vụ — tạo ra giá trị trong toàn bộ hệ sinh thái.
+## Bắt đầu
 
----
+<table>
+<tr>
+<td width="33%" valign="top"><b>Sử dụng</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Chạy một nút</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">Huấn luyện một mô hình</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">Kết nối một ứng dụng</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">Đưa một cộng đồng tham gia</a></td>
+<td width="33%" valign="top"><b>Tìm hiểu</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/White-Paper">Sách trắng</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">Tài liệu</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">Lộ trình</a></td>
+<td width="33%" valign="top"><b>Tham gia</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Issue phù hợp cho người mới</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">Hướng dẫn đóng góp</a><br>
+<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">Thảo luận</a><br>
+<a href="https://giveth.io/project/infinitezero-network">Ủng hộ trên Giveth</a></td>
+</tr>
+</table>
 
-## 🛠️ **Hạ Tầng Ổn Định, Giao Dịch Stablecoin**
+<p>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="Người đóng góp" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="Issue phù hợp cho người mới" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="Commit gần nhất" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
+</p>
 
-Mạng phi tập trung của chúng tôi được bảo vệ thông qua cơ chế **Proof of Stake**, nơi các xác thực viên đặt cược một **token nội bộ** để duy trì tính ổn định và sự toàn vẹn của mạng. Token này không được thiết kế như một tài sản đầu cơ, mà là một công cụ hỗ trợ các hoạt động cơ bản của hạ tầng.
+## Ai xây dựng dự án
 
-Đối với **giao dịch ngang hàng (P2P)**, chẳng hạn như giữa chủ sở hữu dữ liệu và các huấn luyện viên mô hình AI, mạng hỗ trợ việc sử dụng **stablecoins**. Các loại tiền tệ này **không phải là token nội bộ** của hệ sinh thái nhưng là các tài sản kỹ thuật số được gắn với fiat, cung cấp giá trị dự đoán được và giảm thiểu sự biến động cho các bên tham gia.
+Một cộng đồng mở gồm các nhà nghiên cứu và nhà phát triển trên bốn châu lục. InfiniteZero khởi đầu tại nhóm Human-Centred Computing (Điện toán lấy con người làm trung tâm) của Đại học Oxford và đã phát triển vượt xa phạm vi đó.
 
-Kiến trúc này cho phép các nhà phát triển xây dựng các ứng dụng **kiếm tiền từ dữ liệu trực tiếp** — mà không cần phải quản lý các token Web3 hoặc làm người dùng phức tạp với công nghệ blockchain. Những người xây dựng ứng dụng có thể dễ dàng tạo ra doanh thu bằng cách nhận một phần của **phí mạng** được tạo ra từ việc sử dụng dịch vụ của họ. Các khoản phí này sẽ tự động được trả lại cho lớp ứng dụng, tạo ra một **mô hình win-win** hỗ trợ cả sự phát triển của hệ sinh thái và sự điều chỉnh động lực bền vững.
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="Những người đóng góp cho DevNet" />
+</a>
 
-Bằng cách tách các hoạt động cơ sở hạ tầng (được bảo vệ thông qua việc đặt cược token nội bộ) khỏi các hoạt động kinh tế (được điều khiển bởi stablecoins), mạng đảm bảo **sự ổn định về mặt kỹ thuật, tài chính và khả năng kiếm tiền thân thiện với nhà phát triển** — tất cả những yếu tố quan trọng để kích hoạt các ứng dụng phi tập trung sử dụng AI trong thế giới thực.
+**Được hỗ trợ bởi** Edge City (SHIFT Grants) và Cosmos Institute, và được giới thiệu tại UC Berkeley RDI Summit và Decentralized Research Center. Xin cảm ơn.
 
----
-
-## **Các Tính Năng Chính của DIN**
-
-- **Sở Hữu Dữ Liệu Tự Chủ**  
-  Kiểm soát và sở hữu dữ liệu của chính bạn, cho phép huấn luyện AI an toàn trong một cơ sở hạ tầng phi tập trung. Không có cơ quan trung ương nào giám sát hoặc kiểm soát dữ liệu của bạn.
-
-- **Huấn Luyện AI Phi Tập Trung với Học Máy Liên Kết (Federated Learning)**  
-  Huấn luyện các mô hình AI bằng **Học Máy Liên Kết (FL)**, nơi chỉ có các **cập nhật đã mã hóa** (không phải dữ liệu thô) được chia sẻ. Điều này đảm bảo rằng quyền riêng tư được bảo vệ trong khi vẫn tạo điều kiện cho sự hợp tác giữa các bên tham gia phi tập trung.
-
-- **Khuyến Khích Không Cần Tin Cậy với Tần Suất Cao**  
-  Nhận phần thưởng stablecoin trực tiếp cho sự tham gia của bạn vào mạng, mà không có trung gian nào lấy phần trăm. Các giao dịch không cần tin cậy đảm bảo sự đền bù công bằng cho tất cả các đóng góp.
-
----
-
-## **Tiến Trình và Nhận Diện Của Chúng Tôi**
-
-DIN đã đạt được những bước tiến quan trọng, phản ánh chất lượng và tiềm năng công việc của chúng tôi:
-
-- Được trao **5000 USD từ Quỹ Micro của Viện Cosmos** ở Oxford, hỗ trợ thiết yếu cho sự phát triển ban đầu và việc thành lập nhóm. Tìm hiểu thêm về Viện Cosmos tại: [https://cosmos-institute.org/](https://cosmos-institute.org/).
-- **Chọn trình bày tại Hội nghị Trí Tuệ Phi Tập Trung Có Trách Nhiệm (RDI) ở Berkeley**, vượt qua hơn 100 ứng viên. Bài trình bày của chúng tôi còn được Bộ Khoa Học Máy Tính của Đại học Oxford làm nổi bật trong bài đăng LinkedIn này:  
-  [https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rc=p1](https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rc=p1)
-- Được **Trung Tâm Nghiên Cứu Phi Tập Trung (DRC)** công nhận — gần đây được tài trợ trong Quý 1 năm 2025 bởi Quỹ Ethereum — vì công trình của chúng tôi về phi tập trung và AI. DRC đã giới thiệu các đóng góp của chúng tôi trong bài đăng LinkedIn này:  
-  [https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rc=p1](https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rc=p1)
-
-Những cột mốc này củng cố cam kết của chúng tôi trong việc xây dựng một hệ sinh thái AI phi tập trung, dựa trên sự xuất sắc trong nghiên cứu và hợp tác cộng đồng.
-
----
-
-## **Quỹ & Quản Trị**
-
-**Quỹ DIN** là một tổ chức phi lợi nhuận cam kết phát triển và tiến hóa giao thức. Giống như Ethereum, mạng lưới này không có chủ sở hữu, không có cơ quan trung ương kiểm soát. Giao thức được duy trì bởi cộng đồng toàn cầu và bảo mật bởi mạng lưới xác thực viên phi tập trung. Điều này đảm bảo rằng hệ sinh thái là linh hoạt và tự duy trì, cả bây giờ và trong tương lai.
-
----
-
-## **Khám Phá Bản White Paper**
-
-Bạn có thể khám phá tầm nhìn và chi tiết kỹ thuật đầy đủ của chúng tôi trong **DIN White Paper**:
-
-[https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf](https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf)
-
----
-
-## **Tham Gia**
-
-Hãy cùng chúng tôi định hình tương lai của AI phi tập trung và các nền kinh tế dữ liệu tự chủ. Dù bạn là nhà phát triển, nhà nghiên cứu hay người đam mê, đóng góp của bạn sẽ tạo ra sự khác biệt.
-
-- **Góp phần:** Giúp phát triển và cải thiện giao thức — xem các hướng dẫn đóng góp.  
-- **Tham gia:** Tìm hiểu thêm về dự án trên trang web của chúng tôi.  
-- **Hợp tác:** Liên hệ với chúng tôi qua email [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com).  
-
----
-
-© 2025 Mạng Lưới Trí Tuệ Phi Tập Trung (DIN)  
-*Phi tập trung AI, trao quyền dữ liệu tự chủ và thúc đẩy đổi mới không cần tin cậy.*
-
+<sub>InfiniteZero trước đây có tên là DIN; tên này vẫn xuất hiện trong mã nguồn. Liên hệ: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

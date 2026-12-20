@@ -1,99 +1,89 @@
-# Dezentrales Intelligentes Netzwerk (DIN)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
+  <img alt="InfiniteZero: KI zu den Daten bringen, nicht die Daten zur KI. Ein offenes Protokoll für föderiertes Lernen, koordiniert durch Smart Contracts auf Ethereum." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+</picture>
+<sub>Diese Seite wurde mit KI-Unterstützung aus der <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">englischen Fassung</a> übersetzt. Korrekturen von Muttersprachlerinnen und Muttersprachlern sind willkommen.</sub>
 
-Das **Dezentrale Intelligente Netzwerk (DIN)** ist eine **datenschutzfreundliche, dezentrale Infrastruktur**, die den Individuen **volle Kontrolle und Eigentum an ihren persönlichen Daten** bietet, während sie **ethische und skalierbare KI-Entwicklung** ermöglicht. Im Gegensatz zu zentralisierten Systemen stellt DIN sicher, dass **Daten niemals das Gerät des Nutzers (Smartphone, Laptop oder Tablet) verlassen** und **Vermittler, die von persönlichen Informationen profitieren, beseitigt werden**.
+<p align="center">
+<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">DevNet ausprobieren</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Mitwirken</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">Zum Chat</a> · <a href="https://giveth.io/project/infinitezero-network">Unterstützen</a></b>
+</p>
 
-DIN bietet die **grundlegende Architektur** für **sichere, souveräne Datenspeicherung**, **interoperable KI-Pipelines** und **dezentrale Anreize**, die es Forschern, Entwicklern und Organisationen ermöglichen, **KI-Tools zu entwickeln, ohne die Privatsphäre zu gefährden**. Sein **modulares Design** macht es **in verschiedenen Bereichen anwendbar**.
+<p align="center">
+<img alt="Gebaut auf Ethereum" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
+<img alt="Lizenz: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
+<img alt="Gegründet an der University of Oxford" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
+<img alt="Entwickelt von Mitwirkenden auf 4 Kontinenten" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
+</p>
 
-Kurz gesagt, DIN **überbrückt hochmoderne KI-Forschung und reale Anwendungen**, wobei es die **Eigentümerschaft von Daten, Datenschutz, ethische KI und Infrastruktur zum Wohl der Öffentlichkeit** priorisiert.
+> Das Internet teilte Informationen.\
+> Open Source teilte Code.\
+> **InfiniteZero teilt Lernen, nicht Daten.**
 
----
+<details>
+<summary>In anderen Sprachen lesen</summary>
 
-## Stärkung der Souveränen Daten und KI-Entwicklung
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
 
-DIN unterstützt dezentrale Datenökosysteme und selbstverwaltete Identitätsnetzwerke und erleichtert die vertrauenslose Zusammenarbeit zwischen Dateninhabern und KI-Entwicklern. Es ermöglicht:
+</details>
 
-- **Für Dateninhaber und KI-Entwickler:** Sichere Datenmonetarisierung bei gleichzeitiger Wahrung der Privatsphäre. Anstatt rohe Daten zu teilen, tauschen die Teilnehmer verschlüsselte Modell-Updates aus, wodurch sowohl die Datenhoheit als auch die Privatsphäre gewahrt bleiben.
-- **Dezentrale Infrastruktur:** Das Netzwerk wird durch ein dezentrales Validatorensystem geschützt, was bedeutet, dass keine Abhängigkeit von zentralisierten Servern oder Drittanbietern besteht. Dies gewährleistet Vertrauen und Sicherheit im gesamten Ökosystem.
+## So funktioniert es
 
-**Vor den jüngsten Trends, die große GPU-basierte Modelle betonen, war es sowohl wirtschaftlich als auch wissenschaftlich sinnvoll, kleinere, effizientere Modelle zu priorisieren. Das Moore'sche Gesetz und die Grundlagen der Wirtschaft legen nahe, dass es bessere Ergebnisse erzielt, mehr mit weniger zu tun – in größerem Maßstab und bei geringeren Kosten. DIN wurde mit diesem Gedanken entwickelt, um eine Zukunft zu unterstützen, in der skalierbare, effiziente KI-Infrastrukturen gedeihen können, ohne von zentralisierten Rechenressourcen abhängig zu sein.**
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
+  <img alt="Ablauf einer Trainingsrunde: Ein Modelleigentümer eröffnet eine Runde, Clients trainieren mit ihren eigenen Daten und senden Modell-Updates, Auditoren bewerten jedes Update, Aggregatoren führen die freigegebenen zum gemeinsamen Modell zusammen, das für die nächste Runde an die Clients zurückgeht. Smart Contracts auf Ethereum verwahren die Einsätze und protokollieren jede Runde." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+</picture>
+</p>
 
----
+- **Trainiert wird dort, wo die Daten liegen.** Nur Modell-Updates verlassen das Gerät, die Rohdaten nie.
+- **Keine einzelne Instanz entscheidet über Ergebnisse.** Validatoren mit hinterlegtem Einsatz prüfen und kombinieren jedes Update, und Validatoren, die betrügen, können ihren Einsatz verlieren.
+- **Öffentlich nachvollziehbar.** Der Code und die On-Chain-Aufzeichnung jeder Runde sind für alle einsehbar.
 
-## Inklusive Datenökonomien
+## Wo wir heute stehen
 
-Blockchain-Technologie hat neue Möglichkeiten zur Umstrukturierung sozialer und wirtschaftlicher Systeme eröffnet. Durch das Entfernen von Vermittlern hat sie inklusivere, kollaborative Modelle ermöglicht. DIN nutzt diese Innovationen, um Individuen innerhalb von Datenökosystemen zu stärken und sicherzustellen, dass der Wert an die Mitwirkenden zurückgegeben wird, anstatt von zentralisierten Entitäten extrahiert zu werden.
+> **Unsere erste DevNet-2.0-Runde läuft.** Im Dezember 2026 haben neun Aggregatoren, neun Auditoren und neun Clients, die auf den eigenen Rechnern der Mitwirkenden laufen, darunter ein Raspberry Pi 5, begonnen, gemeinsam ein Modell zu trainieren. Erste lokale Modelle erreichten 92 bis 95 %.
 
-Dies wird durch die **dezentrale Netzwerkarchitektur** ermöglicht, die durch Validatoren gesichert und gegen Sybil-Angriffe geschützt ist. Diese Struktur stellt sicher, dass keine einzelne Entität das System dominieren oder manipulieren kann, ohne mehr als 50 % des Netzwerks zu kontrollieren – was **Sicherheit, Fairness und Vertrauen** gewährleistet.
+- **DevNet 1.0 ist live** im Testnetz Optimism Sepolia, nur mit Test-Token. Rechne mit Fehlern und Zurücksetzungen.
+- **Der Datenschutz ist noch in Arbeit.** Modell-Updates sind derzeit öffentlich; Verschlüsselung und Differential Privacy werden öffentlich entworfen.
+- **Als Nächstes:** eine Kohorte nur auf Einladung, dann ein öffentliches Testnetz, dann das Mainnet.
 
-DIN funktioniert als **öffentliches Gut**, das mit **dezentralen Interessen** ausgerichtet ist. Die Architektur ist nicht darauf ausgelegt, einer einzelnen Partei oder Firma zu nutzen, sondern dient dem Kollektiv – sie stellt eine Infrastruktur für die Schaffung und Verteilung von Werten zur Verfügung, die transparent, inklusiv und resistent gegenüber Zentralisierung ist.
+**Sei Teil der ersten Kohorte.** Sobald DevNet 2.0 startet, laden wir etwa zehn Validatoren ein, das Netzwerk mit uns zu betreiben. Du möchtest einen der Plätze? [Sag es uns im Kohorten-Issue](https://github.com/InfiniteZeroFoundation/DevNet/issues/423).
 
-In traditionellen Datenökonomien ist Wohlstand oft konzentriert, was dazu führt, dass Mitwirkende ohne angemessene Vergütung bleiben. DIN ändert dies, indem es **inklusive und zirkuläre Ökonomien** ermöglicht, in denen Dateninhaber mit Stablecoins belohnt werden und KI-gesteuerte Einblicke in Waren und Dienstleistungen reinvestiert werden – wodurch Werte im gesamten Ökosystem generiert werden.
+## Loslegen
 
----
+<table>
+<tr>
+<td width="33%" valign="top"><b>Nutzen</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Einen Node betreiben</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">Ein Modell trainieren</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">Eine App anbinden</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">Eine Community mitbringen</a></td>
+<td width="33%" valign="top"><b>Verstehen</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/White-Paper">Whitepaper</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">Dokumentation</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">Roadmap</a></td>
+<td width="33%" valign="top"><b>Mitmachen</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Einsteigerfreundliche Issues</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">Leitfaden für Mitwirkende</a><br>
+<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">Diskussionen</a><br>
+<a href="https://giveth.io/project/infinitezero-network">Auf Giveth unterstützen</a></td>
+</tr>
+</table>
 
-## 🛠️ Stabile Infrastruktur, Stablecoin-Transaktionen
+<p>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="Mitwirkende" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="Einsteigerfreundliche Issues" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="Letzter Commit" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
+</p>
 
-Unser dezentrales Netzwerk wird durch einen **Proof of Stake**-Mechanismus gesichert, bei dem Validatoren einen **einheimischen Token** setzen, um die Zuverlässigkeit und Integrität des Netzwerks zu gewährleisten. Dieser Token ist nicht als spekulativer Vermögenswert gedacht, sondern als Dienstprogramm, das die grundlegenden Operationen der Infrastruktur unterstützt.
+## Wer es entwickelt
 
-Für **Peer-to-Peer (P2P)-Transaktionen** – wie die zwischen Dateninhabern und KI-Modelltrainern – unterstützt das Netzwerk die Verwendung von **Stablecoins**. Diese Währungen sind **nicht einheimisch** im Ökosystem, sondern bekannte, an Fiat-Währungen gekoppelte digitale Vermögenswerte, die den Teilnehmern vorhersehbare Werte bieten und die Volatilität reduzieren.
+Eine offene Gemeinschaft von Forschenden und Entwicklern auf vier Kontinenten. InfiniteZero entstand in der Gruppe für Human-Centred Computing der Universität Oxford und ist inzwischen weit über sie hinausgewachsen.
 
-Diese Architektur ermöglicht es Entwicklern, Anwendungen zu erstellen, die **Daten direkt monetarisieren** – ohne die Notwendigkeit, Web3-eigene Tokens zu verwalten oder die Benutzer der Komplexität der Blockchain auszusetzen. Anwendungsentwickler können Einnahmen einfacher erzielen, indem sie einen Anteil an den **Netzwerkgebühren** verdienen, die durch die Nutzung ihrer Dienste generiert werden. Diese Gebühren werden automatisch an die Anwendungsschicht zurückgegeben und schaffen eine **Win-Win-Dynamik**, die sowohl das Wachstum des Ökosystems als auch eine nachhaltige Anreizstruktur unterstützt.
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="Mitwirkende am DevNet" />
+</a>
 
-Indem die Infrastrukturoperationen (gesichert durch das Setzen des einheimischen Tokens) von der wirtschaftlichen Aktivität (getrieben durch Stablecoins) getrennt werden, gewährleistet das Netzwerk **technische Robustheit, finanzielle Stabilität und eine entwicklerfreundliche Monetarisierung** – alles entscheidend für den Betrieb von realen, dezentralen KI-Anwendungen.
+**Unterstützt von** Edge City (SHIFT Grants) und Cosmos Institute, vorgestellt beim UC Berkeley RDI Summit und vom Decentralized Research Center. Vielen Dank.
 
----
-
-## Wichtige Funktionen von DIN
-
-- **Selbstbestimmtes Eigentum an Daten**  
-  Kontrolliere und besitze deine Daten und ermögliche ein sicheres KI-Training innerhalb einer dezentralen Infrastruktur. Keine zentrale Autorität überwacht oder kontrolliert deine Daten.
-
-- **Dezentrales KI-Training mit Föderiertem Lernen**  
-  Trainiere KI-Modelle mit Föderiertem Lernen (FL), bei dem nur verschlüsselte Updates (nicht rohe Daten) geteilt werden. Dies gewährleistet Datenschutz und fördert gleichzeitig die Zusammenarbeit zwischen dezentralen Teilnehmern.
-
-- **Hochfrequente Vertrauenslose Anreize**  
-  Verdiene Stablecoin-Belohnungen direkt für deine Teilnahme am Netzwerk, ohne dass Vermittler einen Anteil erhalten. Vertrauenslose Transaktionen sorgen für eine faire Entlohnung aller Mitwirkenden.
-
----
-
-## Unsere Fortschritte und Anerkennung
-
-DIN hat bereits bedeutende Fortschritte gemacht, die die Qualität und das Potenzial unserer Arbeit unterstreichen:
-
-- Erhielt einen **Mikrogeldpreis von 5000 USD vom Cosmos Institute** in Oxford, der wesentliche Unterstützung für unsere frühe Entwicklung und Teamgründung bot. Weitere Informationen zum Cosmos Institute finden Sie hier: [https://cosmos-institute.org/](https://cosmos-institute.org/).
-- Wir wurden **ausgewählt, auf dem Summit for Responsible Decentralized Intelligence (RDI) in Berkeley zu präsentieren**, und stachen unter mehr als 100 Bewerbungen hervor. Unsere Präsentation wurde vom Department of Computer Science der University of Oxford in diesem LinkedIn-Post hervorgehoben:  
-  [https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-- Anerkennung vom **Dezentralen Forschungszentrum (DRC)** – kürzlich im ersten Quartal 2025 vom Ethereum Foundation finanziert – für unsere Arbeit zur Dezentralisierung und KI. DRC hob unsere Beiträge in diesem LinkedIn-Post hervor:  
-  [https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-
-Diese Meilensteine unterstreichen unser Engagement, ein dezentrales KI-Ökosystem zu schaffen, das auf Forschungsexzellenz und Gemeinschaftszusammenarbeit basiert.
-
----
-
-## Stiftung & Governance
-
-Die **DIN Foundation** ist eine gemeinnützige Organisation, die sich dem Wachstum und der Weiterentwicklung des Protokolls widmet. Wie Ethereum ist das Netzwerk besitzlos, und es gibt keine zentrale Behörde, die es kontrolliert. Das Protokoll wird von einer globalen Gemeinschaft getragen und durch ein dezentrales Validatoren-Netzwerk gesichert. Dies stellt sicher, dass das Ökosystem sowohl jetzt als auch in Zukunft widerstandsfähig und selbsttragend bleibt.
-
----
-
-## Erkunden Sie das White Paper
-
-Sie können unsere vollständige Vision und technische Details im DIN White Paper einsehen:
-
-[https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf](https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf)
-
----
-
-## Machen Sie Mit
-
-Schließen Sie sich uns an, um die Zukunft der dezentralen KI und selbstbestimmter Datenökonomien zu gestalten. Ob Entwickler, Forscher oder Enthusiast – Ihr Beitrag kann einen Unterschied machen.
-
-- **Beitragen:** Helfen Sie, das Protokoll zu entwickeln und zu verbessern – siehe Mitwirkungsrichtlinien.  
-- **Mitmachen:** Erfahren Sie mehr über das Projekt auf unserer Website.  
-- **Zusammenarbeiten:** Kontaktieren Sie uns unter [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com).
-
----
-
-© 2025 Dezentrales Intelligentes Netzwerk (DIN)  
-*Dezentralisierung von KI, Aktivierung von souveränen Daten und Förderung von vertrauenslosen Innovationen.*
-
+<sub>InfiniteZero hieß früher DIN; dieser Name taucht im Code noch auf. Kontakt: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

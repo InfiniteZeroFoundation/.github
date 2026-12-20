@@ -1,99 +1,89 @@
-# 去中心化智能网络 (DIN)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
+  <img alt="InfiniteZero：让 AI 走向数据，而不是让数据走向 AI。一个开放的联邦学习协议，由 Ethereum 上的智能合约协调。" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+</picture>
+<sub>本页面在 AI 辅助下由<a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">英文版</a>翻译而来。欢迎母语人士指正。</sub>
 
-**去中心化智能网络 (DIN)** 是一个 **保护隐私的去中心化基础设施**，旨在为个人提供 **完全拥有和控制个人数据的能力**，同时促进 **道德且可扩展的人工智能（AI）开发**。与中心化系统不同，DIN 确保 **数据从不离开用户的设备**（手机、笔记本电脑或平板电脑），并 **消除中介**，避免从个人信息中获利。
+<p align="center">
+<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">试用 DevNet</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">参与贡献</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">加入聊天</a> · <a href="https://giveth.io/project/infinitezero-network">支持我们</a></b>
+</p>
 
-DIN 提供了 **安全的主权数据存储**、**可互操作的 AI 流水线** 和 **去中心化激励机制** 的 **基础架构**，允许研究人员、开发人员和组织 **在不妥协隐私的情况下构建 AI 工具**。其 **模块化设计** 使其 **适用于各个领域**。
+<p align="center">
+<img alt="构建于 Ethereum" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
+<img alt="许可证：Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
+<img alt="创立于牛津大学" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
+<img alt="由 4 大洲的贡献者共同构建" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
+</p>
 
-简而言之，DIN **连接前沿的 AI 研究与实际应用**，同时优先考虑 **数据所有权、隐私、道德 AI 和公共利益基础设施**。
+> 互联网共享了信息。\
+> 开源共享了代码。\
+> **InfiniteZero 共享学习，而非数据。**
 
----
+<details>
+<summary>阅读其他语言版本</summary>
 
-## 授权自主数据与 AI 开发
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md)
 
-DIN 支持去中心化的数据生态系统和自主管理身份网络，使数据拥有者和 AI 开发者能够进行无需信任的合作。它使以下各方能够：
+</details>
 
-- **对于数据拥有者和 AI 开发者：** 在保持隐私的同时，安全地实现数据货币化。参与者不分享原始数据，而是交换加密的模型更新，从而确保数据主权和隐私得到保护。
-- **去中心化基础设施：** 网络由去中心化的验证者系统保护，意味着无需依赖中心化的服务器或第三方中介。这确保了整个生态系统的信任和安全。
+## 工作原理
 
-**在强调大规模 GPU 模型的趋势之前，优先考虑更小、更高效的模型始终具有经济和研究意义。摩尔定律和基本经济学表明，在更大规模和更低成本的基础上做更多的工作会带来更好的结果。DIN 是在这样的思路下设计的，支持一个未来，其中可扩展且高效的 AI 基础设施能够在不依赖于中心化计算的情况下蓬勃发展。**
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
+  <img alt="一轮训练的流程：模型所有者开启一轮，客户端在自己的数据上训练并发送模型更新，审计者为每个更新打分，聚合者将通过审核的更新合并到共享模型中，共享模型再返回给客户端进行下一轮。Ethereum 上的智能合约持有质押并记录每一轮。" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+</picture>
+</p>
 
----
+- **训练在数据所在之处进行。** 只有模型更新会离开设备；原始数据从不离开。
+- **结果没有单一的把关者。** 质押的验证者检查并合并每一个更新，作弊的验证者可能会失去质押。
+- **公开记录。** 代码和每一轮的链上记录对所有人开放。
 
-## 包容性数据经济
+## 当前进展
 
-区块链技术为重构社会和经济体系开辟了新可能。通过消除中介，区块链推动了更加包容和协作的模型。DIN 利用这些创新，赋能个人在数据生态系统中发挥作用，确保价值回馈给贡献者，而不是被中心化的实体抽取。
+> **我们的第一轮 DevNet 2.0 训练正在进行中。** 2026 年 12 月，九个聚合者、九个审计者和九个客户端在贡献者自己的机器（包括一台 Raspberry Pi 5）上运行，开始共同训练一个共享模型。早期本地模型的得分为 92% 至 95%。
 
-这一点得以实现，得益于 **去中心化的网络架构**，该架构由验证者保障，并防止 Sybil 攻击。该结构确保没有任何单一实体能够在不控制超过 50% 网络份额的情况下主导或操纵系统，维护了 **安全、公平和信任**。
+- **DevNet 1.0 已上线**，运行在 Optimism Sepolia 测试网络上，仅使用测试代币。可能会出现 bug 和重置。
+- **隐私保护仍在开发中。** 目前模型更新是公开的；加密和差分隐私正在公开设计中。
+- **下一步：** 仅限受邀的首批成员，然后是公开测试网，最后是主网。
 
-DIN 作为一个 **公共产品** 运行，与 **去中心化利益** 紧密结合。它的架构并非为了单一方或企业的利益，而是为集体服务——提供透明、包容、抗中心化的价值创造和分配基础设施。
+**加入首批成员。** DevNet 2.0 上线后，我们将邀请约十名验证者与我们一起运行网络。想获得其中一个名额？[请在首批成员的 issue 中告诉我们](https://github.com/InfiniteZeroFoundation/DevNet/issues/423)。
 
-在传统的数据经济中，财富往往集中，贡献者往往得不到公平的回报。DIN 通过实现 **包容性和循环经济** 解决了这个问题，数据拥有者通过 stablecoin 获得奖励，AI 驱动的洞察则重新投资于商品和服务——在整个生态系统中创造价值。
+## 开始使用
 
----
+<table>
+<tr>
+<td width="33%" valign="top"><b>使用</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">运行节点</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">训练模型</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">接入应用</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">带来社区</a></td>
+<td width="33%" valign="top"><b>了解</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/White-Paper">白皮书</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">文档</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">路线图</a></td>
+<td width="33%" valign="top"><b>加入</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">适合新手的 issue</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">贡献指南</a><br>
+<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">讨论区</a><br>
+<a href="https://giveth.io/project/infinitezero-network">在 Giveth 上支持我们</a></td>
+</tr>
+</table>
 
-## 🛠️ 稳定的基础设施，Stablecoin 交易
+<p>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="贡献者" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="适合新手的 issue" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="最近一次提交" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
+</p>
 
-我们的去中心化网络通过 **权益证明**（Proof of Stake）机制进行安全保障，验证者需要质押一个 **本地代币** 来保持网络的可靠性和完整性。这个代币不是作为一种投机资产设计的，而是作为一种支持基础设施核心操作的工具。
+## 谁在构建
 
-对于 **点对点（P2P）交易**，例如数据拥有者和 AI 模型训练者之间的交易，网络支持使用 **stablecoin**。这些货币 **不是本地的**，但它们是熟悉的、与法定货币挂钩的数字资产，可以提供可预测的价值，减少参与者的波动性风险。
+一个由四大洲的研究人员和开发者组成的开放社区。InfiniteZero 起源于牛津大学的 Human-Centred Computing（以人为本的计算）研究组，如今已远远超出了这个范围。
 
-这种架构使开发者能够构建直接 **货币化数据** 的应用程序——无需管理 Web3 原生代币，也不需要让用户接触到区块链的复杂性。应用程序创建者可以更轻松地通过赚取 **网络费用** 的一部分来获得收入。这些费用会自动返回应用程序层，创造一种 **双赢的动态**，支持生态系统的增长和可持续的激励机制。
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="DevNet 贡献者" />
+</a>
 
-通过将基础设施操作（由本地代币质押保障）与经济活动（由 stablecoin 驱动）分离，网络确保了 **技术的健壮性、金融稳定性和对开发者友好的货币化**——这些都是支持现实世界 AI 驱动的去中心化应用的关键。
+**支持方：** Edge City (SHIFT Grants) 和 Cosmos Institute；并曾获 UC Berkeley RDI Summit 和 Decentralized Research Center 介绍。谢谢。
 
----
-
-## DIN 的关键特性
-
-- **自主管理数据所有权**  
-  控制并拥有你的数据，在去中心化的基础设施中安全地进行 AI 训练。没有任何中央机构监督或控制你的数据。
-
-- **使用联邦学习进行去中心化 AI 训练**  
-  使用联邦学习（FL）训练 AI 模型，仅共享加密的更新（而非原始数据）。这确保了隐私，同时促进去中心化参与者之间的协作。
-
-- **高频无信任激励**  
-  直接因参与网络而获得 stablecoin 奖励，且没有中介抽成。无信任交易确保所有贡献者都能获得公平报酬。
-
----
-
-## 我们的进展与认可
-
-DIN 已取得显著进展，彰显了我们的工作质量与潜力：
-
-- 获得 **牛津 Cosmos Institute 的 5,000 美元小额资助**，为我们的早期开发和团队组建提供了重要支持。了解更多 Cosmos Institute 的信息，请访问：[https://cosmos-institute.org/](https://cosmos-institute.org/)。
-- 我们被 **选中在伯克利的负责任去中心化智能（RDI）峰会上进行演讲**，在 100 多名申请者中脱颖而出。我们的演讲还在牛津大学计算机科学系的 LinkedIn 发布中被进一步突出：  
-  [https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-- 被 **去中心化研究中心（DRC）** 认可——该中心在 2025 年第一季度获得以太坊基金会资助——因我们在去中心化与 AI 领域的贡献。DRC 在 LinkedIn 发布了我们的贡献：  
-  [https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-
-这些成就进一步加强了我们建立去中心化 AI 生态系统的承诺，根植于研究卓越与社区合作。
-
----
-
-## 基金会与治理
-
-**DIN 基金会** 是一个非营利组织，致力于协议的成长与发展。像以太坊一样，网络是无所有者的，没有中央机构控制。该协议由全球社区维持，并由去中心化的验证者网络保障。这确保了生态系统的韧性与自给自足，无论是现在还是未来。
-
----
-
-## 探索白皮书
-
-你可以在 DIN 白皮书中了解我们的完整愿景和技术细节：
-
-[https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf](https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf)
-
----
-
-## 参与其中
-
-加入我们，共同塑造去中心化 AI 和自主管理数据经济的未来。无论你是开发者、研究者还是爱好者，你的贡献都能产生深远的影响。
-
-- **贡献：** 帮助开发和改进协议——查看贡献指南。  
-- **互动：** 了解更多项目内容，访问我们的网站。  
-- **合作：** 联系我们：[abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com)。
-
----
-
-© 2025 去中心化智能网络 (DIN)  
-*去中心化 AI，赋能自主管理数据，推动无信任创新。*
-
+<sub>InfiniteZero 曾名为 DIN，代码中仍可见到这个名字。联系方式：[abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

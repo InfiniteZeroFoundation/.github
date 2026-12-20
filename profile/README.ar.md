@@ -1,98 +1,89 @@
-# الشبكة الذكية اللامركزية (DIN)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
+  <img alt="InfiniteZero: اجلب الذكاء الاصطناعي إلى البيانات، لا البيانات إلى الذكاء الاصطناعي. بروتوكول مفتوح للتعلّم الاتحادي، تنسّقه عقود ذكية على Ethereum." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+</picture>
+<sub>تُرجمت هذه الصفحة من <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">النسخة الإنجليزية</a> بمساعدة الذكاء الاصطناعي. نرحّب بتصحيحات الناطقين الأصليين باللغة.</sub>
 
-**الشبكة الذكية اللامركزية (DIN)** هي **بنية تحتية لامركزية تحافظ على الخصوصية** مصممة لتوفير **الملكية والسيطرة الكاملة على البيانات الشخصية** للأفراد مع تمكين **تطوير الذكاء الاصطناعي الأخلاقي والقابل للتوسع**. على عكس الأنظمة المركزية، تضمن DIN أن **البيانات لا تترك جهاز المستخدم** (الهاتف المحمول أو الكمبيوتر المحمول أو الجهاز اللوحي) و**تُلغي الوسطاء** الذين يحققون أرباحًا من المعلومات الشخصية.
+<p align="center">
+<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">جرّب DevNet</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">ساهم</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">انضم إلى المحادثة</a> · <a href="https://giveth.io/project/infinitezero-network">ادعمنا</a></b>
+</p>
 
-توفر DIN **الهيكل الأساسي** لـ **تخزين البيانات الآمن والسيادي**، و **أنابيب الذكاء الاصطناعي القابلة للتشغيل البيني**، و **الحوافز اللامركزية**، مما يسمح للباحثين والمطورين والمنظمات **ببناء أدوات الذكاء الاصطناعي دون المساس بالخصوصية**. كما أن **تصميمها القابل للتوسيع** يجعلها **قابلة للتطبيق عبر العديد من المجالات**.
+<p align="center">
+<img alt="مبني على Ethereum" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
+<img alt="الترخيص: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
+<img alt="تأسس في University of Oxford" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
+<img alt="بناه مساهمون في 4 قارات" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
+</p>
 
-باختصار، DIN **يجسر بين أبحاث الذكاء الاصطناعي المتقدمة والتطبيقات العملية** مع إعطاء الأولوية لـ **ملكية البيانات، والخصوصية، والذكاء الاصطناعي الأخلاقي، والبنية التحتية من أجل المنفعة العامة**.
+> شارك الإنترنت المعلومات.\
+> وشارك المصدر المفتوح الشيفرة.\
+> **أمّا InfiniteZero فتشارك التعلّم، لا البيانات.**
 
----
+<details>
+<summary>اقرأ بلغات أخرى</summary>
 
-## تمكين البيانات السيادية وتطوير الذكاء الاصطناعي
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
 
-تدعم DIN **النظم البيئية للبيانات اللامركزية** والشبكات **المعرفية ذات السيادة الذاتية**، مما يسهل التعاون الموثوق بين أصحاب البيانات ومطوري الذكاء الاصطناعي. وهذا يمكّن:
+</details>
 
-- **لأصحاب البيانات ومطوري الذكاء الاصطناعي:** **تحقيق الدخل من البيانات بشكل آمن مع الحفاظ على الخصوصية**. بدلاً من مشاركة البيانات الخام، يتبادل المشاركون **تحديثات النماذج المشفرة**، مما يضمن الحفاظ على **سيادة البيانات** و**الخصوصية**.
-- **البنية التحتية اللامركزية:** يتم حماية الشبكة من خلال **نظام التحقق اللامركزي**، مما يعني عدم الاعتماد على **الخوادم المركزية أو وسطاء خارجيين**. وهذا يضمن الثقة والأمان عبر النظام البيئي.
+## كيف يعمل
 
-**قبل الاتجاهات الأخيرة التي تركز على النماذج الكبيرة المعتمدة على وحدات معالجة الرسومات، كان من المنطقي من الناحية الاقتصادية والبحثية دائمًا إعطاء الأولوية للنماذج الصغيرة والأكثر كفاءة. تشير قاعدة مور والاقتصاديات الأساسية إلى أن **القيام بالمزيد باستخدام أقل**—على نطاق أوسع وبتكلفة أقل—يؤدي إلى نتائج أفضل. تم تصميم DIN مع هذا في الاعتبار، لدعم مستقبل يمكن فيه للبنية التحتية للذكاء الاصطناعي القابلة للتوسع والفعالة أن تزدهر دون الاعتماد على الحوسبة المركزية.**
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
+  <img alt="كيف تجري جولة تدريب: يفتح مالك النموذج جولة، ويدرّب العملاء النموذج على بياناتهم الخاصة ويرسلون تحديثات النموذج، ويقيّم المدقّقون كل تحديث، ويدمج المجمِّعون التحديثات المعتمدة في النموذج المشترك، الذي يعود إلى العملاء للجولة التالية. تحتفظ العقود الذكية على Ethereum بالرهون وتسجّل كل جولة." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+</picture>
+</p>
 
----
+- **يجري التدريب حيث توجد البيانات.** لا يغادر الجهاز سوى تحديثات النموذج؛ أما البيانات الخام فلا تغادره أبدًا.
+- **لا حارس بوابة وحيد للنتائج.** يتحقق مُصادِقون مرهونون من كل تحديث ويدمجونه، ويمكن أن يخسر المُصادِقون الذين يغشّون رهونهم.
+- **سجل عام.** الشيفرة والسجل على السلسلة لكل جولة متاحان للجميع.
 
-## اقتصادات البيانات الشاملة
+## أين نحن اليوم
 
-فتحت تكنولوجيا **البلوكشين** إمكانيات جديدة لإعادة هيكلة الأنظمة الاجتماعية والاقتصادية. من خلال إزالة الوسطاء، مكّنت نماذج أكثر شمولية وتعاونية. تستفيد DIN من هذه الابتكارات لتمكين الأفراد داخل النظم البيئية للبيانات، مما يضمن **إرجاع القيمة إلى المساهمين** بدلاً من استخراجها من قبل الكيانات المركزية.
+> **أول جولة لنا على DevNet 2.0 جارية الآن.** في ديسمبر 2026، بدأ تسعة مجمِّعين وتسعة مدقّقين وتسعة عملاء، يعملون على أجهزة المساهمين الخاصة ومنها Raspberry Pi 5، تدريب نموذج مشترك معًا. حققت النماذج المحلية الأولى نتائج بين 92 و95%.
 
-يتم تحقيق ذلك بفضل **الهيكل اللامركزي للشبكة**، الذي يتم تأمينه من قبل **التحقق** ويحمي ضد **الهجمات من نوع Sybil**. تضمن هذه البنية أن لا يمكن لأي كيان واحد الهيمنة على النظام أو التلاعب به دون السيطرة على غالبية الشبكة (>50%)، مما يضمن **الأمان، والنزاهة، والثقة**.
+- **DevNet 1.0 يعمل** على شبكة الاختبار Optimism Sepolia، برموز اختبارية فقط. توقّع أخطاء وإعادات ضبط.
+- **الخصوصية لا تزال قيد العمل.** تحديثات النموذج علنية اليوم؛ ويجري تصميم التشفير والخصوصية التفاضلية بشكل علني.
+- **التالي:** مجموعة بالدعوة فقط، ثم شبكة اختبار عامة، ثم الشبكة الرئيسية.
 
-تعمل DIN كـ **مرفق عام** يتماشى مع **المصالح اللامركزية**. لم يتم تصميم هيكلها للاستفادة من طرف واحد أو شركة، ولكن لخدمة الجماعة - وتوفير بنية تحتية لإنشاء وتوزيع القيم التي تتمتع بالشفافية والشمولية والمقاومة للتركيز.
+**انضم إلى المجموعة الأولى.** عند إطلاق DevNet 2.0، سندعو نحو عشرة مُصادِقين لتشغيل الشبكة معنا. هل تريد أحد هذه الأماكن؟ [أخبرنا في issue المجموعة](https://github.com/InfiniteZeroFoundation/DevNet/issues/423).
 
-في الاقتصادات التقليدية للبيانات، يميل **الثروة إلى التركز**، مما يترك المساهمين دون تعويض عادل. تغير DIN ذلك من خلال تمكين **اقتصادات شاملة ودائرية**، حيث يتم مكافأة **أصحاب البيانات** باستخدام **العملات المستقرة**، وتُستثمر الرؤى المدفوعة بالذكاء الاصطناعي في **السلع والخدمات**، مما يولد القيمة عبر النظام البيئي.
+## ابدأ
 
----
+<table>
+<tr>
+<td width="33%" valign="top"><b>استخدمه</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">شغّل عقدة</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">درّب نموذجًا</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">اربط تطبيقًا</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">أحضر مجتمعًا</a></td>
+<td width="33%" valign="top"><b>تعرّف عليه</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/White-Paper">الورقة البيضاء</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">التوثيق</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">خارطة الطريق</a></td>
+<td width="33%" valign="top"><b>انضم إليه</b><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">مهام مناسبة للمبتدئين</a><br>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">دليل المساهمة</a><br>
+<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">النقاشات</a><br>
+<a href="https://giveth.io/project/infinitezero-network">ادعمنا على Giveth</a></td>
+</tr>
+</table>
 
-## 🛠️ بنية تحتية مستقرة، معاملات بالعملات المستقرة
+<p>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="المساهمون" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="مهام مناسبة للمبتدئين" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="آخر إيداع" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
+</p>
 
-يتم تأمين شبكتنا اللامركزية من خلال آلية **إثبات الحصة (Proof of Stake)**، حيث يقوم المدققون **بإيداع رموز أصلية** للحفاظ على **موثوقية الشبكة** و **سلامتها**. لا يتم تصميم هذه الرموز كأصول مضاربة، بل كأداة تساعد في العمليات الأساسية للبنية التحتية.
+## من يبنيه
 
-لدعم **المعاملات من نظير إلى نظير (P2P)** — مثل تلك بين أصحاب البيانات ومدربي نماذج الذكاء الاصطناعي — تدعم الشبكة استخدام **العملات المستقرة**. هذه العملات **ليست أصلية** في النظام البيئي ولكنها **أصول رقمية مرتبطة بالعملة الوطنية** ومألوفة، مما يوفر قيمة متوقعة ويقلل من التقلبات للمشاركين.
+مجتمع مفتوح من الباحثين والمطوّرين في أربع قارات. بدأت InfiniteZero في مجموعة الحوسبة المتمحورة حول الإنسان (Human-Centred Computing) في جامعة أكسفورد، ونمت إلى ما هو أبعد منها بكثير.
 
-تمكن هذه البنية المطورين من بناء تطبيقات **تدر دخلًا من البيانات بشكل مباشر** — دون الحاجة إلى إدارة الرموز الأصلية المرتبطة بـ Web3 أو تعريض المستخدمين لتعقيدات البلوكشين. يمكن لمطوري التطبيقات توليد الإيرادات بشكل أسهل من خلال **مشاركة رسوم الشبكة** الناتجة عن استخدام خدماتهم. يتم إرجاع هذه الرسوم تلقائيًا إلى الطبقة التطبيقية، مما يخلق **ديناميكية رابحة للطرفين** تدعم نمو النظام البيئي وتوافق الحوافز المستدامة.
+<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="مساهمو DevNet" />
+</a>
 
-من خلال **فصل العمليات الأساسية للبنية التحتية (المؤمنة من خلال إيداع الرموز الأصلية)** عن الأنشطة الاقتصادية (المدفوعة بالعملات المستقرة)، تضمن الشبكة **القوة التقنية، والاستقرار المالي، والتسهيلات الملائمة للمطورين** — وكلها ضرورية لتشغيل التطبيقات اللامركزية المدفوعة بالذكاء الاصطناعي في العالم الحقيقي.
+**بدعم من** Edge City (SHIFT Grants) وCosmos Institute، وقد عرّف بها UC Berkeley RDI Summit وDecentralized Research Center. شكرًا لكم.
 
----
-
-## الميزات الرئيسية لشبكة DIN
-
-- **ملكية البيانات السيادية**  
-  تحكم في بياناتك وامتلكها، مما يتيح تدريب الذكاء الاصطناعي بشكل آمن داخل بنية تحتية لامركزية. لا توجد سلطة مركزية تشرف أو تتحكم في بياناتك.
-
-- **التدريب اللامركزي للذكاء الاصطناعي باستخدام التعلم الفيدرالي**  
-  تدريب النماذج باستخدام **التعلم الفيدرالي** (FL)، حيث يتم تبادل التحديثات المشفرة فقط (وليس البيانات الخام). وهذا يضمن الخصوصية مع تعزيز التعاون بين المشاركين اللامركزيين.
-
-- **الحوافز الموثوقة ذات التردد العالي**  
-  احصل على مكافآت بالعملات المستقرة مباشرة مقابل مشاركتك في الشبكة، دون أن يتخذ الوسطاء حصة. تضمن المعاملات الموثوقة تعويضًا عادلاً لجميع المساهمين.
-
----
-
-## تقدمنا والاعتراف بنا
-
-لقد حققت **DIN** بالفعل تقدمًا كبيرًا، مما يعكس جودة وإمكانات عملنا:
-
-- حصلت على **منحة صغيرة بقيمة 5000 دولار من معهد كوزموس** في أكسفورد، التي قدمت دعمًا أساسيًا لتطويرنا المبكر وتشكيل الفريق. تعرف على معهد كوزموس هنا: [https://cosmos-institute.org/](https://cosmos-institute.org/).
-- تم **اختيارنا للعرض في قمة الذكاء الاصطناعي اللامركزي المسؤول (RDI) في بيركلي**، وبرزنا من بين أكثر من 100 متقدم. تم تسليط الضوء على عرضنا في هذا المنشور على لينكد إن من قبل قسم علوم الكمبيوتر بجامعة أكسفورد:  
-  [https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/compscioxford_compscioxford-oxfordai-activity-7229806029096538113-Xxu8/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-- تم الاعتراف بها من قبل **مركز الأبحاث اللامركزية (DRC)** – الذي تم تمويله مؤخرًا في الربع الأول من عام 2025 بواسطة **مؤسسة إيثريوم** – لعملنا في مجال اللامركزية والذكاء الاصطناعي. وأبرز DRC مساهماتنا في هذا المنشور على لينكد إن:  
-  [https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg](https://www.linkedin.com/posts/thedrcenter_techquitable-activity-7296138354109173760-II_B/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJITk4BLNlO2TV6q0bjB1f0Dyh9GBoPtPg)
-
-تؤكد هذه الإنجازات التزامنا ببناء بيئة ذكاء اصطناعي لامركزية مبنية على التميز البحثي والتعاون المجتمعي.
-
----
-
-## المؤسسة والحوكمة
-
-**مؤسسة DIN** هي منظمة غير ربحية مكرسة لنمو وتطور البروتوكول. مثل **إيثريوم**، فإن الشبكة **لا تمتلكها أي جهة**، ولا يوجد سلطة مركزية تتحكم فيها. يتم تأمين البروتوكول من قبل **مجتمع عالمي** ومن خلال **شبكة مدققين لامركزية**. يضمن ذلك أن النظام البيئي يكون مرنًا وقادرًا على الاستدامة، سواء الآن أو في المستقبل.
-
----
-
-## استكشف الورقة البيضاء
-
-يمكنك استكشاف رؤيتنا الكاملة والتفاصيل التقنية في **الورقة البيضاء لـ DIN**:
-
-[https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf](https://github.com/decentralizedintelligencenetwork/White-Paper/blob/main/Decentralized%20Intelligence%20Network%20(DIN).pdf)
-
----
-
-## انضم إلينا
-
-انضم إلينا في تشكيل مستقبل الذكاء الاصطناعي اللامركزي و**اقتصادات البيانات السيادية**. سواء كنت مطورًا، باحثًا، أو مهتمًا، يمكن لمساهمتك أن تُحدث فرقًا.
-
-- **ساهم:** ساعد في تطوير وتحسين البروتوكول – انظر إرشادات المساهمة.  
-- **انخرط:** تعرف على المزيد عن المشروع على موقعنا.  
-- **تعاون:** اتصل بنا عبر البريد الإلكتروني [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com).
-
----
-
-© 2025 الشبكة الذكية اللامركزية (DIN)  
-*اللامركزية في الذكاء الاصطناعي، تمكين البيانات السيادية، وتعزيز الابتكار الموثوق.*
+<sub>كان اسم InfiniteZero سابقًا DIN؛ ولا يزال هذا الاسم يظهر في الشيفرة. للتواصل: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
