@@ -58,7 +58,6 @@
 <a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">Connect an app</a><br>
 <a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">Bring a community</a></td>
 <td width="33%" valign="top"><b>Learn it</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/about.md">About InfiniteZero</a><br>
 <a href="https://github.com/InfiniteZeroFoundation/White-Paper">White paper</a><br>
 <a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">Documentation</a><br>
 <a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">Roadmap</a></td>
@@ -84,6 +83,6 @@ An open community of researchers and developers on four continents. InfiniteZero
   <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="DevNet contributors" />
 </a>
 
-**Supported by** Edge City (SHIFT Grants), Cosmos Institute and Foresight Institute (AI Nodes), and featured by the UC Berkeley RDI Summit and the Decentralized Research Center. Thank you.
+**Supported by** Edge City (SHIFT Grants) and Cosmos Institute, and featured by the UC Berkeley RDI Summit and the Decentralized Research Center. Thank you.
 
 <sub>InfiniteZero was previously called DIN; that name still appears in the code. Contact: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
