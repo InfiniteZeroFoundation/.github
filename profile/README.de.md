@@ -84,7 +84,6 @@ Eine offene Gemeinschaft von Forschenden und Entwicklern auf vier Kontinenten. I
   <a href="https://github.com/umeradl"><img src="https://github.com/umeradl.png?size=192" width="64" height="64" alt="umeradl" /></a>
   <a href="https://github.com/robertocarlous"><img src="https://github.com/robertocarlous.png?size=192" width="64" height="64" alt="robertocarlous" /></a>
   <a href="https://github.com/Santiagocetran"><img src="https://github.com/Santiagocetran.png?size=192" width="64" height="64" alt="Santiagocetran" /></a>
-  <a href="https://github.com/umermjd11"><img src="https://github.com/umermjd11.png?size=192" width="64" height="64" alt="umermjd11" /></a>
   <a href="https://github.com/Abidoyesimze"><img src="https://github.com/Abidoyesimze.png?size=192" width="64" height="64" alt="Abidoyesimze" /></a>
   <a href="https://github.com/abrahamnash"><img src="https://github.com/abrahamnash.png?size=192" width="64" height="64" alt="abrahamnash" /></a>
   <a href="https://github.com/cargopete"><img src="https://github.com/cargopete.png?size=192" width="64" height="64" alt="cargopete" /></a>
