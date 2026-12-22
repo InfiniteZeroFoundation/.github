@@ -80,9 +80,20 @@
 
 En öppen gemenskap av forskare och utvecklare på fyra kontinenter. InfiniteZero började i forskargruppen för Human-Centred Computing vid Oxfords universitet och har sedan dess vuxit långt utanför den.
 
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="Bidragsgivare till DevNet" />
-</a>
+<p>
+  <a href="https://github.com/umeradl"><img src="https://github.com/umeradl.png?size=192" width="64" height="64" alt="umeradl" /></a>
+  <a href="https://github.com/robertocarlous"><img src="https://github.com/robertocarlous.png?size=192" width="64" height="64" alt="robertocarlous" /></a>
+  <a href="https://github.com/Santiagocetran"><img src="https://github.com/Santiagocetran.png?size=192" width="64" height="64" alt="Santiagocetran" /></a>
+  <a href="https://github.com/umermjd11"><img src="https://github.com/umermjd11.png?size=192" width="64" height="64" alt="umermjd11" /></a>
+  <a href="https://github.com/Abidoyesimze"><img src="https://github.com/Abidoyesimze.png?size=192" width="64" height="64" alt="Abidoyesimze" /></a>
+  <a href="https://github.com/abrahamnash"><img src="https://github.com/abrahamnash.png?size=192" width="64" height="64" alt="abrahamnash" /></a>
+  <a href="https://github.com/cargopete"><img src="https://github.com/cargopete.png?size=192" width="64" height="64" alt="cargopete" /></a>
+  <a href="https://github.com/walkonwayvs"><img src="https://github.com/walkonwayvs.png?size=192" width="64" height="64" alt="walkonwayvs" /></a>
+  <a href="https://github.com/sharmis-tp"><img src="https://github.com/sharmis-tp.png?size=192" width="64" height="64" alt="sharmis-tp" /></a>
+  <a href="https://github.com/0xzoz"><img src="https://github.com/0xzoz.png?size=192" width="64" height="64" alt="0xzoz" /></a>
+</p>
+
+<sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
 **Med stöd från** Edge City (SHIFT Grants) och Cosmos Institute, och har presenterats vid UC Berkeley RDI Summit och av Decentralized Research Center. Tack.
 

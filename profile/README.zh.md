@@ -80,9 +80,20 @@
 
 一个由四大洲的研究人员和开发者组成的开放社区。InfiniteZero 起源于牛津大学的 Human-Centred Computing（以人为本的计算）研究组，如今已远远超出了这个范围。
 
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="DevNet 贡献者" />
-</a>
+<p>
+  <a href="https://github.com/umeradl"><img src="https://github.com/umeradl.png?size=192" width="64" height="64" alt="umeradl" /></a>
+  <a href="https://github.com/robertocarlous"><img src="https://github.com/robertocarlous.png?size=192" width="64" height="64" alt="robertocarlous" /></a>
+  <a href="https://github.com/Santiagocetran"><img src="https://github.com/Santiagocetran.png?size=192" width="64" height="64" alt="Santiagocetran" /></a>
+  <a href="https://github.com/umermjd11"><img src="https://github.com/umermjd11.png?size=192" width="64" height="64" alt="umermjd11" /></a>
+  <a href="https://github.com/Abidoyesimze"><img src="https://github.com/Abidoyesimze.png?size=192" width="64" height="64" alt="Abidoyesimze" /></a>
+  <a href="https://github.com/abrahamnash"><img src="https://github.com/abrahamnash.png?size=192" width="64" height="64" alt="abrahamnash" /></a>
+  <a href="https://github.com/cargopete"><img src="https://github.com/cargopete.png?size=192" width="64" height="64" alt="cargopete" /></a>
+  <a href="https://github.com/walkonwayvs"><img src="https://github.com/walkonwayvs.png?size=192" width="64" height="64" alt="walkonwayvs" /></a>
+  <a href="https://github.com/sharmis-tp"><img src="https://github.com/sharmis-tp.png?size=192" width="64" height="64" alt="sharmis-tp" /></a>
+  <a href="https://github.com/0xzoz"><img src="https://github.com/0xzoz.png?size=192" width="64" height="64" alt="0xzoz" /></a>
+</p>
+
+<sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
 **支持方：** Edge City (SHIFT Grants) 和 Cosmos Institute；并曾获 UC Berkeley RDI Summit 和 Decentralized Research Center 介绍。谢谢。
 
