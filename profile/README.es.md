@@ -80,9 +80,20 @@
 
 Una comunidad abierta de investigadores y desarrolladores en cuatro continentes. InfiniteZero nació en el grupo de Human-Centred Computing (computación centrada en el ser humano) de la Universidad de Oxford y ha crecido mucho más allá de él.
 
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=InfiniteZeroFoundation/DevNet" alt="Colaboradores de DevNet" />
-</a>
+<p>
+  <a href="https://github.com/umeradl"><img src="https://github.com/umeradl.png?size=192" width="64" height="64" alt="umeradl" /></a>
+  <a href="https://github.com/robertocarlous"><img src="https://github.com/robertocarlous.png?size=192" width="64" height="64" alt="robertocarlous" /></a>
+  <a href="https://github.com/Santiagocetran"><img src="https://github.com/Santiagocetran.png?size=192" width="64" height="64" alt="Santiagocetran" /></a>
+  <a href="https://github.com/umermjd11"><img src="https://github.com/umermjd11.png?size=192" width="64" height="64" alt="umermjd11" /></a>
+  <a href="https://github.com/Abidoyesimze"><img src="https://github.com/Abidoyesimze.png?size=192" width="64" height="64" alt="Abidoyesimze" /></a>
+  <a href="https://github.com/abrahamnash"><img src="https://github.com/abrahamnash.png?size=192" width="64" height="64" alt="abrahamnash" /></a>
+  <a href="https://github.com/cargopete"><img src="https://github.com/cargopete.png?size=192" width="64" height="64" alt="cargopete" /></a>
+  <a href="https://github.com/walkonwayvs"><img src="https://github.com/walkonwayvs.png?size=192" width="64" height="64" alt="walkonwayvs" /></a>
+  <a href="https://github.com/sharmis-tp"><img src="https://github.com/sharmis-tp.png?size=192" width="64" height="64" alt="sharmis-tp" /></a>
+  <a href="https://github.com/0xzoz"><img src="https://github.com/0xzoz.png?size=192" width="64" height="64" alt="0xzoz" /></a>
+</p>
+
+<sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
 **Con el apoyo de** Edge City (SHIFT Grants) y Cosmos Institute, y presentado en el UC Berkeley RDI Summit y por el Decentralized Research Center. Gracias.
 
