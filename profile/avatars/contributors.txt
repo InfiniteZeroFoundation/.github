@@ -1,0 +1,11 @@
+# One GitHub login per line, in display order. The avatar workflow turns each
+# into a crisp circular PNG in this folder. Edit this list to add or remove people.
+umeradl
+robertocarlous
+Santiagocetran
+Abidoyesimze
+abrahamnash
+cargopete
+walkonwayvs
+sharmis-tp
+0xzoz

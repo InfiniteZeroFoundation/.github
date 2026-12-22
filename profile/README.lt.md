@@ -81,15 +81,15 @@
 Atvira tyrėjų ir kūrėjų bendruomenė keturiuose žemynuose. InfiniteZero gimė Oksfordo universiteto Human-Centred Computing (į žmogų orientuotos kompiuterijos) grupėje ir nuo tada gerokai išaugo už jos ribų.
 
 <p>
-  <a href="https://github.com/umeradl"><img src="https://github.com/umeradl.png?size=192" width="64" height="64" alt="umeradl" /></a>
-  <a href="https://github.com/robertocarlous"><img src="https://github.com/robertocarlous.png?size=192" width="64" height="64" alt="robertocarlous" /></a>
-  <a href="https://github.com/Santiagocetran"><img src="https://github.com/Santiagocetran.png?size=192" width="64" height="64" alt="Santiagocetran" /></a>
-  <a href="https://github.com/Abidoyesimze"><img src="https://github.com/Abidoyesimze.png?size=192" width="64" height="64" alt="Abidoyesimze" /></a>
-  <a href="https://github.com/abrahamnash"><img src="https://github.com/abrahamnash.png?size=192" width="64" height="64" alt="abrahamnash" /></a>
-  <a href="https://github.com/cargopete"><img src="https://github.com/cargopete.png?size=192" width="64" height="64" alt="cargopete" /></a>
-  <a href="https://github.com/walkonwayvs"><img src="https://github.com/walkonwayvs.png?size=192" width="64" height="64" alt="walkonwayvs" /></a>
-  <a href="https://github.com/sharmis-tp"><img src="https://github.com/sharmis-tp.png?size=192" width="64" height="64" alt="sharmis-tp" /></a>
-  <a href="https://github.com/0xzoz"><img src="https://github.com/0xzoz.png?size=192" width="64" height="64" alt="0xzoz" /></a>
+  <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>
+  <a href="https://github.com/robertocarlous"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/robertocarlous.png" width="64" height="64" alt="robertocarlous" /></a>
+  <a href="https://github.com/Santiagocetran"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/Santiagocetran.png" width="64" height="64" alt="Santiagocetran" /></a>
+  <a href="https://github.com/Abidoyesimze"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/Abidoyesimze.png" width="64" height="64" alt="Abidoyesimze" /></a>
+  <a href="https://github.com/abrahamnash"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/abrahamnash.png" width="64" height="64" alt="abrahamnash" /></a>
+  <a href="https://github.com/cargopete"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/cargopete.png" width="64" height="64" alt="cargopete" /></a>
+  <a href="https://github.com/walkonwayvs"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/walkonwayvs.png" width="64" height="64" alt="walkonwayvs" /></a>
+  <a href="https://github.com/sharmis-tp"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/sharmis-tp.png" width="64" height="64" alt="sharmis-tp" /></a>
+  <a href="https://github.com/0xzoz"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/0xzoz.png" width="64" height="64" alt="0xzoz" /></a>
 </p>
 
 <sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
