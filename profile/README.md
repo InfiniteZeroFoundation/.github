@@ -62,7 +62,7 @@ This installs the development version. To join the live test network, follow [Ge
 </tr></tbody>
 </table>
 
-[What&nbsp;can&nbsp;be&nbsp;trained](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md) · [Connect&nbsp;an&nbsp;app](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md) · [Bring&nbsp;a&nbsp;community](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md) · [Discussions](https://github.com/InfiniteZeroFoundation/DevNet/discussions) · [Telegram](https://t.me/+h46VS3AnO384ZGI8) · [Signal](https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky) · [Giveth](https://giveth.io/project/infinitezero-network)
+[What&nbsp;can&nbsp;be&nbsp;trained](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md) · [Connect&nbsp;an&nbsp;app](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md) · [Bring&nbsp;a&nbsp;community](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md) · [Discussions](https://github.com/InfiniteZeroFoundation/DevNet/discussions) · [Giveth](https://giveth.io/project/infinitezero-network)
 
 ## Who builds it
 
