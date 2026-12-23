@@ -80,7 +80,7 @@ An [open community](https://github.com/InfiniteZeroFoundation/DevNet/graphs/cont
   <a href="https://github.com/0xzoz"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/0xzoz.png" width="64" height="64" alt="0xzoz" /></a>
 </p>
 
-**Supported by** Edge City (SHIFT Grants) and Cosmos Institute. Member of the Foresight Institute AI Node. Featured by the UC Berkeley RDI Summit and the Decentralized Research Center.
+**Supported by** Edge City (SHIFT Grants) and Cosmos Institute. Member of the Foresight Institute AI Node. Featured by the UC Berkeley RDI Summit and the Decentralization Research Center.
 
 <details>
 <summary>Read in 25 other languages</summary>
