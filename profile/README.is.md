@@ -94,6 +94,6 @@ Opið samfélag rannsakenda og forritara í fjórum heimsálfum. InfiniteZero h�
 
 <sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
-**Stuðningsaðilar eru** Edge City (SHIFT Grants) og Cosmos Institute, og verkefnið hefur verið kynnt af UC Berkeley RDI Summit og Decentralized Research Center. Takk fyrir.
+**Stuðningsaðilar eru** Edge City (SHIFT Grants) og Cosmos Institute, og verkefnið hefur verið kynnt af UC Berkeley RDI Summit og Decentralization Research Center. Takk fyrir.
 
 <sub>InfiniteZero hét áður DIN; það nafn birtist enn í kóðanum. Samband: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

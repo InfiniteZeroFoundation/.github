@@ -94,6 +94,6 @@ Jumuiya huria ya watafiti na wasanidi programu katika mabara manne. InfiniteZero
 
 <sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
-**Inaungwa mkono na** Edge City (SHIFT Grants) na Cosmos Institute, na imeangaziwa na UC Berkeley RDI Summit na Decentralized Research Center. Asanteni.
+**Inaungwa mkono na** Edge City (SHIFT Grants) na Cosmos Institute, na imeangaziwa na UC Berkeley RDI Summit na Decentralization Research Center. Asanteni.
 
 <sub>InfiniteZero hapo awali iliitwa DIN; jina hilo bado linaonekana kwenye msimbo. Mawasiliano: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

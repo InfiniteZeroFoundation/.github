@@ -94,6 +94,6 @@ Một cộng đồng mở gồm các nhà nghiên cứu và nhà phát triển t
 
 <sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
-**Được hỗ trợ bởi** Edge City (SHIFT Grants) và Cosmos Institute, và được giới thiệu tại UC Berkeley RDI Summit và Decentralized Research Center. Xin cảm ơn.
+**Được hỗ trợ bởi** Edge City (SHIFT Grants) và Cosmos Institute, và được giới thiệu tại UC Berkeley RDI Summit và Decentralization Research Center. Xin cảm ơn.
 
 <sub>InfiniteZero trước đây có tên là DIN; tên này vẫn xuất hiện trong mã nguồn. Liên hệ: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

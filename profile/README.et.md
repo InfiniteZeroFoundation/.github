@@ -94,6 +94,6 @@ Avatud teadlaste ja arendajate kogukond neljal mandril. InfiniteZero sai alguse 
 
 <sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
-**Toetavad** Edge City (SHIFT Grants) ja Cosmos Institute; projekti on tutvustanud UC Berkeley RDI Summit ja Decentralized Research Center. Aitäh.
+**Toetavad** Edge City (SHIFT Grants) ja Cosmos Institute; projekti on tutvustanud UC Berkeley RDI Summit ja Decentralization Research Center. Aitäh.
 
 <sub>InfiniteZero kandis varem nime DIN; see nimi esineb koodis endiselt. Kontakt: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

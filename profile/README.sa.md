@@ -94,6 +94,6 @@
 
 <sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
-**समर्थकौ** Edge City (SHIFT Grants) Cosmos Institute च; UC Berkeley RDI Summit Decentralized Research Center च इदं प्रदर्शितवन्तौ। धन्यवादाः।
+**समर्थकौ** Edge City (SHIFT Grants) Cosmos Institute च; UC Berkeley RDI Summit Decentralization Research Center च इदं प्रदर्शितवन्तौ। धन्यवादाः।
 
 <sub>InfiniteZero पूर्वं DIN इति नाम्ना ज्ञातम्; तत् नाम अद्यापि सङ्केतलिप्यां दृश्यते। सम्पर्कः: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
