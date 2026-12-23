@@ -94,6 +94,6 @@ Une communauté ouverte de chercheurs et de développeurs sur quatre continents.
 
 <sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
-**Avec le soutien de** Edge City (SHIFT Grants) et Cosmos Institute, et présenté au UC Berkeley RDI Summit et par le Decentralized Research Center. Merci.
+**Avec le soutien de** Edge City (SHIFT Grants) et Cosmos Institute, et présenté au UC Berkeley RDI Summit et par le Decentralization Research Center. Merci.
 
 <sub>InfiniteZero s'appelait auparavant DIN ; ce nom apparaît encore dans le code. Contact : [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

@@ -94,6 +94,6 @@ Avoin tutkijoiden ja kehittäjien yhteisö neljällä mantereella. InfiniteZero 
 
 <sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
-**Tukijoina** Edge City (SHIFT Grants) ja Cosmos Institute, ja meidät ovat nostaneet esiin UC Berkeley RDI Summit ja Decentralized Research Center. Kiitos.
+**Tukijoina** Edge City (SHIFT Grants) ja Cosmos Institute, ja meidät ovat nostaneet esiin UC Berkeley RDI Summit ja Decentralization Research Center. Kiitos.
 
 <sub>InfiniteZeron aiempi nimi oli DIN; se näkyy yhä koodissa. Yhteystiedot: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

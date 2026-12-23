@@ -94,6 +94,6 @@
 
 <sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
-**При поддержке** Edge City (SHIFT Grants) и Cosmos Institute; проект был представлен на UC Berkeley RDI Summit и в Decentralized Research Center. Спасибо.
+**При поддержке** Edge City (SHIFT Grants) и Cosmos Institute; проект был представлен на UC Berkeley RDI Summit и в Decentralization Research Center. Спасибо.
 
 <sub>Ранее InfiniteZero назывался DIN; это название до сих пор встречается в коде. Контакт: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

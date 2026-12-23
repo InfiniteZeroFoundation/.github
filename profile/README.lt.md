@@ -94,6 +94,6 @@ Atvira tyrėjų ir kūrėjų bendruomenė keturiuose žemynuose. InfiniteZero gi
 
 <sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
-**Remia** Edge City (SHIFT Grants) ir Cosmos Institute, o projektą pristatė UC Berkeley RDI Summit ir Decentralized Research Center. Ačiū.
+**Remia** Edge City (SHIFT Grants) ir Cosmos Institute, o projektą pristatė UC Berkeley RDI Summit ir Decentralization Research Center. Ačiū.
 
 <sub>Anksčiau InfiniteZero vadinosi DIN; šis pavadinimas vis dar pasitaiko kode. Kontaktai: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

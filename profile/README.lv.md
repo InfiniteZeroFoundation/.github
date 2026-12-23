@@ -94,6 +94,6 @@ Atvērta pētnieku un izstrādātāju kopiena četros kontinentos. InfiniteZero 
 
 <sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
-**Atbalsta** Edge City (SHIFT Grants) un Cosmos Institute, un projektu ir prezentējuši UC Berkeley RDI Summit un Decentralized Research Center. Paldies.
+**Atbalsta** Edge City (SHIFT Grants) un Cosmos Institute, un projektu ir prezentējuši UC Berkeley RDI Summit un Decentralization Research Center. Paldies.
 
 <sub>Agrāk InfiniteZero sauca par DIN; šis nosaukums joprojām parādās kodā. Kontakti: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
