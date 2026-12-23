@@ -7,16 +7,24 @@
 
 Infinitezero Network is an open-source network for training AI, built so models can learn across everyday computers and apps, right where the data already is.
 
-**[Website](https://infinitezerofoundation.github.io)** &nbsp;·&nbsp; **[Try&nbsp;the&nbsp;test&nbsp;network](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md)** &nbsp;·&nbsp; **[White&nbsp;paper](https://github.com/InfiniteZeroFoundation/White-Paper)** &nbsp;·&nbsp; **[Contribute](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)**
+**[Website](https://infinitezero.network)** &nbsp;·&nbsp; **[Try&nbsp;the&nbsp;test&nbsp;network](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md)** &nbsp;·&nbsp; **[White&nbsp;paper](https://github.com/InfiniteZeroFoundation/White-Paper)** &nbsp;·&nbsp; **[Contribute](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)**
+
+## The next AI won’t fit in one&nbsp;place
+
+So much of what the world knows lives in homes, fields, shops, studios and schools, and most of it will never move into a few data centres. So we’re sending the learning out to it&nbsp;instead.
+
+Imagine robot vacuums that stop getting stuck under sofas, AI agents that learn from their work and improve together, or a study app that gets better on each learner’s own&nbsp;device.
+
+**Anyone could start a model. Anyone could&nbsp;help.**
 
 ## Infinitezero learns by visiting
 
-Most AI today learns by collecting: crawling the web and bringing it back to one place. Here, the model goes to the data, learns, and moves on. The raw data never leaves the&nbsp;device.
+The model goes to where the knowledge is, learns, and moves on. What it learns is shared, and the raw data stays where it&nbsp;lives.
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-dark.svg">
-  <img alt="How it works, drawn as a circle. A model owner opens a round. Participants train the model on their own data, auditors score each update, aggregators combine what passes, and the shared model starts the next round. Each round is recorded in public." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-light.svg" width="430">
+  <img alt="How it works, drawn as a circle. A model owner opens a round. Participants train the shared model where they are, auditors score each update, aggregators combine what passes, and the shared model carries that learning into the next round. Each round is recorded in public." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-light.svg" width="430">
 </picture>
 </p>
 
