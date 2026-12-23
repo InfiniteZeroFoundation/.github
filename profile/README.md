@@ -36,7 +36,7 @@ Smart contracts run each round and record it on a public&nbsp;blockchain.
 | **Check** | Auditor | `dincli auditor lms-evaluation evaluate` | A sealed score, revealed&nbsp;later |
 | **Combine** | Aggregator | `dincli aggregator aggregate-t1`, then `aggregate-t2` | The combined model to IPFS, a sealed content&nbsp;ID to the&nbsp;blockchain |
 
-Each command also needs the model’s ID. Check and Combine only send their results when you add&nbsp;`--submit`. See the [command&nbsp;reference](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/cli-reference.md).
+Each command also needs the model’s ID. Check and Combine only record their results on the blockchain when you add&nbsp;`--submit`. See the [step-by-step&nbsp;guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md).
 
 ## What it’s built with
 
