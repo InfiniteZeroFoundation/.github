@@ -94,6 +94,26 @@ Otwarta społeczność badaczy i programistów z czterech kontynentów. Infinite
 
 <sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
 
-**Wspierają nas** Edge City (SHIFT Grants) i Cosmos Institute, a projekt był prezentowany przez UC Berkeley RDI Summit i Decentralization Research Center. Dziękujemy.
+**Wspierają nas:**
+
+<p>
+<a href="https://www.edgecity.live"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-dark.png"><img alt="" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-light.png" height="44" align="middle" vspace="8"></picture></a>&nbsp; <a href="https://www.edgecity.live"><b>Edge&nbsp;City</b></a>&nbsp;(SHIFT&nbsp;Grants) &nbsp;&nbsp;&nbsp;&nbsp; 
+<a href="https://www.cosmos-institute.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-dark.png"><img alt="Cosmos Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-light.png" height="36" align="middle" vspace="8"></picture></a>
+</p>
+
+**Członkostwo:** Foresight Institute AI&nbsp;Node
+
+<p>
+<a href="https://foresight.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/foresight-institute-dark.png"><img alt="Foresight Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/foresight-institute-light.png" height="48" align="middle" vspace="8"></picture></a>
+</p>
+
+**Projekt prezentowali:** UC&nbsp;Berkeley RDI&nbsp;Summit i Decentralization Research&nbsp;Center
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/berkeley-rdi-dark.png"><img alt="UC Berkeley Center for Responsible, Decentralized Intelligence" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/berkeley-rdi-light.png" height="28" align="middle" vspace="8"></picture> &nbsp;&nbsp;&nbsp;&nbsp; 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/drc-dark.png"><img alt="Decentralization Research Center" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/drc-light.png" height="26" align="middle" vspace="8"></picture>
+</p>
+
+Dziękujemy.
 
 <sub>InfiniteZero wcześniej nazywało się DIN; ta nazwa wciąż pojawia się w kodzie. Kontakt: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
