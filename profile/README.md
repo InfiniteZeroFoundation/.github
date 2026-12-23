@@ -11,14 +11,32 @@ Infinitezero Network is an open-source network for training AI, built so models 
 
 ## How it works
 
-A shared model goes out to many devices, learns from the data on each one, and brings what it learned together. Only model updates are shared, not raw&nbsp;data. Smart contracts run each round and record it on a public&nbsp;blockchain.
+Say a group of people want an AI that reads handwriting, but nobody wants to hand over their&nbsp;notes.
+
+1. **Share.** Someone publishes a starter model.
+2. **Train.** Each person’s computer improves it using their own notes. The notes stay there, and only the model update is&nbsp;sent.
+3. **Check.** Auditors test each update and leave out the ones that don’t&nbsp;pass.
+4. **Combine.** Aggregators merge the good updates into a better model, and the next round can&nbsp;begin.
+
+Smart contracts run each round and record it on a public&nbsp;blockchain.
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-dark.svg">
-  <img alt="How it works, drawn as a circle. A model owner opens a round. Participants train the shared model on their own data, auditors score each update, aggregators combine what passes, and the shared model starts the next round. Each round is recorded in public." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-light.svg" width="430">
+  <img alt="One round, drawn as a circle with four numbered steps. 1, Share: a model owner opens a round. 2, Train: participants train on their own data. 3, Check: auditors score each update. 4, Combine: aggregators merge what passes. Each round is recorded in public." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-light.svg" width="430">
 </picture>
 </p>
+
+**For developers:** the same round in the development version of `dincli`. Handwritten digits (MNIST) is the example tested end to&nbsp;end.
+
+| Step | Who | Command | What is sent |
+|:--|:--|:--|:--|
+| **Train** | Participant | `dincli client train-lms` | Nothing yet |
+| **Send** | Participant | `dincli client submit-lm` | The update to IPFS, its content&nbsp;ID to the blockchain |
+| **Check** | Auditor | `dincli auditor lms-evaluation evaluate` | A sealed score, revealed&nbsp;later |
+| **Combine** | Aggregator | `dincli aggregator aggregate-t1`, then `aggregate-t2` | The combined model to IPFS, a sealed content&nbsp;ID to the&nbsp;blockchain |
+
+Each command also needs the model’s ID. Check and Combine only record their results on the blockchain when you add&nbsp;`--submit`. See the [step-by-step&nbsp;guide](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md).
 
 ## What it’s built with
 
