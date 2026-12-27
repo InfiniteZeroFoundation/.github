@@ -112,7 +112,7 @@ Tādējādi tiek instalēta izstrādes versija. Lai pievienotos aktīvajam testa
 
 ## Kas to veido
 
-[Atvērta kopiena](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) četros kontinentos. Abraham Nash uzrakstīja [balto grāmatu (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper), studējot datorzinātņu doktorantūrā Oksfordas Universitātē.
+Pievienojieties [atvērtai kopienai](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) četros kontinentos. Abraham Nash uzrakstīja [balto grāmatu (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper), studējot datorzinātņu doktorantūrā Oksfordas Universitātē.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

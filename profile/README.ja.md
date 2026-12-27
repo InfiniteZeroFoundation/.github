@@ -112,7 +112,7 @@ dincli --help
 
 ## つくっている人たち
 
-4つの大陸にまたがる[オープンなコミュニティ](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors)です。[ホワイトペーパー](https://github.com/InfiniteZeroFoundation/White-Paper)は、Abraham Nashがオックスフォード大学でコンピューターサイエンスの博士課程に在籍中に執筆しました。
+4つの大陸にまたがる[オープンなコミュニティ](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors)に参加しませんか。[ホワイトペーパー](https://github.com/InfiniteZeroFoundation/White-Paper)は、Abraham Nashがオックスフォード大学でコンピューターサイエンスの博士課程に在籍中に執筆しました。
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

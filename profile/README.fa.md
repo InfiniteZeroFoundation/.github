@@ -118,7 +118,7 @@ dincli --help
 
 ## چه کسانی آن را می‌سازند
 
-یک [جامعهٔ باز](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) در چهار قاره. Abraham Nash [وایت‌پیپر](https://github.com/InfiniteZeroFoundation/White-Paper) را در دوران دکترای علوم کامپیوتر خود در دانشگاه آکسفورد نوشت.
+به یک [جامعهٔ باز](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) در چهار قاره بپیوندید. Abraham Nash [وایت‌پیپر](https://github.com/InfiniteZeroFoundation/White-Paper) را در دوران دکترای علوم کامپیوتر خود در دانشگاه آکسفورد نوشت.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

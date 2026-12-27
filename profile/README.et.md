@@ -112,7 +112,7 @@ See paigaldab arendusversiooni. Töötava testvõrguga liitumiseks järgi juhend
 
 ## Kes seda ehitab
 
-[Avatud kogukond](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) neljal mandril. Abraham Nash kirjutas [valge raamatu (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) oma informaatikadoktorantuuri ajal Oxfordi Ülikoolis.
+Liitu [avatud kogukonnaga](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) neljal mandril. Abraham Nash kirjutas [valge raamatu (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) oma informaatikadoktorantuuri ajal Oxfordi Ülikoolis.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

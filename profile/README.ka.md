@@ -112,7 +112,7 @@ dincli --help
 
 ## ვინ ქმნის
 
-[ღია საზოგადოება](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) ოთხ კონტინენტზე. Abraham Nash-მა [თეთრი წიგნი](https://github.com/InfiniteZeroFoundation/White-Paper) ოქსფორდის უნივერსიტეტში კომპიუტერულ მეცნიერებებში დოქტორანტურაში სწავლისას დაწერა.
+შემოუერთდით [ღია საზოგადოებას](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) ოთხ კონტინენტზე. Abraham Nash-მა [თეთრი წიგნი](https://github.com/InfiniteZeroFoundation/White-Paper) ოქსფორდის უნივერსიტეტში კომპიუტერულ მეცნიერებებში დოქტორანტურაში სწავლისას დაწერა.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

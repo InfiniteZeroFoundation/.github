@@ -112,7 +112,7 @@ dincli --help
 
 ## Hver smíðar þetta
 
-[Opið samfélag](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) í fjórum heimsálfum. Abraham Nash skrifaði [hvítbókina](https://github.com/InfiniteZeroFoundation/White-Paper) meðan hann var í doktorsnámi í tölvunarfræði við Oxford-háskóla.
+Vertu með í [opnu samfélagi](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) í fjórum heimsálfum. Abraham Nash skrifaði [hvítbókina](https://github.com/InfiniteZeroFoundation/White-Paper) meðan hann var í doktorsnámi í tölvunarfræði við Oxford-háskóla.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

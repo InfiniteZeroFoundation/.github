@@ -112,7 +112,7 @@ dincli --help
 
 ## इसे कौन बनाता है
 
-चार महाद्वीपों में फैला एक [खुला समुदाय](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors)। Abraham Nash ने ऑक्सफ़र्ड विश्वविद्यालय में कंप्यूटर विज्ञान में पीएचडी करते हुए [व्हाइट पेपर](https://github.com/InfiniteZeroFoundation/White-Paper) लिखा।
+चार महाद्वीपों में फैले एक [खुले समुदाय](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) से जुड़ें। Abraham Nash ने ऑक्सफ़र्ड विश्वविद्यालय में कंप्यूटर विज्ञान में पीएचडी करते हुए [व्हाइट पेपर](https://github.com/InfiniteZeroFoundation/White-Paper) लिखा।
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

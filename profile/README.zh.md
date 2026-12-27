@@ -112,7 +112,7 @@ dincli --help
 
 ## 谁在构建
 
-一个遍布四大洲的[开放社区](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors)。Abraham Nash 在牛津大学攻读计算机科学博士学位期间撰写了[白皮书](https://github.com/InfiniteZeroFoundation/White-Paper)。
+加入一个遍布四大洲的[开放社区](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors)。Abraham Nash 在牛津大学攻读计算机科学博士学位期间撰写了[白皮书](https://github.com/InfiniteZeroFoundation/White-Paper)。
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>
