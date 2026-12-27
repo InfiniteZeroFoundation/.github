@@ -11,7 +11,6 @@
 <p align="center">
 <img alt="构建于 Ethereum" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
 <img alt="许可证：Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
-<img alt="创立于牛津大学" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
 <img alt="由 4 大洲的贡献者共同构建" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
 </p>
 

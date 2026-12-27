@@ -11,7 +11,6 @@
 <p align="center">
 <img alt="აგებულია Ethereum-ზე" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
 <img alt="ლიცენზია: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
-<img alt="დაარსდა University of Oxford-ში" src="https://img.shields.io/badge/Founded%20at-University%20of%20Oxford-002147?style=flat">
 <img alt="შექმნილია 4 კონტინენტის კონტრიბუტორების მიერ" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
 </p>
 
