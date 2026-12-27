@@ -112,7 +112,7 @@ Taip įdiegiama kūrimo versija. Norėdami prisijungti prie veikiančio bandomoj
 
 ## Kas tai kuria
 
-Prisijunkite prie [atviros bendruomenės](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) keturiuose žemynuose. Abraham Nash parašė [baltąją knygą (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) studijuodamas informatikos doktorantūroje Oksfordo universitete.
+Prisijunkite prie [atviros bendruomenės](https://github.com/InfiniteZeroFoundation/DevNet/discussions/92) keturiuose žemynuose. Abraham Nash parašė [baltąją knygą (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) studijuodamas informatikos doktorantūroje Oksfordo universitete.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

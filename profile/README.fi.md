@@ -112,7 +112,7 @@ Tämä asentaa kehitysversion. Liity toiminnassa olevaan testiverkkoon ohjeella 
 
 ## Ketkä sitä rakentavat
 
-Liity [avoimeen yhteisöön](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) neljällä mantereella. Abraham Nash kirjoitti [valkoisen kirjan](https://github.com/InfiniteZeroFoundation/White-Paper) tehdessään tietojenkäsittelytieteen väitöskirjaa Oxfordin yliopistossa.
+Liity [avoimeen yhteisöön](https://github.com/InfiniteZeroFoundation/DevNet/discussions/92) neljällä mantereella. Abraham Nash kirjoitti [valkoisen kirjan](https://github.com/InfiniteZeroFoundation/White-Paper) tehdessään tietojenkäsittelytieteen väitöskirjaa Oxfordin yliopistossa.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

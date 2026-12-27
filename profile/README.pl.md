@@ -112,7 +112,7 @@ To instaluje wersję rozwojową. Aby dołączyć do działającej sieci testowej
 
 ## Kto to tworzy
 
-Dołącz do [otwartej społeczności](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) na czterech kontynentach. Abraham Nash napisał [białą księgę (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) podczas studiów doktoranckich z informatyki na Uniwersytecie Oksfordzkim.
+Dołącz do [otwartej społeczności](https://github.com/InfiniteZeroFoundation/DevNet/discussions/92) na czterech kontynentach. Abraham Nash napisał [białą księgę (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) podczas studiów doktoranckich z informatyki na Uniwersytecie Oksfordzkim.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

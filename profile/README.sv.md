@@ -112,7 +112,7 @@ Detta installerar utvecklingsversionen. Följ [Kom i gång](https://github.com/I
 
 ## Vilka som bygger det
 
-Gå med i en [öppen gemenskap](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) på fyra kontinenter. Abraham Nash skrev [vitboken](https://github.com/InfiniteZeroFoundation/White-Paper) under sin doktorandtid i datavetenskap vid Oxfords universitet.
+Gå med i en [öppen gemenskap](https://github.com/InfiniteZeroFoundation/DevNet/discussions/92) på fyra kontinenter. Abraham Nash skrev [vitboken](https://github.com/InfiniteZeroFoundation/White-Paper) under sin doktorandtid i datavetenskap vid Oxfords universitet.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

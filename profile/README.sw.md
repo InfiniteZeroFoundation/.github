@@ -112,7 +112,7 @@ Hii husakinisha toleo la usanidi. Ili kujiunga na mtandao wa majaribio unaofanya
 
 ## Nani anaijenga
 
-Jiunge na [jumuiya huria](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) katika mabara manne. Abraham Nash aliandika [karatasi nyeupe](https://github.com/InfiniteZeroFoundation/White-Paper) alipokuwa akisomea shahada ya uzamivu (PhD) ya sayansi ya kompyuta katika Chuo Kikuu cha Oxford.
+Jiunge na [jumuiya huria](https://github.com/InfiniteZeroFoundation/DevNet/discussions/92) katika mabara manne. Abraham Nash aliandika [karatasi nyeupe](https://github.com/InfiniteZeroFoundation/White-Paper) alipokuwa akisomea shahada ya uzamivu (PhD) ya sayansi ya kompyuta katika Chuo Kikuu cha Oxford.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

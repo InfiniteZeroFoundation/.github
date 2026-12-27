@@ -112,7 +112,7 @@ dincli --help
 
 ## Ко га гради
 
-Придружите се [отвореној заједници](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) на четири континента. Abraham Nash је написао [белу књигу (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) током докторских студија рачунарства на Универзитету у Оксфорду.
+Придружите се [отвореној заједници](https://github.com/InfiniteZeroFoundation/DevNet/discussions/92) на четири континента. Abraham Nash је написао [белу књигу (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) током докторских студија рачунарства на Универзитету у Оксфорду.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

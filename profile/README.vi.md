@@ -112,7 +112,7 @@ Lệnh này cài đặt phiên bản phát triển. Để tham gia mạng thử 
 
 ## Ai xây dựng dự án
 
-Hãy tham gia một [cộng đồng mở](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) trên bốn châu lục. Abraham Nash viết [sách trắng](https://github.com/InfiniteZeroFoundation/White-Paper) khi đang làm nghiên cứu sinh tiến sĩ ngành khoa học máy tính tại Đại học Oxford.
+Hãy tham gia một [cộng đồng mở](https://github.com/InfiniteZeroFoundation/DevNet/discussions/92) trên bốn châu lục. Abraham Nash viết [sách trắng](https://github.com/InfiniteZeroFoundation/White-Paper) khi đang làm nghiên cứu sinh tiến sĩ ngành khoa học máy tính tại Đại học Oxford.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

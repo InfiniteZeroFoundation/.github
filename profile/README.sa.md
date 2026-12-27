@@ -112,7 +112,7 @@ dincli --help
 
 ## के इदं निर्मान्ति
 
-चतुर्षु महाद्वीपेषु विस्तृते [मुक्ते समुदाये](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) सम्मिलिताः भवत। Abraham Nash ऑक्सफ़र्ड-विश्वविद्यालये सङ्गणकविज्ञाने विद्यावारिधि-(PhD)-अध्ययनकाले [श्वेतपत्रम्](https://github.com/InfiniteZeroFoundation/White-Paper) अलिखत्।
+चतुर्षु महाद्वीपेषु विस्तृते [मुक्ते समुदाये](https://github.com/InfiniteZeroFoundation/DevNet/discussions/92) सम्मिलिताः भवत। Abraham Nash ऑक्सफ़र्ड-विश्वविद्यालये सङ्गणकविज्ञाने विद्यावारिधि-(PhD)-अध्ययनकाले [श्वेतपत्रम्](https://github.com/InfiniteZeroFoundation/White-Paper) अलिखत्।
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

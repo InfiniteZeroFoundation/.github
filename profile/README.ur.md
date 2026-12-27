@@ -118,7 +118,7 @@ dincli --help
 
 ## اسے کون بناتا ہے
 
-چار براعظموں میں پھیلی ایک [کھلی کمیونٹی](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) میں شامل ہوں۔ Abraham Nash نے [وائٹ پیپر](https://github.com/InfiniteZeroFoundation/White-Paper) آکسفورڈ یونیورسٹی میں کمپیوٹر سائنس میں پی ایچ ڈی کے دوران لکھا۔
+چار براعظموں میں پھیلی ایک [کھلی کمیونٹی](https://github.com/InfiniteZeroFoundation/DevNet/discussions/92) میں شامل ہوں۔ Abraham Nash نے [وائٹ پیپر](https://github.com/InfiniteZeroFoundation/White-Paper) آکسفورڈ یونیورسٹی میں کمپیوٹر سائنس میں پی ایچ ڈی کے دوران لکھا۔
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>
