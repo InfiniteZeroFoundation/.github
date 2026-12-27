@@ -90,7 +90,7 @@ dincli --help
 ## 当前进展
 
 - **已上线：** 测试网络，运行在 Optimism Sepolia 上，仅使用测试代币。可能会出现 bug 和重置。
-- **区块链：** 我们从 Ethereum 起步，运行在其 Optimism 网络上。目标是支持任何足够去中心化、值得信任的公共区块链。
+- **区块链：** 我们从 Ethereum 起步，运行在其 Optimism 网络上。目标是支持任何不受单一方控制的公共区块链。
 - **进行中：** 下一版本的第一轮训练，自 2026 年 12 月起在贡献者自己的机器上运行。
 - **尚未私密：** 目前模型更新是公开的。加密和差分隐私正在设计中。
 - **下一步：** 约十个验证者组成的首批成员（仅限受邀），然后是公开测试网，最后是主网。[路线图](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)

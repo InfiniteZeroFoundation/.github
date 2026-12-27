@@ -90,7 +90,7 @@ Lệnh này cài đặt phiên bản phát triển. Để tham gia mạng thử 
 ## Chúng tôi đang ở đâu
 
 - **Đang hoạt động:** mạng thử nghiệm, trên Optimism Sepolia, chỉ với token thử nghiệm. Có thể gặp lỗi và việc đặt lại mạng.
-- **Blockchain:** chúng tôi bắt đầu từ Ethereum, trên mạng Optimism. Mục tiêu là hoạt động được với mọi blockchain công khai đủ phi tập trung để đáng tin cậy.
+- **Blockchain:** chúng tôi bắt đầu từ Ethereum, trên mạng Optimism. Mục tiêu là hoạt động được với mọi blockchain công khai không do một bên duy nhất kiểm soát.
 - **Đang diễn ra:** vòng đầu tiên của phiên bản tiếp theo, trên máy của chính những người đóng góp từ tháng 12 năm 2026.
 - **Chưa riêng tư:** hiện nay các bản cập nhật mô hình là công khai. Mã hóa và quyền riêng tư vi sai (differential privacy) đang được thiết kế.
 - **Tiếp theo:** một nhóm khoảng mười validator chỉ dành cho người được mời, sau đó là testnet công khai, rồi đến mainnet. [Lộ trình](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)

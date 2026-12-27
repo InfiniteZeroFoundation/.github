@@ -90,7 +90,7 @@ Taip įdiegiama kūrimo versija. Norėdami prisijungti prie veikiančio bandomoj
 ## Kur esame šiandien
 
 - **Veikia:** bandomasis tinklas, Optimism Sepolia, tik su bandomaisiais žetonais. Tikėkitės klaidų ir atstatymų.
-- **Blokų grandinė:** pradedame nuo Ethereum, jo Optimism tinkle. Tikslas – veikti su bet kuria vieša blokų grandine, kuri yra pakankamai decentralizuota, kad ja būtų galima pasitikėti.
+- **Blokų grandinė:** pradedame nuo Ethereum, jo Optimism tinkle. Tikslas – veikti su bet kuria vieša blokų grandine, kurios nekontroliuoja viena šalis.
 - **Vyksta:** pirmasis kitos versijos raundas, prisidedančiųjų kompiuteriuose nuo 2026 m. gruodžio.
 - **Dar neprivatu:** modelio atnaujinimai šiandien yra vieši. Šifravimas ir diferencinis privatumas dar projektuojami.
 - **Toliau:** maždaug dešimties validatorių grupė tik su kvietimais, tada viešas bandomasis tinklas, tada pagrindinis tinklas (mainnet). [Veiksmų planas](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)
