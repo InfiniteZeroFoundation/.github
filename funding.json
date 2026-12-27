@@ -5,7 +5,7 @@
         "type": "organisation",
         "role": "maintainer",
         "name": "InfiniteZero Foundation",
-        "email": "abrahamnash@protonmail.com",
+        "email": "hello@infinitezero.network",
         "description": "Building an open, privacy-first AI commons on Ethereum: participants train shared AI models on their own devices, so raw data stays local. Founded in Computer Science at the University of Oxford; supported by Edge City's SHIFT Grants and the Cosmos Institute.",
         "webpageUrl": {
             "url": "https://github.com/InfiniteZeroFoundation"
@@ -41,7 +41,7 @@
             {
                 "guid": "infinitezero-email",
                 "type": "other",
-                "address": "abrahamnash@protonmail.com",
+                "address": "hello@infinitezero.network",
                 "description": "Contact for grants and institutional funding."
             },
             {
