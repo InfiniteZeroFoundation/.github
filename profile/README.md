@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-Infinitezero Network is an open-source network for training AI, built so models can learn across everyday computers and apps, right where the data already is.
+Infinitezero is an open-source network where people train AI together, each using their own data. Nobody has to hand it&nbsp;over.
 
 **[Website](https://infinitezero.network)** &nbsp;·&nbsp; **[Get&nbsp;started](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md)** &nbsp;·&nbsp; **[Docs](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/README.md)** &nbsp;·&nbsp; **[White&nbsp;paper](https://github.com/InfiniteZeroFoundation/White-Paper)** &nbsp;·&nbsp; **[Good&nbsp;first&nbsp;issues](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)**
 
@@ -13,19 +13,32 @@ Infinitezero Network is an open-source network for training AI, built so models 
 
 Say a group of people want an AI that reads handwriting, but nobody wants to hand over their&nbsp;notes.
 
-1. **Share.** Someone publishes a starter model.
+1. **Start.** A model owner publishes a starter model and opens a&nbsp;round.
 2. **Train.** Each person’s computer improves it using their own notes. The notes stay there, and only the model update is&nbsp;sent.
 3. **Check.** Auditors test each update and leave out the ones that don’t&nbsp;pass.
-4. **Combine.** Aggregators merge the good updates into a better model, and the next round can&nbsp;begin.
+4. **Combine.** Aggregators merge the rest into a new shared model, ready for the next&nbsp;round.
 
-Smart contracts run each round and record it on a public&nbsp;blockchain.
+The group ends up with a model they built together, and every note is still where it&nbsp;started.
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-dark.svg">
-  <img alt="One round, drawn as a circle with four numbered steps. 1, Share: a model owner opens a round. 2, Train: participants train on their own data. 3, Check: auditors score each update. 4, Combine: aggregators merge what passes. Each round is recorded in public." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-light.svg" width="430">
+  <img alt="One round, drawn as a circle with four numbered steps. 1, Start: a model owner opens a round. 2, Train: participants train on their own data. 3, Check: auditors score each update. 4, Combine: aggregators merge what passes. Each round is recorded in public." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-light.svg" width="430">
 </picture>
 </p>
+
+The model owner opens and closes each step. Smart contracts enforce the rules and record each round on a public blockchain. Model updates are public for&nbsp;now.
+
+**Now picture thousands of these circles, all over the world.** A laptop in Lagos, a tractor in Argentina, a classroom in Karachi, a robot vacuum in Toronto. Each would learn a little where it is and pass on what it&nbsp;learned.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/world-dark.svg">
+  <img alt="A globe dotted with many small circles, each standing for one training round, joined by faint lines. No circle sits at the center. It shows where the network is headed, not who runs it today." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/world-light.svg" width="480">
+</picture>
+</p>
+
+You don’t think about the internet. It’s just there, in the background. We’re building toward learning like that, wherever people choose to join. Today it’s a small test network, with rounds opened by&nbsp;hand.
 
 **For developers:** the same round in the development version of `dincli`. Handwritten digits (MNIST) is the example tested end to&nbsp;end.
 
