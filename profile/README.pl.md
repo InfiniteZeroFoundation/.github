@@ -130,4 +130,4 @@ To instaluje wersję rozwojową. Aby dołączyć do działającej sieci testowej
 
 </details>
 
-<sub>Wcześniej pod nazwą DIN. W kodzie uczestnicy nazywani są „clients”. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>Wcześniej pod nazwą DIN. W kodzie uczestnicy nazywani są „clients”. [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>

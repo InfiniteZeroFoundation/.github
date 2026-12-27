@@ -130,4 +130,4 @@ dincli --help
 
 </details>
 
-<sub>पूर्वं DIN इति नाम आसीत्। कूटे सहभागिनः “clients” इति उच्यन्ते। [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>पूर्वं DIN इति नाम आसीत्। कूटे सहभागिनः “clients” इति उच्यन्ते। [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>

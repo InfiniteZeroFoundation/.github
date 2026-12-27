@@ -130,4 +130,4 @@ See paigaldab arendusversiooni. Töötava testvõrguga liitumiseks järgi juhend
 
 </details>
 
-<sub>Varasema nimega DIN. Koodis nimetatakse osalejaid sõnaga „clients“. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>Varasema nimega DIN. Koodis nimetatakse osalejaid sõnaga „clients“. [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>

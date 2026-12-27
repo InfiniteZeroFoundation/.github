@@ -130,4 +130,4 @@ Tādējādi tiek instalēta izstrādes versija. Lai pievienotos aktīvajam testa
 
 </details>
 
-<sub>Agrāk saukts par DIN. Kodā dalībnieki tiek saukti par “clients”. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>Agrāk saukts par DIN. Kodā dalībnieki tiek saukti par “clients”. [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>

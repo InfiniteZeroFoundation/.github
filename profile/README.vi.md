@@ -130,4 +130,4 @@ Một [cộng đồng mở](https://github.com/InfiniteZeroFoundation/DevNet/gra
 
 </details>
 
-<sub>Trước đây có tên là DIN. Trong mã nguồn, người tham gia được gọi là “clients”. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>Trước đây có tên là DIN. Trong mã nguồn, người tham gia được gọi là “clients”. [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>

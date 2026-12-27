@@ -130,4 +130,4 @@ dincli --help
 
 </details>
 
-<sub>以前の名称はDINです。コード内では、参加者は「clients」と呼ばれています。 [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>以前の名称はDINです。コード内では、参加者は「clients」と呼ばれています。 [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>

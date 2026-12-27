@@ -130,4 +130,4 @@ dincli --help
 
 </details>
 
-<sub>ადრე ერქვა DIN. კოდში მონაწილეებს „clients“ ეწოდებათ. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>ადრე ერქვა DIN. კოდში მონაწილეებს „clients“ ეწოდებათ. [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>

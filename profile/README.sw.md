@@ -130,4 +130,4 @@ Hii husakinisha toleo la usanidi. Ili kujiunga na mtandao wa majaribio unaofanya
 
 </details>
 
-<sub>Hapo awali iliitwa DIN. Katika msimbo, washiriki huitwa “clients”. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>Hapo awali iliitwa DIN. Katika msimbo, washiriki huitwa “clients”. [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>

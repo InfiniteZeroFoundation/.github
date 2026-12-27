@@ -130,4 +130,4 @@ Eine [offene Gemeinschaft](https://github.com/InfiniteZeroFoundation/DevNet/grap
 
 </details>
 
-<sub>Früher DIN genannt. Im Code heißen Teilnehmende „clients“. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>Früher DIN genannt. Im Code heißen Teilnehmende „clients“. [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>

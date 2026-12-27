@@ -130,4 +130,4 @@ Uma [comunidade aberta](https://github.com/InfiniteZeroFoundation/DevNet/graphs/
 
 </details>
 
-<sub>Antes chamado DIN. No código, os participantes são chamados de “clients”. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>Antes chamado DIN. No código, os participantes são chamados de “clients”. [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>

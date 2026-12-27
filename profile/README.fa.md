@@ -136,6 +136,6 @@ dincli --help
 
 </details>
 
-<sub>نام پیشین آن DIN بود. در کد، شرکت‌کنندگان «clients» نامیده می‌شوند. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>نام پیشین آن DIN بود. در کد، شرکت‌کنندگان «clients» نامیده می‌شوند. [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>
 
 </div>

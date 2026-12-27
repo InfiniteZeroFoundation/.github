@@ -130,4 +130,4 @@ En [öppen gemenskap](https://github.com/InfiniteZeroFoundation/DevNet/graphs/co
 
 </details>
 
-<sub>Hette tidigare DIN. I koden kallas deltagarna ”clients”. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>Hette tidigare DIN. I koden kallas deltagarna ”clients”. [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>

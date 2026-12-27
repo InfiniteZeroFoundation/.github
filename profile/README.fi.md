@@ -130,4 +130,4 @@ Tämä asentaa kehitysversion. Liity toiminnassa olevaan testiverkkoon ohjeella 
 
 </details>
 
-<sub>Aiemmin nimeltään DIN. Koodissa osallistujista käytetään nimeä ”clients”. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>Aiemmin nimeltään DIN. Koodissa osallistujista käytetään nimeä ”clients”. [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>

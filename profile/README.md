@@ -128,4 +128,4 @@ An [open community](https://github.com/InfiniteZeroFoundation/DevNet/graphs/cont
 
 </details>
 
-<sub>Previously called DIN. In the code, participants are called clients. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>Previously called DIN. In the code, participants are called clients. [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>

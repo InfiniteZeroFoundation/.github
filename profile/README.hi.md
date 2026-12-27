@@ -130,4 +130,4 @@ dincli --help
 
 </details>
 
-<sub>पहले इसका नाम DIN था। कोड में प्रतिभागियों को “clients” कहा जाता है। [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+<sub>पहले इसका नाम DIN था। कोड में प्रतिभागियों को “clients” कहा जाता है। [hello@infinitezero.network](mailto:hello@infinitezero.network) · Apache-2.0</sub>
