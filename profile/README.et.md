@@ -90,6 +90,7 @@ See paigaldab arendusversiooni. Töötava testvõrguga liitumiseks järgi juhend
 ## Kus me täna oleme
 
 - **Töötab:** testvõrk Optimism Sepolias, ainult testžetoonidega. Arvesta vigade ja lähtestamistega.
+- **Plokiahel:** alustame Ethereumist, selle Optimismi võrgus. Eesmärk on töötada iga avaliku plokiahelaga, mis on usaldamiseks piisavalt detsentraliseeritud.
 - **Käimas:** järgmise versiooni esimene voor, panustajate endi arvutites alates 2026. aasta detsembrist.
 - **Pole veel privaatne:** mudeli uuendused on praegu avalikud. Krüpteerimist ja diferentsiaalset privaatsust alles kavandatakse.
 - **Edasi:** umbes kümnest validaatorist koosnev kohort, ainult kutsetega, seejärel avalik testvõrk ja siis põhivõrk (mainnet). [Teekaart](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)

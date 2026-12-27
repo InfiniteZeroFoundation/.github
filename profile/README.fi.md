@@ -90,6 +90,7 @@ Tämä asentaa kehitysversion. Liity toiminnassa olevaan testiverkkoon ohjeella 
 ## Missä olemme nyt
 
 - **Käytössä:** testiverkko Optimism Sepoliassa, vain testitokeneilla. Varaudu bugeihin ja nollauksiin.
+- **Lohkoketju:** aloitamme Ethereumista, sen Optimism-verkossa. Tavoitteena on toimia minkä tahansa julkisen lohkoketjun kanssa, joka on riittävän hajautettu ollakseen luotettava.
 - **Käynnissä:** seuraavan version ensimmäinen kierros, osallistujien omilla koneilla joulukuusta 2026 alkaen.
 - **Ei vielä yksityinen:** mallipäivitykset ovat nyt julkisia. Salausta ja differentiaalista yksityisyyttä suunnitellaan.
 - **Seuraavaksi:** noin kymmenen validoijan ryhmä vain kutsutuille, sitten julkinen testiverkko ja sen jälkeen pääverkko. [Tiekartta](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)

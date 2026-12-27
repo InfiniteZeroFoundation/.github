@@ -90,6 +90,7 @@ Detta installerar utvecklingsversionen. Följ [Kom i gång](https://github.com/I
 ## Var vi står i dag
 
 - **I drift:** testnätverket, på Optimism Sepolia, enbart med testtokens. Räkna med buggar och återställningar.
+- **Blockkedja:** vi börjar på Ethereum, på Optimism-nätverket. Målet är att fungera med alla publika blockkedjor som är tillräckligt decentraliserade för att gå att lita på.
 - **Pågår:** den första rundan av nästa version, på bidragsgivarnas egna datorer sedan december 2026.
 - **Inte privat ännu:** modelluppdateringar är offentliga i dag. Kryptering och differentiell integritet håller på att utformas.
 - **Härnäst:** en kohort på omkring tio validerare, endast för inbjudna, sedan ett offentligt testnät och därefter mainnet. [Färdplan](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)

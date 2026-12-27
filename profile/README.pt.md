@@ -90,6 +90,7 @@ Isso instala a versão de desenvolvimento. Para entrar na rede de testes ativa, 
 ## Onde estamos hoje
 
 - **No ar:** a rede de testes, na Optimism Sepolia, apenas com tokens de teste. Espere bugs e reinicializações.
+- **Blockchain:** começamos pelo Ethereum, na rede Optimism. O objetivo é funcionar com qualquer blockchain pública descentralizada o bastante para ser confiável.
 - **Em andamento:** a primeira rodada da próxima versão, nas máquinas dos próprios colaboradores desde dezembro de 2026.
 - **Ainda não é privado:** hoje as atualizações do modelo são públicas. Criptografia e privacidade diferencial estão sendo projetadas.
 - **Próximos passos:** um grupo de cerca de dez validadores, somente por convite, depois uma testnet pública e, por fim, a mainnet. [Roteiro](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)

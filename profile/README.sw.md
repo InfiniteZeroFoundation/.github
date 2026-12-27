@@ -90,6 +90,7 @@ Hii husakinisha toleo la usanidi. Ili kujiunga na mtandao wa majaribio unaofanya
 ## Tulipo leo
 
 - **Inafanya kazi:** mtandao wa majaribio, kwenye Optimism Sepolia, kwa tokeni za majaribio pekee. Tarajia hitilafu na uwekaji upya.
+- **Blockchain:** tunaanzia kwenye Ethereum, katika mtandao wake wa Optimism. Lengo ni kufanya kazi na blockchain yoyote ya umma iliyogatuliwa vya kutosha kuaminika.
 - **Inaendelea:** raundi ya kwanza ya toleo linalofuata, kwenye mashine za wachangiaji wenyewe tangu Desemba 2026.
 - **Bado si ya faragha:** masasisho ya modeli ni ya umma leo. Usimbaji fiche na faragha tofautishi (differential privacy) bado vinabuniwa.
 - **Kinachofuata:** kundi la wathibitishaji wapatao kumi walioalikwa pekee, kisha mtandao wa majaribio wa umma, kisha mtandao mkuu. [Ramani ya njia](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)

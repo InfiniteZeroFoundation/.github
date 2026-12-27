@@ -90,6 +90,7 @@ Tādējādi tiek instalēta izstrādes versija. Lai pievienotos aktīvajam testa
 ## Kur esam šodien
 
 - **Darbojas:** testa tīkls, Optimism Sepolia, tikai ar testa žetoniem. Gaidiet kļūdas un atiestatīšanu.
+- **Blokķēde:** mēs sākam ar Ethereum, tā Optimism tīklā. Mērķis ir darboties ar jebkuru publisku blokķēdi, kas ir pietiekami decentralizēta, lai tai varētu uzticēties.
 - **Notiek:** nākamās versijas pirmais raunds, dalībnieku pašu datoros kopš 2026. gada decembra.
 - **Vēl nav privāti:** modeļa atjauninājumi šodien ir publiski. Šifrēšana un diferenciālais privātums vēl tiek izstrādāti.
 - **Tālāk:** aptuveni desmit validatoru grupa tikai ar ielūgumiem, pēc tam publisks testa tīkls, tad pamattīkls (mainnet). [Ceļvedis](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)

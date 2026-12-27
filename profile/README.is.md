@@ -90,6 +90,7 @@ dincli --help
 ## Staðan í dag
 
 - **Í gangi:** prófunarnetið, á Optimism Sepolia, eingöngu með prófunartókum. Búast má við villum og endurræsingum.
+- **Bálkakeðja:** við byrjum á Ethereum, á Optimism-netinu. Markmiðið er að geta unnið með hvaða opinberu bálkakeðju sem er nógu dreifstýrð til að vera traustsins verð.
 - **Stendur yfir:** fyrsta umferð næstu útgáfu, á eigin tölvum þátttakenda síðan í desember 2026.
 - **Ekki enn lokað öðrum:** líkansuppfærslur eru opinberar í dag. Verið er að hanna dulkóðun og mismunarpersónuvernd (differential privacy).
 - **Næst:** hópur um tíu staðfestingaraðila sem aðeins er boðið í, síðan opinbert prófunarnet og loks aðalnet. [Vegvísir](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)

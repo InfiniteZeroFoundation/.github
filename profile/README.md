@@ -88,6 +88,7 @@ This installs the development version. To join the live test network, follow [Ge
 ## Where we are
 
 - **Live:** the test network, on Optimism Sepolia, with test tokens only. Expect bugs and resets.
+- **Chain:** Ethereum is where we’re starting, on its Optimism network. The aim is to work with any public chain that is decentralized enough to&nbsp;trust.
 - **Under way:** the first round of the next version, on contributors’ own machines since December 2026.
 - **Not yet private:** model updates are public today. Encryption and differential privacy are being designed.
 - **Next:** an invite-only cohort of about ten validators, then a public testnet, then mainnet. [Roadmap](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)

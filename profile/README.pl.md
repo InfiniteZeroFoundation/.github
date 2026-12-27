@@ -90,6 +90,7 @@ To instaluje wersję rozwojową. Aby dołączyć do działającej sieci testowej
 ## Gdzie jesteśmy dziś
 
 - **Działa:** sieć testowa na Optimism Sepolia, wyłącznie z tokenami testowymi. Należy spodziewać się błędów i resetów.
+- **Blockchain:** zaczynamy od Ethereum, w jego sieci Optimism. Celem jest współpraca z każdym publicznym blockchainem na tyle zdecentralizowanym, by można mu było zaufać.
 - **W toku:** pierwsza runda następnej wersji, na komputerach współtwórców od grudnia 2026 roku.
 - **Jeszcze nieprywatne:** aktualizacje modelu są dziś publiczne. Szyfrowanie i prywatność różnicowa są w trakcie projektowania.
 - **Dalej:** kohorta około dziesięciu walidatorów, tylko na zaproszenie, potem publiczna sieć testowa, a następnie mainnet. [Plan rozwoju](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)
