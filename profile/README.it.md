@@ -211,7 +211,7 @@ Se ti ci ritrovi, qui c'è un posto per te — su misura per ciò che sai già f
 → **Inizia a contribuire:** [good first issue](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) · [guida per contribuire](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md)\
 → **Domande e chat:** [Telegram](https://t.me/+h46VS3AnO384ZGI8) (canale principale) · [Signal](https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky)\
 → **Bug e idee:** [GitHub issues](https://github.com/InfiniteZeroFoundation/DevNet/issues)\
-→ **Partnership:** [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com)
+→ **Partnership:** [hello@infinitezero.network](mailto:hello@infinitezero.network)
 
 *Non devi chiedere il permesso per iniziare. Scegli l'ambito che senti già tuo, e costruisci.*
 

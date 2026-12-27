@@ -10,7 +10,7 @@ The live network is **DevNet 1.0** on the Optimism Sepolia test network (code on
 
 **Please don't open a public GitHub issue for security problems.**
 
-Instead, either use GitHub's **[Report a vulnerability](https://github.com/InfiniteZeroFoundation/DevNet/security/advisories/new)** form on the DevNet repository, or email **abrahamnash@protonmail.com** with "SECURITY" in the subject line. Please include:
+Instead, either use GitHub's **[Report a vulnerability](https://github.com/InfiniteZeroFoundation/DevNet/security/advisories/new)** form on the DevNet repository, or email **hello@infinitezero.network** with "SECURITY" in the subject line. Please include:
 
 - what you found and where (contract, file or command);
 - steps to reproduce, or a proof of concept;

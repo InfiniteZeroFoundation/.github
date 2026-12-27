@@ -10,7 +10,7 @@ In short: be welcoming and kind, disagree about ideas rather than people, accept
 
 ## Reporting
 
-If you experience or witness unacceptable behaviour, report it privately to **abrahamnash@protonmail.com** with "CONDUCT" in the subject line, or message any maintainer listed in [MAINTAINING.md](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/MAINTAINING.md) directly. If a report concerns one of the people above, contact another of them.
+If you experience or witness unacceptable behaviour, report it privately to **hello@infinitezero.network** with "CONDUCT" in the subject line, or message any maintainer listed in [MAINTAINING.md](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/MAINTAINING.md) directly. If a report concerns one of the people above, contact another of them.
 
 Reports are handled confidentially. We'll acknowledge your report within 3 working days, and anyone involved in the report will not take part in deciding it.
 
