@@ -7,9 +7,21 @@
 
 <sub>Ukurasa huu umetafsiriwa kutoka <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">toleo la Kiingereza</a> kwa msaada wa AI. Masahihisho kutoka kwa wazungumzaji asilia yanakaribishwa.</sub>
 
-Infinitezero ni mtandao wa programu huria ambapo watu hufunza AI pamoja, kila mmoja akitumia data yake mwenyewe. Hakuna anayelazimika kuitoa.
+Infinitezero ni mtandao wa programu huria ambapo watu hufunza AI pamoja, kila mmoja akitumia data yake mwenyewe. Mnapata modeli mliyoijenga pamoja, na hakuna anayelazimika kutoa data yake.
+
+<sub><b>Inafanya kazi kwenye mtandao wa majaribio</b> · Masasisho ya modeli ni ya umma kwa sasa · <a href="#tulipo-leo">Tulipo leo</a></sub>
 
 **[Tovuti](https://infinitezero.network)** &nbsp;·&nbsp; **[Anza](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md)** &nbsp;·&nbsp; **[Nyaraka](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/README.md)** &nbsp;·&nbsp; **[Karatasi&nbsp;nyeupe](https://github.com/InfiniteZeroFoundation/White-Paper)** &nbsp;·&nbsp; **[Kazi&nbsp;nzuri&nbsp;za&nbsp;kuanzia](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)**
+
+<p>
+<a href="https://www.edgecity.live"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-dark.png"><img alt="Edge City" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-light.png" height="44" align="absmiddle"></picture></a>&nbsp;Edge&nbsp;City&emsp;&emsp;
+<a href="https://www.cosmos-institute.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-dark.png"><img alt="Cosmos Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-light.png" height="44" align="absmiddle"></picture></a>&emsp;&emsp;
+<a href="https://foresight.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/foresight-institute-row-dark.png"><img alt="Foresight Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/foresight-institute-row-light.png" height="44" align="absmiddle"></picture></a><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/berkeley-rdi-row-dark.png"><img alt="UC Berkeley Center for Responsible, Decentralized Intelligence" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/berkeley-rdi-row-light.png" height="44" align="absmiddle"></picture>&emsp;&emsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/drc-row-dark.png"><img alt="Decentralization Research Center" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/drc-row-light.png" height="44" align="absmiddle"></picture>
+</p>
+
+<sub><b><a href="https://github.com/InfiniteZeroFoundation/White-Paper">Karatasi nyeupe</a></b> iliyoandikwa wakati wa masomo ya uzamivu (PhD) katika Chuo Kikuu cha Oxford · <b>Inaungwa mkono na:</b> <a href="https://www.edgecity.live">Edge&nbsp;City</a> (SHIFT&nbsp;Grants) na Cosmos&nbsp;Institute · <b>Mwanachama wa:</b> Foresight AI&nbsp;Node · <b>Imeangaziwa na:</b> Berkeley RDI&nbsp;Summit na DRC</sub>
 
 ## Jinsi inavyofanya kazi
 
@@ -112,16 +124,6 @@ Hii husakinisha toleo la usanidi. Ili kujiunga na mtandao wa majaribio unaofanya
   <a href="https://github.com/sharmis-tp"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/sharmis-tp.png" width="64" height="64" alt="sharmis-tp" /></a>
   <a href="https://github.com/0xzoz"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/0xzoz.png" width="64" height="64" alt="0xzoz" /></a>
 </p>
-
-<p>
-<a href="https://www.edgecity.live"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-dark.png"><img alt="Edge City" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
-<a href="https://www.cosmos-institute.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-dark.png"><img alt="Cosmos Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
-<a href="https://foresight.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/foresight-institute-row-dark.png"><img alt="Foresight Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/foresight-institute-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/berkeley-rdi-row-dark.png"><img alt="UC Berkeley Center for Responsible, Decentralized Intelligence" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/berkeley-rdi-row-light.png" height="52" align="absmiddle"></picture>&nbsp;&nbsp;&emsp;&emsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/drc-row-dark.png"><img alt="Decentralization Research Center" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/drc-row-light.png" height="52" align="absmiddle"></picture>
-</p>
-
-<sub><b>Inaungwa mkono na:</b> <a href="https://www.edgecity.live">Edge&nbsp;City</a> (SHIFT&nbsp;Grants) na Cosmos&nbsp;Institute · <b>Mwanachama wa:</b> Foresight AI&nbsp;Node · <b>Imeangaziwa na:</b> Berkeley RDI&nbsp;Summit na DRC</sub>
 
 <details>
 <summary>Soma kwa lugha nyingine</summary>

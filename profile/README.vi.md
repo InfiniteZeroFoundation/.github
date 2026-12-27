@@ -7,9 +7,21 @@
 
 <sub>Trang này được dịch từ <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">bản tiếng Anh</a> với sự hỗ trợ của AI. Chúng tôi hoan nghênh người bản ngữ góp ý chỉnh sửa.</sub>
 
-Infinitezero là một mạng lưới mã nguồn mở, nơi mọi người cùng nhau huấn luyện AI, mỗi người dùng dữ liệu của chính mình. Không ai phải giao nộp dữ liệu.
+Infinitezero là một mạng lưới mã nguồn mở, nơi mọi người cùng nhau huấn luyện AI, mỗi người dùng dữ liệu của chính mình. Các bạn có được một mô hình cùng nhau xây dựng, và không ai phải giao nộp dữ liệu của mình.
+
+<sub><b>Đang hoạt động trên mạng thử nghiệm</b> · Các bản cập nhật mô hình hiện vẫn công khai · <a href="#chúng-tôi-đang-ở-đâu">Chúng tôi đang ở đâu</a></sub>
 
 **[Trang&nbsp;web](https://infinitezero.network)** &nbsp;·&nbsp; **[Bắt&nbsp;đầu](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md)** &nbsp;·&nbsp; **[Tài&nbsp;liệu](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/README.md)** &nbsp;·&nbsp; **[Sách&nbsp;trắng](https://github.com/InfiniteZeroFoundation/White-Paper)** &nbsp;·&nbsp; **[Issue&nbsp;cho&nbsp;người&nbsp;mới](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)**
+
+<p>
+<a href="https://www.edgecity.live"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-dark.png"><img alt="Edge City" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-light.png" height="44" align="absmiddle"></picture></a>&nbsp;Edge&nbsp;City&emsp;&emsp;
+<a href="https://www.cosmos-institute.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-dark.png"><img alt="Cosmos Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-light.png" height="44" align="absmiddle"></picture></a>&emsp;&emsp;
+<a href="https://foresight.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/foresight-institute-row-dark.png"><img alt="Foresight Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/foresight-institute-row-light.png" height="44" align="absmiddle"></picture></a><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/berkeley-rdi-row-dark.png"><img alt="UC Berkeley Center for Responsible, Decentralized Intelligence" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/berkeley-rdi-row-light.png" height="44" align="absmiddle"></picture>&emsp;&emsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/drc-row-dark.png"><img alt="Decentralization Research Center" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/drc-row-light.png" height="44" align="absmiddle"></picture>
+</p>
+
+<sub><b><a href="https://github.com/InfiniteZeroFoundation/White-Paper">Sách trắng</a></b> được viết trong thời gian học tiến sĩ tại Đại học Oxford · <b>Được hỗ trợ bởi:</b> <a href="https://www.edgecity.live">Edge&nbsp;City</a> (SHIFT&nbsp;Grants) và Cosmos&nbsp;Institute · <b>Thành viên của:</b> Foresight AI&nbsp;Node · <b>Được giới thiệu bởi:</b> Berkeley RDI&nbsp;Summit và DRC</sub>
 
 ## Cách hoạt động
 
@@ -112,16 +124,6 @@ Một [cộng đồng mở](https://github.com/InfiniteZeroFoundation/DevNet/gra
   <a href="https://github.com/sharmis-tp"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/sharmis-tp.png" width="64" height="64" alt="sharmis-tp" /></a>
   <a href="https://github.com/0xzoz"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/0xzoz.png" width="64" height="64" alt="0xzoz" /></a>
 </p>
-
-<p>
-<a href="https://www.edgecity.live"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-dark.png"><img alt="Edge City" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
-<a href="https://www.cosmos-institute.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-dark.png"><img alt="Cosmos Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
-<a href="https://foresight.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/foresight-institute-row-dark.png"><img alt="Foresight Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/foresight-institute-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/berkeley-rdi-row-dark.png"><img alt="UC Berkeley Center for Responsible, Decentralized Intelligence" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/berkeley-rdi-row-light.png" height="52" align="absmiddle"></picture>&nbsp;&nbsp;&emsp;&emsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/drc-row-dark.png"><img alt="Decentralization Research Center" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/drc-row-light.png" height="52" align="absmiddle"></picture>
-</p>
-
-<sub><b>Được hỗ trợ bởi:</b> <a href="https://www.edgecity.live">Edge&nbsp;City</a> (SHIFT&nbsp;Grants) và Cosmos&nbsp;Institute · <b>Thành viên của:</b> Foresight AI&nbsp;Node · <b>Được giới thiệu bởi:</b> Berkeley RDI&nbsp;Summit và DRC</sub>
 
 <details>
 <summary>Đọc bằng các ngôn ngữ khác</summary>
