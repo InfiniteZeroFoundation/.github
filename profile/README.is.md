@@ -78,7 +78,7 @@
 
 ## Hver smíðar þetta
 
-Opið samfélag rannsakenda og forritara í fjórum heimsálfum. InfiniteZero hófst í Human-Centred Computing hópnum við Oxford-háskóla og hefur vaxið langt út fyrir hann.
+Opið samfélag rannsakenda og forritara í fjórum heimsálfum. Abraham Nash skrifaði [hvítbókina](https://github.com/InfiniteZeroFoundation/White-Paper) meðan hann var í doktorsnámi í tölvunarfræði við Oxford-háskóla.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

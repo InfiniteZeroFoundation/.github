@@ -78,7 +78,7 @@
 
 ## Kes seda ehitab
 
-Avatud teadlaste ja arendajate kogukond neljal mandril. InfiniteZero sai alguse Oxfordi Ülikooli Human-Centred Computing (inimkeskse andmetöötluse) uurimisrühmas ja on sellest tänaseks kaugele välja kasvanud.
+Avatud teadlaste ja arendajate kogukond neljal mandril. Abraham Nash kirjutas [valge raamatu (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) oma informaatikadoktorantuuri ajal Oxfordi Ülikoolis.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

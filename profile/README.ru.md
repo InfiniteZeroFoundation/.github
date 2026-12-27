@@ -78,7 +78,7 @@
 
 ## Кто его создаёт
 
-Открытое сообщество исследователей и разработчиков на четырёх континентах. InfiniteZero зародился в группе Human-Centred Computing (человеко-ориентированных вычислений) Оксфордского университета и с тех пор вышел далеко за её пределы.
+Открытое сообщество исследователей и разработчиков на четырёх континентах. Abraham Nash написал [белую книгу (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) во время обучения на PhD по информатике в Оксфордском университете.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

@@ -78,7 +78,7 @@
 
 ## اسے کون بناتا ہے
 
-چار براعظموں میں محققین اور ڈویلپرز کی ایک کھلی کمیونٹی۔ InfiniteZero کا آغاز آکسفورڈ یونیورسٹی کے ہیومن سینٹرڈ کمپیوٹنگ (Human-Centred Computing) گروپ میں ہوا اور اب یہ اس سے کہیں آگے بڑھ چکا ہے۔
+چار براعظموں میں محققین اور ڈویلپرز کی ایک کھلی کمیونٹی۔ Abraham Nash نے [وائٹ پیپر](https://github.com/InfiniteZeroFoundation/White-Paper) آکسفورڈ یونیورسٹی میں کمپیوٹر سائنس میں پی ایچ ڈی کے دوران لکھا۔
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

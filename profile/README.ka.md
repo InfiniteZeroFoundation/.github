@@ -78,7 +78,7 @@
 
 ## ვინ ქმნის
 
-მკვლევრებისა და დეველოპერების ღია საზოგადოება ოთხ კონტინენტზე. InfiniteZero ოქსფორდის უნივერსიტეტის ადამიანზე ორიენტირებული გამოთვლების (Human-Centred Computing) ჯგუფში დაიწყო და მას შემდეგ მის ფარგლებს ბევრად გასცდა.
+მკვლევრებისა და დეველოპერების ღია საზოგადოება ოთხ კონტინენტზე. Abraham Nash-მა [თეთრი წიგნი](https://github.com/InfiniteZeroFoundation/White-Paper) ოქსფორდის უნივერსიტეტში კომპიუტერულ მეცნიერებებში დოქტორანტურაში სწავლისას დაწერა.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

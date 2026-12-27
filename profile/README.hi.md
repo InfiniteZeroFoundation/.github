@@ -78,7 +78,7 @@
 
 ## इसे कौन बनाता है
 
-चार महाद्वीपों के शोधकर्ताओं और डेवलपर्स का एक खुला समुदाय। InfiniteZero की शुरुआत ऑक्सफ़र्ड विश्वविद्यालय के ह्यूमन-सेंटर्ड कंप्यूटिंग (Human-Centred Computing) समूह में हुई थी और अब यह उससे बहुत आगे बढ़ चुका है।
+चार महाद्वीपों के शोधकर्ताओं और डेवलपर्स का एक खुला समुदाय। Abraham Nash ने ऑक्सफ़र्ड विश्वविद्यालय में कंप्यूटर विज्ञान में पीएचडी करते हुए [व्हाइट पेपर](https://github.com/InfiniteZeroFoundation/White-Paper) लिखा।
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

@@ -78,7 +78,7 @@
 
 ## Quién lo construye
 
-Una comunidad abierta de investigadores y desarrolladores en cuatro continentes. InfiniteZero nació en el grupo de Human-Centred Computing (computación centrada en el ser humano) de la Universidad de Oxford y ha crecido mucho más allá de él.
+Una comunidad abierta de investigadores y desarrolladores en cuatro continentes. Abraham Nash escribió el [libro blanco](https://github.com/InfiniteZeroFoundation/White-Paper) mientras hacía su doctorado en informática en la Universidad de Oxford.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

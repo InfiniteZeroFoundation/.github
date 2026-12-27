@@ -78,7 +78,7 @@
 
 ## Ко га гради
 
-Отворена заједница истраживача и програмера на четири континента. InfiniteZero је настао у групи Human-Centred Computing (рачунарство усмерено на човека) на Универзитету у Оксфорду и од тада је далеко превазишао њене оквире.
+Отворена заједница истраживача и програмера на четири континента. Abraham Nash је написао [белу књигу (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) током докторских студија рачунарства на Универзитету у Оксфорду.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

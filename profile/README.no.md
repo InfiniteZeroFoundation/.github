@@ -78,7 +78,7 @@
 
 ## Hvem som bygger det
 
-Et åpent fellesskap av forskere og utviklere på fire kontinenter. InfiniteZero startet i forskningsgruppen for Human-Centred Computing ved Universitetet i Oxford og har siden vokst langt utover den.
+Et åpent fellesskap av forskere og utviklere på fire kontinenter. Abraham Nash skrev [hvitboken](https://github.com/InfiniteZeroFoundation/White-Paper) mens han tok doktorgraden i informatikk ved Universitetet i Oxford.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

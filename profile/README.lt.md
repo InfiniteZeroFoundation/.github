@@ -78,7 +78,7 @@
 
 ## Kas tai kuria
 
-Atvira tyrėjų ir kūrėjų bendruomenė keturiuose žemynuose. InfiniteZero gimė Oksfordo universiteto Human-Centred Computing (į žmogų orientuotos kompiuterijos) grupėje ir nuo tada gerokai išaugo už jos ribų.
+Atvira tyrėjų ir kūrėjų bendruomenė keturiuose žemynuose. Abraham Nash parašė [baltąją knygą (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) studijuodamas informatikos doktorantūroje Oksfordo universitete.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

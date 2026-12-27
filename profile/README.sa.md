@@ -78,7 +78,7 @@
 
 ## के इदं निर्मान्ति
 
-चतुर्षु महाद्वीपेषु शोधकानां विकासकानां च मुक्तः समुदायः। InfiniteZero ऑक्सफ़र्ड-विश्वविद्यालयस्य मानवकेन्द्रित-सङ्गणन (Human-Centred Computing) समूहे आरब्धम्, ततः परं च तस्मात् बहु अधिकं विवृद्धम्।
+चतुर्षु महाद्वीपेषु शोधकानां विकासकानां च मुक्तः समुदायः। Abraham Nash ऑक्सफ़र्ड-विश्वविद्यालये सङ्गणकविज्ञाने विद्यावारिधि-(PhD)-अध्ययनकाले [श्वेतपत्रम्](https://github.com/InfiniteZeroFoundation/White-Paper) अलिखत्।
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

@@ -78,7 +78,7 @@
 
 ## Nani anaijenga
 
-Jumuiya huria ya watafiti na wasanidi programu katika mabara manne. InfiniteZero ilianzia katika kikundi cha Human-Centred Computing (Kompyuta Inayomlenga Binadamu) cha Chuo Kikuu cha Oxford na imekua mbali zaidi ya hapo.
+Jumuiya huria ya watafiti na wasanidi programu katika mabara manne. Abraham Nash aliandika [karatasi nyeupe](https://github.com/InfiniteZeroFoundation/White-Paper) alipokuwa akisomea shahada ya uzamivu (PhD) ya sayansi ya kompyuta katika Chuo Kikuu cha Oxford.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

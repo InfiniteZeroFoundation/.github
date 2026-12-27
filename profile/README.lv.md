@@ -78,7 +78,7 @@
 
 ## Kas to veido
 
-Atvērta pētnieku un izstrādātāju kopiena četros kontinentos. InfiniteZero aizsākās Oksfordas Universitātes Human-Centred Computing (uz cilvēku orientētas skaitļošanas) grupā un kopš tā laika ir krietni pāraudzis tās robežas.
+Atvērta pētnieku un izstrādātāju kopiena četros kontinentos. Abraham Nash uzrakstīja [balto grāmatu (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper), studējot datorzinātņu doktorantūrā Oksfordas Universitātē.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

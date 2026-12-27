@@ -78,7 +78,7 @@
 
 ## つくっている人たち
 
-4つの大陸にまたがる研究者と開発者のオープンなコミュニティです。InfiniteZeroはオックスフォード大学のHuman-Centred Computing（人間中心コンピューティング）グループで始まり、今ではその枠を大きく超えて広がっています。
+4つの大陸にまたがる研究者と開発者のオープンなコミュニティです。[ホワイトペーパー](https://github.com/InfiniteZeroFoundation/White-Paper)は、Abraham Nashがオックスフォード大学でコンピューターサイエンスの博士課程に在籍中に執筆しました。
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

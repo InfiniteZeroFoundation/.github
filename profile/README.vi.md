@@ -78,7 +78,7 @@
 
 ## Ai xây dựng dự án
 
-Một cộng đồng mở gồm các nhà nghiên cứu và nhà phát triển trên bốn châu lục. InfiniteZero khởi đầu tại nhóm Human-Centred Computing (Điện toán lấy con người làm trung tâm) của Đại học Oxford và đã phát triển vượt xa phạm vi đó.
+Một cộng đồng mở gồm các nhà nghiên cứu và nhà phát triển trên bốn châu lục. Abraham Nash viết [sách trắng](https://github.com/InfiniteZeroFoundation/White-Paper) khi đang làm nghiên cứu sinh tiến sĩ ngành khoa học máy tính tại Đại học Oxford.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

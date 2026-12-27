@@ -78,7 +78,7 @@
 
 ## 谁在构建
 
-一个由四大洲的研究人员和开发者组成的开放社区。InfiniteZero 起源于牛津大学的 Human-Centred Computing（以人为本的计算）研究组，如今已远远超出了这个范围。
+一个由四大洲的研究人员和开发者组成的开放社区。Abraham Nash 在牛津大学攻读计算机科学博士学位期间撰写了[白皮书](https://github.com/InfiniteZeroFoundation/White-Paper)。
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

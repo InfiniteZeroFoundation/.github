@@ -78,7 +78,7 @@
 
 ## Ketkä sitä rakentavat
 
-Avoin tutkijoiden ja kehittäjien yhteisö neljällä mantereella. InfiniteZero sai alkunsa Oxfordin yliopiston Human-Centred Computing -ryhmässä ja on kasvanut selvästi sen ulkopuolelle.
+Avoin tutkijoiden ja kehittäjien yhteisö neljällä mantereella. Abraham Nash kirjoitti [valkoisen kirjan](https://github.com/InfiniteZeroFoundation/White-Paper) tehdessään tietojenkäsittelytieteen väitöskirjaa Oxfordin yliopistossa.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

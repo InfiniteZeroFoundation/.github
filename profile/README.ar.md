@@ -78,7 +78,7 @@
 
 ## من يبنيه
 
-مجتمع مفتوح من الباحثين والمطوّرين في أربع قارات. بدأت InfiniteZero في مجموعة الحوسبة المتمحورة حول الإنسان (Human-Centred Computing) في جامعة أكسفورد، ونمت إلى ما هو أبعد منها بكثير.
+مجتمع مفتوح من الباحثين والمطوّرين في أربع قارات. كتب Abraham Nash [الورقة البيضاء](https://github.com/InfiniteZeroFoundation/White-Paper) أثناء دراسته للدكتوراه في علوم الحاسوب في جامعة أكسفورد.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>

@@ -78,7 +78,7 @@
 
 ## چه کسانی آن را می‌سازند
 
-جامعه‌ای باز از پژوهشگران و توسعه‌دهندگان در چهار قاره. InfiniteZero در گروه رایانش انسان‌محور (Human-Centred Computing) دانشگاه آکسفورد آغاز شد و اکنون بسیار فراتر از آن رشد کرده است.
+جامعه‌ای باز از پژوهشگران و توسعه‌دهندگان در چهار قاره. Abraham Nash [وایت‌پیپر](https://github.com/InfiniteZeroFoundation/White-Paper) را در دوران دکترای علوم کامپیوتر خود در دانشگاه آکسفورد نوشت.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>
