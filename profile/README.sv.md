@@ -1,83 +1,105 @@
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
-  <img alt="InfiniteZero: för AI till datan, inte datan till AI. Ett öppet protokoll för federerad inlärning, samordnat av smarta kontrakt på Ethereum." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/hero-dark.svg">
+  <img alt="Infinitezero: ta AI till datan, inte datan till AI." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/hero-light.svg" width="100%">
 </picture>
+</p>
+
 <sub>Den här sidan har översatts från den <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">engelska versionen</a> med hjälp av AI. Rättelser från modersmålstalare är välkomna.</sub>
 
-<p align="center">
-<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Prova DevNet</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Bidra</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">Gå med i chatten</a> · <a href="https://giveth.io/project/infinitezero-network">Stöd oss</a></b>
-</p>
+Infinitezero är ett nätverk med öppen källkod där människor tränar AI tillsammans, var och en med sin egen data. Ingen behöver lämna ifrån sig den.
 
-<p align="center">
-<img alt="Byggt på Ethereum" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
-<img alt="Licens: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
-<img alt="Byggt av bidragsgivare på 4 kontinenter" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
-</p>
-
-> Internet delade information.\
-> Öppen källkod delade kod.\
-> **InfiniteZero delar lärande, inte data.**
-
-<details>
-<summary>Läs på andra språk</summary>
-
-[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
-
-</details>
+**[Webbplats](https://infinitezero.network)** &nbsp;·&nbsp; **[Kom&nbsp;i&nbsp;gång](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md)** &nbsp;·&nbsp; **[Dokumentation](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/README.md)** &nbsp;·&nbsp; **[Vitbok](https://github.com/InfiniteZeroFoundation/White-Paper)** &nbsp;·&nbsp; **[Bra&nbsp;första&nbsp;issues](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)**
 
 ## Så fungerar det
 
+Säg att en grupp människor vill ha en AI som läser handskrift, men att ingen vill lämna ifrån sig sina anteckningar.
+
+1. **Start.** En modellägare publicerar en startmodell och öppnar en runda.
+2. **Träna.** Varje persons dator förbättrar den med personens egna anteckningar. Anteckningarna stannar där, och bara modelluppdateringen skickas.
+3. **Kontrollera.** Granskare testar varje uppdatering och utelämnar dem som inte klarar sig.
+4. **Kombinera.** Aggregatorer slår samman resten till en ny gemensam modell, redo för nästa runda.
+
+Gruppen får till slut en modell som de har byggt tillsammans, och varje anteckning finns kvar där den var.
+
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
-  <img alt="Så går en träningsomgång till: en modellägare öppnar en omgång, klienter tränar på sina egna data och skickar modelluppdateringar, granskare poängsätter varje uppdatering, aggregatorer slår ihop de godkända till den gemensamma modellen, som går tillbaka till klienterna inför nästa omgång. Smarta kontrakt på Ethereum håller insatserna och registrerar varje omgång." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-dark.svg">
+  <img alt="En runda, ritad som en cirkel med fyra numrerade steg. 1, Start: en modellägare öppnar en runda. 2, Träna: deltagare tränar på sin egen data. 3, Kontrollera: granskare poängsätter varje uppdatering. 4, Kombinera: aggregatorer slår samman det som godkänns. Varje runda registreras offentligt." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-light.svg" width="430">
 </picture>
 </p>
 
-- **Träningen sker där datan finns.** Bara modelluppdateringar lämnar enheten; rådata gör det aldrig.
-- **Ingen enskild grindvakt för resultaten.** Validerare med insats granskar och slår ihop varje uppdatering, och validerare som fuskar kan förlora sin insats.
-- **Offentligt register.** Koden och varje omgångs register på kedjan är öppna för alla.
+Modellägaren öppnar och stänger varje steg. Smarta kontrakt upprätthåller reglerna och registrerar varje runda på en offentlig blockkedja. Modelluppdateringar är tills vidare offentliga.
+
+**Föreställ dig nu tusentals sådana cirklar över hela världen.** En bärbar dator i Lagos, en traktor i Argentina, ett klassrum i Karachi, en robotdammsugare i Toronto. Var och en skulle lära sig lite där den är och föra det vidare.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/world-dark.svg">
+  <img alt="En jordglob med många små cirklar som var och en står för en träningsrunda, förbundna med tunna linjer. Ingen cirkel ligger i mitten. Bilden visar vart nätverket är på väg, inte vem som driver det i dag." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/world-light.svg" width="480">
+</picture>
+</p>
+
+Du tänker inte på internet. Det finns bara där, i bakgrunden. Vi arbetar för att lärande ska bli likadant, överallt där människor väljer att gå med. I dag är det ett litet testnätverk där rundorna öppnas för hand.
+
+**För utvecklare:** samma runda i utvecklingsversionen av `dincli`. Handskrivna siffror (MNIST) är exemplet som har testats från början till slut.
+
+| Steg | Vem | Kommando | Vad som skickas |
+|:--|:--|:--|:--|
+| **Träna** | Deltagare | `dincli client train-lms` | Ingenting ännu |
+| **Skicka** | Deltagare | `dincli client submit-lm` | Uppdateringen till IPFS, dess innehålls-ID till blockkedjan |
+| **Kontrollera** | Granskare | `dincli auditor lms-evaluation evaluate` | En förseglad poäng som avslöjas senare |
+| **Kombinera** | Aggregator | `dincli aggregator aggregate-t1`, sedan `aggregate-t2` | Den kombinerade modellen till IPFS, ett förseglat innehålls-ID till blockkedjan |
+
+Varje kommando behöver också modellens ID. Kontrollera och Kombinera registrerar bara sina resultat på blockkedjan när du lägger till `--submit`. Se [steg-för-steg-guiden](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md).
+
+## Vad det är byggt med
+
+| Del | Vad den gör |
+|:--|:--|
+| **Kontrakt** | Solidity, testade med Foundry. Staking, granskning, aggregering och avgifter. |
+| **`dincli`** | Ett kommandoradsverktyg i Python för varje roll i nätverket. |
+| **Modelltjänster** | Ta med din egen Python-kod för träning, poängsättning och aggregering. |
+| **IPFS** | Lagrar modeller och uppdateringar. Blockkedjan registrerar deras innehålls-ID:n. |
+
+## Snabbstart
+
+Du behöver Python 3.12 eller senare.
+
+```bash
+git clone https://github.com/InfiniteZeroFoundation/DevNet
+cd DevNet
+pip install -e .
+dincli --help
+```
+
+Detta installerar utvecklingsversionen. Följ [Kom i gång](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md) för att gå med i det aktiva testnätverket. Se [utvecklingsmiljön](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/DEVELOPMENT_SETUP.md) om du vill arbeta med kontrakten.
 
 ## Var vi står i dag
 
-> **Vår första omgång på DevNet 2.0 är i gång.** I december 2026 började nio aggregatorer, nio granskare och nio klienter, som körs på bidragsgivarnas egna maskiner, bland annat en Raspberry Pi 5, att tillsammans träna en gemensam modell. Tidiga lokala modeller fick 92 till 95 %.
+- **I drift:** testnätverket, på Optimism Sepolia, enbart med testtokens. Räkna med buggar och återställningar.
+- **Pågår:** den första rundan av nästa version, på bidragsgivarnas egna datorer sedan december 2026.
+- **Inte privat ännu:** modelluppdateringar är offentliga i dag. Kryptering och differentiell integritet håller på att utformas.
+- **Härnäst:** en kohort på omkring tio validerare, endast för inbjudna, sedan ett offentligt testnät och därefter mainnet. [Färdplan](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)
 
-- **DevNet 1.0 är i drift** på testnätverket Optimism Sepolia, enbart med testtokens. Räkna med buggar och återställningar.
-- **Integritetsskyddet är fortfarande under arbete.** Modelluppdateringar är offentliga i dag; kryptering och differentiell integritet utformas öppet.
-- **Härnäst:** en kohort endast för inbjudna, sedan ett offentligt testnät och därefter mainnet.
-
-**Gå med i den första kohorten.** När DevNet 2.0 lanseras bjuder vi in ungefär tio validerare att driva nätverket tillsammans med oss. Vill du ha en av platserna? [Berätta för oss i kohort-issuet](https://github.com/InfiniteZeroFoundation/DevNet/issues/423).
-
-## Kom i gång
+## Var med
 
 <table>
-<tr>
-<td width="33%" valign="top"><b>Använd det</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Kör en nod</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">Träna en modell</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">Anslut en app</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">Ta med en gemenskap</a></td>
-<td width="33%" valign="top"><b>Lär dig det</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/White-Paper">Vitbok</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">Dokumentation</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">Färdplan</a></td>
-<td width="33%" valign="top"><b>Var med</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Bra första issues</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">Guide för bidragsgivare</a><br>
-<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">Diskussioner</a><br>
-<a href="https://giveth.io/project/infinitezero-network">Stöd oss på Giveth</a></td>
-</tr>
+<tbody><tr>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md"><b>Träna på din egen dator</b></a><br>Ingen insats behövs.</td>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation"><b>Driv en validerare</b></a><br>Granskare och aggregatorer lägger en insats och kan förlora den om de fuskar.</td>
+</tr></tbody>
+<tbody><tr>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/issues/423"><b>Starta en modell</b></a><br>Be om att få vara med i den första kohorten.</td>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md"><b>Bidra med kod</b></a><br>Läs bidragsguiden.</td>
+</tr></tbody>
 </table>
 
-<p>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="Bidragsgivare" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="Bra första issues" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="Senaste commit" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
-</p>
+[Vad&nbsp;som&nbsp;kan&nbsp;tränas](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md) · [Anslut&nbsp;en&nbsp;app](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md) · [Ta&nbsp;med&nbsp;en&nbsp;gemenskap](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md) · [Diskussioner](https://github.com/InfiniteZeroFoundation/DevNet/discussions) · [Giveth](https://giveth.io/project/infinitezero-network)
 
 ## Vilka som bygger det
 
-En öppen gemenskap av forskare och utvecklare på fyra kontinenter. Abraham Nash skrev [vitboken](https://github.com/InfiniteZeroFoundation/White-Paper) under sin doktorandtid i datavetenskap vid Oxfords universitet.
+En [öppen gemenskap](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) på fyra kontinenter. Abraham Nash skrev [vitboken](https://github.com/InfiniteZeroFoundation/White-Paper) under sin doktorandtid i datavetenskap vid Oxfords universitet.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>
@@ -91,8 +113,6 @@ En öppen gemenskap av forskare och utvecklare på fyra kontinenter. Abraham Nas
   <a href="https://github.com/0xzoz"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/0xzoz.png" width="64" height="64" alt="0xzoz" /></a>
 </p>
 
-<sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
-
 <p>
 <a href="https://www.edgecity.live"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-dark.png"><img alt="Edge City" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
 <a href="https://www.cosmos-institute.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-dark.png"><img alt="Cosmos Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
@@ -103,6 +123,11 @@ En öppen gemenskap av forskare och utvecklare på fyra kontinenter. Abraham Nas
 
 <sub><b>Med stöd från:</b> <a href="https://www.edgecity.live">Edge&nbsp;City</a> (SHIFT&nbsp;Grants) och Cosmos&nbsp;Institute · <b>Medlem i:</b> Foresight AI&nbsp;Node · <b>Presenterat av:</b> Berkeley RDI&nbsp;Summit och DRC</sub>
 
-Tack.
+<details>
+<summary>Läs på andra språk</summary>
 
-<sub>InfiniteZero hette tidigare DIN; det namnet förekommer fortfarande i koden. Kontakt: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
+
+</details>
+
+<sub>Hette tidigare DIN. I koden kallas deltagarna ”clients”. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

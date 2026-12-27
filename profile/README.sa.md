@@ -1,83 +1,105 @@
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
-  <img alt="InfiniteZero: कृत्रिमबुद्धिं दत्तांशं प्रति नयत, न तु दत्तांशं कृत्रिमबुद्धिं प्रति। संघीय-अधिगमाय (federated learning) एकः मुक्तः प्रोटोकॉल्, यः Ethereum-उपरि स्मार्ट-कॉन्ट्रैक्ट्-द्वारा समन्वीयते।" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/hero-dark.svg">
+  <img alt="Infinitezero: कृत्रिमबुद्धिं दत्तांशं प्रति नयत, न तु दत्तांशं कृत्रिमबुद्धिं प्रति।" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/hero-light.svg" width="100%">
 </picture>
+</p>
+
 <sub>इदं पृष्ठं कृत्रिमबुद्धेः साहाय्येन <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">आङ्ग्लसंस्करणात्</a> अनूदितम्। संस्कृतज्ञानां संशोधनानि सादरं स्वागतानि।</sub>
 
-<p align="center">
-<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">DevNet परीक्षध्वम्</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">योगदानं कुरुत</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">संवादे सम्मिलत</a> · <a href="https://giveth.io/project/infinitezero-network">साहाय्यं कुरुत</a></b>
-</p>
+Infinitezero इति मुक्तस्रोतजालम् अस्ति, यत्र जनाः मिलित्वा कृत्रिमबुद्धिं (AI) प्रशिक्षयन्ति, प्रत्येकं स्वस्य दत्तांशेन। केनापि स्वदत्तांशः न समर्पणीयः।
 
-<p align="center">
-<img alt="Ethereum-उपरि निर्मितम्" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
-<img alt="अनुज्ञापत्रम्: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
-<img alt="4 महाद्वीपेषु योगदातृभिः निर्मितम्" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
-</p>
-
-> अन्तर्जालं सूचनाः संविभक्तवत्।\
-> मुक्तस्रोतः सङ्केतलिपिं संविभक्तवत्।\
-> **InfiniteZero अधिगमं संविभजति, न तु दत्तांशम्।**
-
-<details>
-<summary>अन्यासु भाषासु पठत</summary>
-
-[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
-
-</details>
+**[जालस्थानम्](https://infinitezero.network)** &nbsp;·&nbsp; **[आरभध्वम्](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md)** &nbsp;·&nbsp; **[प्रलेखाः](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/README.md)** &nbsp;·&nbsp; **[श्वेतपत्रम्](https://github.com/InfiniteZeroFoundation/White-Paper)** &nbsp;·&nbsp; **[प्रथमकार्याणि](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)**
 
 ## इदं कथं कार्यं करोति
 
+चिन्त्यताम्, कश्चन जनसमूहः हस्तलेखपठनसमर्थां कृत्रिमबुद्धिम् इच्छति, किन्तु कोऽपि स्वटिप्पणीः दातुं न इच्छति।
+
+1. **आरम्भः।** प्रतिरूपस्वामी प्रारम्भिकं प्रतिरूपं प्रकाशयति, चक्रं च उद्घाटयति।
+2. **प्रशिक्षणम्।** प्रत्येकं जनस्य सङ्गणकं तस्य स्वटिप्पणीभिः प्रतिरूपं परिष्करोति। टिप्पण्यः तत्रैव तिष्ठन्ति, केवलं प्रतिरूप-अद्यतनं प्रेष्यते।
+3. **परीक्षणम्।** परीक्षकाः प्रत्येकम् अद्यतनं परीक्षन्ते, अनुत्तीर्णानि च त्यजन्ति।
+4. **संयोजनम्।** संयोजकाः शेषाणि अद्यतनानि नूतने साझाप्रतिरूपे संयोजयन्ति, यत् अग्रिमचक्राय सिद्धं भवति।
+
+अन्ते समूहस्य समीपे मिलित्वा निर्मितं प्रतिरूपं भवति, प्रत्येकं टिप्पणी च यत्र आसीत् तत्रैव अस्ति।
+
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
-  <img alt="प्रशिक्षणचक्रं कथं प्रचलति: प्रतिरूपस्वामी (model owner) चक्रम् उद्घाटयति, ग्राहकाः (clients) स्वदत्तांशे प्रशिक्षणं कृत्वा प्रतिरूप-अद्यतनानि प्रेषयन्ति, लेखापरीक्षकाः (auditors) प्रत्येकम् अद्यतनं मूल्याङ्कयन्ति, समाहर्तारः (aggregators) अनुमोदितानि अद्यतनानि सामूहिकप्रतिरूपे संयोजयन्ति, तच्च अग्रिमचक्राय ग्राहकान् प्रति प्रत्यागच्छति। Ethereum-उपरि स्मार्ट-कॉन्ट्रैक्ट्-अनुबन्धाः प्रतिभूतीः (stakes) धारयन्ति प्रत्येकं चक्रं च अभिलिखन्ति।" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-dark.svg">
+  <img alt="एकं चक्रम्, चतुर्भिः सङ्ख्याङ्कितैः पदैः सह वृत्तरूपेण चित्रितम्। 1, आरम्भः: प्रतिरूपस्वामी चक्रम् उद्घाटयति। 2, प्रशिक्षणम्: सहभागिनः स्वदत्तांशेन प्रशिक्षयन्ति। 3, परीक्षणम्: परीक्षकाः प्रत्येकम् अद्यतनं मूल्याङ्कयन्ति। 4, संयोजनम्: संयोजकाः उत्तीर्णानि संयोजयन्ति। प्रत्येकं चक्रं सार्वजनिकरूपेण अभिलिख्यते।" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-light.svg" width="430">
 </picture>
 </p>
 
-- **यत्र दत्तांशः वसति तत्रैव प्रशिक्षणं भवति।** यन्त्रात् केवलं प्रतिरूप-अद्यतनानि निर्गच्छन्ति; मूलदत्तांशः कदापि न।
-- **परिणामानाम् एकः द्वारपालः नास्ति।** प्रतिभूतिधारिणः प्रमाणकाः (validators) प्रत्येकम् अद्यतनं परीक्षन्ते संयोजयन्ति च, ये च प्रमाणकाः वञ्चयन्ति तेषां प्रतिभूतिः अपहर्तुं शक्यते।
-- **सार्वजनिकः अभिलेखः।** सङ्केतलिपिः प्रत्येकस्य चक्रस्य ऑन्-चेन् (on-chain) अभिलेखः च सर्वेभ्यः मुक्तौ।
+प्रतिरूपस्वामी प्रत्येकं पदम् उद्घाटयति पिदधाति च। स्मार्ट्-अनुबन्धाः (smart contracts) नियमान् पालयन्ति, प्रत्येकं चक्रं च सार्वजनिके ब्लॉकचेन्-मध्ये अभिलिखन्ति। प्रतिरूप-अद्यतनानि सम्प्रति सार्वजनिकानि।
+
+**अधुना विश्वे सर्वत्र एतादृशानि सहस्रशः वृत्तानि कल्पयत।** लागोस्-नगरे अङ्कसङ्गणकम्, अर्जेण्टिना-देशे कर्षणयानम्, कराची-नगरे कक्षा, टोरोण्टो-नगरे मार्जनयन्त्रम्। प्रत्येकं स्वस्थाने किञ्चित् शिक्षेत, शिक्षितं च अन्येभ्यः प्रापयेत्।
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/world-dark.svg">
+  <img alt="बहुभिः लघुवृत्तैः युक्तः भूगोलः; प्रत्येकं वृत्तम् एकं प्रशिक्षणचक्रं सूचयति, तानि च सूक्ष्मरेखाभिः संयुक्तानि। केन्द्रे किमपि वृत्तं नास्ति। चित्रम् इदं दर्शयति यत् जालं कुत्र गच्छति, न तु अद्य कः तत् चालयति।" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/world-light.svg" width="480">
+</picture>
+</p>
+
+अन्तर्जालविषये भवन्तः न चिन्तयन्ति। तत् केवलं पृष्ठभूमौ अस्ति। यत्र कुत्रापि जनाः योगं दातुम् इच्छन्ति, तत्र तादृशं शिक्षणं निर्मातुं वयं प्रयतामहे। अद्य इदं लघु परीक्षाजालम् अस्ति, यस्य चक्राणि हस्तेन उद्घाट्यन्ते।
+
+**विकासकेभ्यः:** तदेव चक्रं `dincli` इत्यस्य विकाससंस्करणे। हस्तलिखिताः अङ्काः (MNIST) इति आद्यन्तं परीक्षितम् उदाहरणम्।
+
+| पदम् | कः | आदेशः | किं प्रेष्यते |
+|:--|:--|:--|:--|
+| **प्रशिक्षणम्** | सहभागी | `dincli client train-lms` | अधुना किमपि न |
+| **प्रेषणम्** | सहभागी | `dincli client submit-lm` | अद्यतनं IPFS प्रति, तस्य सामग्री-ID ब्लॉकचेन् प्रति |
+| **परीक्षणम्** | परीक्षकः | `dincli auditor lms-evaluation evaluate` | मुद्रितः अङ्कः, यः पश्चात् प्रकाश्यते |
+| **संयोजनम्** | संयोजकः | `dincli aggregator aggregate-t1`, ततः `aggregate-t2` | संयोजितं प्रतिरूपं IPFS प्रति, मुद्रिता सामग्री-ID ब्लॉकचेन् प्रति |
+
+प्रत्येकम् आदेशाय प्रतिरूपस्य ID अपि आवश्यकी। परीक्षणं संयोजनं च स्वफलानि ब्लॉकचेन्-मध्ये तदैव अभिलिखतः यदा `--submit` योज्यते। [पदशः मार्गदर्शिकां](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md) पश्यत।
+
+## केन निर्मितम्
+
+| भागः | किं करोति |
+|:--|:--|
+| **अनुबन्धाः** | Solidity, Foundry-द्वारा परीक्षिताः। निक्षेपः (staking), परीक्षणम्, संयोजनम्, शुल्कानि च। |
+| **`dincli`** | जाले प्रत्येकं भूमिकायै Python-आदेशपङ्क्तिसाधनम्। |
+| **प्रतिरूपसेवाः** | प्रशिक्षणाय मूल्याङ्कनाय संयोजनाय च स्वकीयं Python-कूटम् आनयत। |
+| **IPFS** | प्रतिरूपाणि अद्यतनानि च सङ्गृह्णाति। ब्लॉकचेन् तेषां सामग्री-ID अभिलिखति। |
+
+## शीघ्रारम्भः
+
+Python 3.12 अथवा ततः नूतनतरम् आवश्यकम्।
+
+```bash
+git clone https://github.com/InfiniteZeroFoundation/DevNet
+cd DevNet
+pip install -e .
+dincli --help
+```
+
+अनेन विकाससंस्करणं स्थाप्यते। सक्रिये परीक्षाजाले योगं दातुं [आरभध्वम्](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md) अनुसरत। अनुबन्धेषु कार्यं कर्तुं [विकासव्यवस्थां](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/DEVELOPMENT_SETUP.md) पश्यत।
 
 ## अद्य वयं कुत्र स्मः
 
-> **DevNet 2.0-उपरि अस्माकं प्रथमं चक्रं प्रचलति।** दिसम्बर 2026 मासे नव समाहर्तारः, नव लेखापरीक्षकाः, नव ग्राहकाः च — ये योगदातॄणां स्वयन्त्रेषु प्रचलन्ति, येषु एकं Raspberry Pi 5 अपि अस्ति — मिलित्वा एकस्य सामूहिकप्रतिरूपस्य प्रशिक्षणम् आरब्धवन्तः। प्रारम्भिकाः स्थानीयप्रतिरूपाः 92 तः 95% पर्यन्तम् अङ्कान् प्राप्तवन्तः।
+- **सक्रियम्:** Optimism Sepolia-मध्ये परीक्षाजालम्, केवलं परीक्षा-टोकन्-सहितम्। दोषाः (bugs) पुनःस्थापनानि (resets) च अपेक्ष्यन्ताम्।
+- **प्रचलति:** अग्रिमसंस्करणस्य प्रथमं चक्रम्, योगदातॄणां स्वसङ्गणकेषु 2026 दिसम्बरमासात्।
+- **अद्यापि न गोपनीयम्:** प्रतिरूप-अद्यतनानि अद्य सार्वजनिकानि। कूटलेखनं (encryption) विभेदक-गोपनीयता (differential privacy) च परिकल्प्येते।
+- **अग्रे:** प्रायः दशानां प्रमाणकानां (validators) केवलम् आमन्त्रितः समूहः, ततः सार्वजनिकं परीक्षाजालम् (testnet), ततः मुख्यजालम् (mainnet)। [मार्गचित्रम्](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)
 
-- **DevNet 1.0 सक्रियम् अस्ति** Optimism Sepolia परीक्षाजाले, केवलं परीक्षा-टोकन्-सहितम्। दोषाः (bugs) पुनःस्थापनानि (resets) च अपेक्ष्यन्ताम्।
-- **गोपनीयता अद्यापि निर्माणाधीना।** प्रतिरूप-अद्यतनानि अद्य सार्वजनिकानि; कूटलेखनं (encryption) विभेदक-गोपनीयता (differential privacy) च सर्वेषां समक्षं परिकल्प्येते।
-- **अग्रे:** केवलम् आमन्त्रितानां समूहः, ततः सार्वजनिकं परीक्षाजालम् (testnet), ततः मुख्यजालम् (mainnet)।
-
-**प्रथमसमूहे सम्मिलत।** DevNet 2.0 आरब्धे सति, वयं प्रायः दश प्रमाणकान् अस्माभिः सह जालं चालयितुम् आमन्त्रयिष्यामः। एतेषु स्थानेषु एकम् इच्छथ? [समूहस्य issue-मध्ये अस्मान् सूचयत](https://github.com/InfiniteZeroFoundation/DevNet/issues/423)।
-
-## आरभध्वम्
+## भागं गृह्णीत
 
 <table>
-<tr>
-<td width="33%" valign="top"><b>उपयुङ्ध्वम्</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">नोड् चालयत</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">प्रतिरूपं प्रशिक्षयत</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">अनुप्रयोगं संयोजयत</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">समुदायम् आनयत</a></td>
-<td width="33%" valign="top"><b>अवगच्छत</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/White-Paper">श्वेतपत्रम्</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">प्रलेखनम्</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">मार्गचित्रम्</a></td>
-<td width="33%" valign="top"><b>सम्मिलत</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">नवागतेभ्यः सुलभानि कार्याणि</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">योगदान-मार्गदर्शिका</a><br>
-<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">चर्चाः</a><br>
-<a href="https://giveth.io/project/infinitezero-network">Giveth-उपरि साहाय्यं कुरुत</a></td>
-</tr>
+<tbody><tr>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md"><b>स्वसङ्गणके प्रशिक्षयत</b></a><br>निक्षेपः न आवश्यकः।</td>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation"><b>प्रमाणकं (validator) चालयत</b></a><br>परीक्षकाः संयोजकाः च निक्षेपं स्थापयन्ति, वञ्चने कृते च तं हातुं शक्नुवन्ति।</td>
+</tr></tbody>
+<tbody><tr>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/issues/423"><b>प्रतिरूपम् आरभध्वम्</b></a><br>प्रथमसमूहे योगाय निवेदयत।</td>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md"><b>कूटे योगदानं कुरुत</b></a><br>योगदानमार्गदर्शिकां पठत।</td>
+</tr></tbody>
 </table>
 
-<p>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="योगदातारः" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="नवागतेभ्यः सुलभानि कार्याणि" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="अन्तिमः कमिट्" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
-</p>
+[किं&nbsp;प्रशिक्षयितुं&nbsp;शक्यते](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md) · [अनुप्रयोगं&nbsp;संयोजयत](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md) · [समुदायम्&nbsp;आनयत](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md) · [चर्चाः](https://github.com/InfiniteZeroFoundation/DevNet/discussions) · [Giveth](https://giveth.io/project/infinitezero-network)
 
 ## के इदं निर्मान्ति
 
-चतुर्षु महाद्वीपेषु शोधकानां विकासकानां च मुक्तः समुदायः। Abraham Nash ऑक्सफ़र्ड-विश्वविद्यालये सङ्गणकविज्ञाने विद्यावारिधि-(PhD)-अध्ययनकाले [श्वेतपत्रम्](https://github.com/InfiniteZeroFoundation/White-Paper) अलिखत्।
+चतुर्षु महाद्वीपेषु [मुक्तः समुदायः](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors)। Abraham Nash ऑक्सफ़र्ड-विश्वविद्यालये सङ्गणकविज्ञाने विद्यावारिधि-(PhD)-अध्ययनकाले [श्वेतपत्रम्](https://github.com/InfiniteZeroFoundation/White-Paper) अलिखत्।
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>
@@ -91,8 +113,6 @@
   <a href="https://github.com/0xzoz"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/0xzoz.png" width="64" height="64" alt="0xzoz" /></a>
 </p>
 
-<sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
-
 <p>
 <a href="https://www.edgecity.live"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-dark.png"><img alt="Edge City" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
 <a href="https://www.cosmos-institute.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-dark.png"><img alt="Cosmos Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
@@ -103,6 +123,11 @@
 
 <sub><b>समर्थकौ:</b> <a href="https://www.edgecity.live">Edge&nbsp;City</a> (SHIFT&nbsp;Grants), Cosmos&nbsp;Institute · <b>सदस्यता:</b> Foresight AI&nbsp;Node · <b>प्रदर्शितवन्तौ:</b> Berkeley RDI&nbsp;Summit, DRC</sub>
 
-धन्यवादाः।
+<details>
+<summary>अन्यासु भाषासु पठत</summary>
 
-<sub>InfiniteZero पूर्वं DIN इति नाम्ना ज्ञातम्; तत् नाम अद्यापि सङ्केतलिप्यां दृश्यते। सम्पर्कः: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
+
+</details>
+
+<sub>पूर्वं DIN इति नाम आसीत्। कूटे सहभागिनः “clients” इति उच्यन्ते। [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

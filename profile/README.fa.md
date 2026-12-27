@@ -1,83 +1,111 @@
+<div dir="rtl">
+
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
-  <img alt="InfiniteZero: هوش مصنوعی را به سراغ داده ببرید، نه داده را به سراغ هوش مصنوعی. پروتکلی باز برای یادگیری فدرال، که قراردادهای هوشمند روی Ethereum آن را هماهنگ می‌کنند." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/hero-dark.svg">
+  <img alt="Infinitezero: هوش مصنوعی را به سراغ داده‌ها ببرید، نه داده‌ها را به سراغ هوش مصنوعی." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/hero-light.svg" width="100%">
 </picture>
+</p>
+
 <sub>این صفحه با کمک هوش مصنوعی از <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">نسخهٔ انگلیسی</a> ترجمه شده است. از اصلاحات فارسی‌زبانان استقبال می‌کنیم.</sub>
 
-<p align="center">
-<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">DevNet را امتحان کنید</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">مشارکت کنید</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">به گفت‌وگو بپیوندید</a> · <a href="https://giveth.io/project/infinitezero-network">حمایت کنید</a></b>
-</p>
+شبکهٔ متن‌باز Infinitezero جایی است که مردم با هم هوش مصنوعی را آموزش می‌دهند، هر کس با داده‌های خودش. لازم نیست کسی داده‌هایش را تحویل دهد.
 
-<p align="center">
-<img alt="ساخته‌شده روی Ethereum" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
-<img alt="مجوز: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
-<img alt="ساخته‌شده به دست مشارکت‌کنندگانی در 4 قاره" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
-</p>
-
-> اینترنت اطلاعات را به اشتراک گذاشت.\
-> متن‌باز کد را به اشتراک گذاشت.\
-> **InfiniteZero یادگیری را به اشتراک می‌گذارد، نه داده را.**
-
-<details>
-<summary>به زبان‌های دیگر بخوانید</summary>
-
-[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
-
-</details>
+**[وب‌سایت](https://infinitezero.network)** &nbsp;·&nbsp; **[شروع&nbsp;کنید](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md)** &nbsp;·&nbsp; **[مستندات](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/README.md)** &nbsp;·&nbsp; **[وایت‌پیپر](https://github.com/InfiniteZeroFoundation/White-Paper)** &nbsp;·&nbsp; **[کارهای&nbsp;مناسب&nbsp;برای&nbsp;شروع](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)**
 
 ## چگونه کار می‌کند
 
+فرض کنید گروهی هوش مصنوعی‌ای می‌خواهند که دست‌خط را بخواند، اما هیچ‌کس نمی‌خواهد یادداشت‌هایش را تحویل دهد.
+
+1. **شروع.** مالک مدل یک مدل اولیه منتشر می‌کند و یک دور را باز می‌کند.
+2. **آموزش.** رایانهٔ هر فرد مدل را با یادداشت‌های خودش بهتر می‌کند. یادداشت‌ها همان‌جا می‌مانند و فقط به‌روزرسانی مدل فرستاده می‌شود.
+3. **بررسی.** حسابرسان هر به‌روزرسانی را می‌آزمایند و آن‌هایی را که قبول نمی‌شوند کنار می‌گذارند.
+4. **ترکیب.** تجمیع‌کنندگان بقیه را در یک مدل مشترک تازه ادغام می‌کنند که برای دور بعدی آماده است.
+
+در پایان، گروه مدلی دارد که با هم ساخته‌اند و هر یادداشت هنوز همان‌جایی است که بود.
+
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
-  <img alt="یک دور آموزش چگونه انجام می‌شود: مالک مدل یک دور را باز می‌کند، کلاینت‌ها روی داده‌های خودشان آموزش می‌دهند و به‌روزرسانی‌های مدل را می‌فرستند، ممیزها به هر به‌روزرسانی امتیاز می‌دهند، تجمیع‌کننده‌ها به‌روزرسانی‌های تأییدشده را در مدل مشترک ترکیب می‌کنند، و این مدل برای دور بعد به کلاینت‌ها بازمی‌گردد. قراردادهای هوشمند روی Ethereum سپرده‌ها را نگه می‌دارند و هر دور را ثبت می‌کنند." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-dark.svg">
+  <img alt="یک دور، به شکل دایره‌ای با چهار گام شماره‌دار. 1، شروع: مالک مدل یک دور را باز می‌کند. 2، آموزش: شرکت‌کنندگان با داده‌های خودشان آموزش می‌دهند. 3، بررسی: حسابرسان به هر به‌روزرسانی امتیاز می‌دهند. 4، ترکیب: تجمیع‌کنندگان موارد قبول‌شده را ادغام می‌کنند. هر دور به‌صورت عمومی ثبت می‌شود." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-light.svg" width="430">
 </picture>
 </p>
 
-- **آموزش همان‌جایی انجام می‌شود که داده هست.** فقط به‌روزرسانی‌های مدل از دستگاه خارج می‌شوند؛ داده‌های خام هرگز.
-- **هیچ دروازه‌بان واحدی بر نتایج نیست.** اعتبارسنج‌هایی که سپرده گذاشته‌اند هر به‌روزرسانی را بررسی و ترکیب می‌کنند، و اعتبارسنج‌هایی که تقلب کنند ممکن است سپردهٔ خود را از دست بدهند.
-- **سابقهٔ عمومی.** کد و سابقهٔ روی زنجیرهٔ هر دور برای همه در دسترس است.
+مالک مدل هر گام را باز و بسته می‌کند. قراردادهای هوشمند قوانین را اجرا می‌کنند و هر دور را روی یک بلاک‌چین عمومی ثبت می‌کنند. به‌روزرسانی‌های مدل فعلاً عمومی‌اند.
+
+**حالا هزاران دایره از این دست را در سراسر جهان تصور کنید.** یک لپ‌تاپ در لاگوس، یک تراکتور در آرژانتین، یک کلاس درس در کراچی، یک جاروبرقی رباتیک در تورنتو. هر کدام همان‌جا که هست کمی یاد می‌گیرد و آموخته‌اش را منتقل می‌کند.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/world-dark.svg">
+  <img alt="کره‌ای با دایره‌های کوچک فراوان که هر کدام نشانهٔ یک دور آموزش است و با خط‌های کم‌رنگ به هم وصل شده‌اند. هیچ دایره‌ای در مرکز نیست. تصویر نشان می‌دهد شبکه به کجا می‌رود، نه اینکه امروز چه کسی آن را اداره می‌کند." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/world-light.svg" width="480">
+</picture>
+</p>
+
+شما به اینترنت فکر نمی‌کنید. فقط هست، در پس‌زمینه. ما به سوی چنین یادگیری‌ای پیش می‌رویم، هر جا که مردم بخواهند بپیوندند. امروز این یک شبکهٔ آزمایشی کوچک است که دورهایش دستی باز می‌شوند.
+
+**برای توسعه‌دهندگان:** همان دور در نسخهٔ توسعهٔ `dincli`. رقم‌های دست‌نویس (MNIST) نمونه‌ای است که از ابتدا تا انتها آزموده شده است.
+
+| گام | چه کسی | فرمان | چه چیزی فرستاده می‌شود |
+|---|---|---|---|
+| **آموزش** | شرکت‌کننده | `dincli client train-lms` | هنوز هیچ |
+| **ارسال** | شرکت‌کننده | `dincli client submit-lm` | به‌روزرسانی به IPFS، شناسهٔ محتوای آن به بلاک‌چین |
+| **بررسی** | حسابرس | `dincli auditor lms-evaluation evaluate` | امتیازی مهرشده که بعداً آشکار می‌شود |
+| **ترکیب** | تجمیع‌کننده | `dincli aggregator aggregate-t1`، سپس `aggregate-t2` | مدل ترکیب‌شده به IPFS، شناسهٔ محتوای مهرشده به بلاک‌چین |
+
+هر فرمان به شناسهٔ مدل هم نیاز دارد. «بررسی» و «ترکیب» فقط وقتی نتایج را روی بلاک‌چین ثبت می‌کنند که `--submit` را اضافه کنید. [راهنمای گام‌به‌گام](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md) را ببینید.
+
+## با چه ساخته شده است
+
+| بخش | چه می‌کند |
+|---|---|
+| **قراردادها** | با Solidity نوشته و با Foundry آزموده شده‌اند. سپرده‌گذاری، حسابرسی، تجمیع و کارمزدها. |
+| **`dincli`** | یک ابزار خط فرمان پایتون برای هر نقش در شبکه. |
+| **سرویس‌های مدل** | کد پایتون خودتان را برای آموزش، امتیازدهی و تجمیع بیاورید. |
+| **IPFS** | مدل‌ها و به‌روزرسانی‌ها را ذخیره می‌کند. بلاک‌چین شناسه‌های محتوای آن‌ها را ثبت می‌کند. |
+
+## شروع سریع
+
+به پایتون 3.12 یا جدیدتر نیاز دارید.
+
+<div dir="ltr">
+
+```bash
+git clone https://github.com/InfiniteZeroFoundation/DevNet
+cd DevNet
+pip install -e .
+dincli --help
+```
+
+</div>
+
+این کار نسخهٔ توسعه را نصب می‌کند. برای پیوستن به شبکهٔ آزمایشی فعال، [شروع کنید](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md) را دنبال کنید. برای کار روی قراردادها، [راه‌اندازی محیط توسعه](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/DEVELOPMENT_SETUP.md) را ببینید.
 
 ## امروز کجا هستیم
 
-> **نخستین دور ما روی DevNet 2.0 در جریان است.** در دسامبر 2026، نُه تجمیع‌کننده، نُه ممیز و نُه کلاینت، که روی دستگاه‌های خود مشارکت‌کنندگان از جمله یک Raspberry Pi 5 اجرا می‌شوند، با هم آموزش یک مدل مشترک را آغاز کردند. مدل‌های محلی اولیه امتیاز 92 تا 95% گرفتند.
+- **فعال:** شبکهٔ آزمایشی، روی Optimism Sepolia، فقط با توکن‌های آزمایشی. منتظر باگ و بازنشانی باشید.
+- **در حال انجام:** نخستین دور نسخهٔ بعدی، از دسامبر 2026 روی دستگاه‌های خود مشارکت‌کنندگان.
+- **هنوز خصوصی نیست:** به‌روزرسانی‌های مدل امروز عمومی‌اند. رمزنگاری و حریم خصوصی تفاضلی در حال طراحی‌اند.
+- **گام بعدی:** گروهی از حدود ده اعتبارسنج، فقط با دعوت، سپس یک شبکهٔ آزمایشی عمومی، سپس شبکهٔ اصلی. [نقشهٔ راه](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)
 
-- **DevNet 1.0 فعال است** روی شبکهٔ آزمایشی Optimism Sepolia، فقط با توکن‌های آزمایشی. منتظر باگ و بازنشانی باشید.
-- **حریم خصوصی هنوز در دست کار است.** به‌روزرسانی‌های مدل امروز عمومی‌اند؛ رمزنگاری و حریم خصوصی تفاضلی به‌صورت علنی در حال طراحی‌اند.
-- **گام بعدی:** یک گروه فقط با دعوت، سپس یک شبکهٔ آزمایشی عمومی، سپس شبکهٔ اصلی.
-
-**به نخستین گروه بپیوندید.** پس از راه‌اندازی DevNet 2.0، حدود ده اعتبارسنج را دعوت می‌کنیم تا شبکه را با ما اجرا کنند. یکی از این جایگاه‌ها را می‌خواهید؟ [در issue گروه به ما بگویید](https://github.com/InfiniteZeroFoundation/DevNet/issues/423).
-
-## شروع کنید
+## مشارکت کنید
 
 <table>
-<tr>
-<td width="33%" valign="top"><b>استفاده کنید</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">یک نود اجرا کنید</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">یک مدل آموزش دهید</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">یک برنامه را متصل کنید</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">یک جامعه بیاورید</a></td>
-<td width="33%" valign="top"><b>بیاموزید</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/White-Paper">وایت‌پیپر</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">مستندات</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">نقشهٔ راه</a></td>
-<td width="33%" valign="top"><b>بپیوندید</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">کارهای مناسب برای شروع</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">راهنمای مشارکت</a><br>
-<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">گفت‌وگوها</a><br>
-<a href="https://giveth.io/project/infinitezero-network">حمایت در Giveth</a></td>
-</tr>
+<tbody><tr>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md"><b>روی دستگاه خودتان آموزش دهید</b></a><br>به سپرده نیازی نیست.</td>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation"><b>یک اعتبارسنج اجرا کنید</b></a><br>حسابرسان و تجمیع‌کنندگان سپرده می‌گذارند و اگر تقلب کنند ممکن است آن را از دست بدهند.</td>
+</tr></tbody>
+<tbody><tr>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/issues/423"><b>یک مدل را آغاز کنید</b></a><br>درخواست دهید که به گروه نخست بپیوندید.</td>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md"><b>در کد مشارکت کنید</b></a><br>راهنمای مشارکت را بخوانید.</td>
+</tr></tbody>
 </table>
 
-<p>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="مشارکت‌کنندگان" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="کارهای مناسب برای شروع" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="آخرین کامیت" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
-</p>
+[چه&nbsp;چیزی&nbsp;را&nbsp;می‌توان&nbsp;آموزش&nbsp;داد](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md) · [یک&nbsp;برنامه&nbsp;را&nbsp;وصل&nbsp;کنید](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md) · [جامعهٔ&nbsp;خود&nbsp;را&nbsp;بیاورید](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md) · [گفت‌وگوها](https://github.com/InfiniteZeroFoundation/DevNet/discussions) · [Giveth](https://giveth.io/project/infinitezero-network)
 
 ## چه کسانی آن را می‌سازند
 
-جامعه‌ای باز از پژوهشگران و توسعه‌دهندگان در چهار قاره. Abraham Nash [وایت‌پیپر](https://github.com/InfiniteZeroFoundation/White-Paper) را در دوران دکترای علوم کامپیوتر خود در دانشگاه آکسفورد نوشت.
+یک [جامعهٔ باز](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) در چهار قاره. Abraham Nash [وایت‌پیپر](https://github.com/InfiniteZeroFoundation/White-Paper) را در دوران دکترای علوم کامپیوتر خود در دانشگاه آکسفورد نوشت.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>
@@ -91,9 +119,7 @@
   <a href="https://github.com/0xzoz"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/0xzoz.png" width="64" height="64" alt="0xzoz" /></a>
 </p>
 
-<sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
-
-<p align="right">
+<p>
 <a href="https://www.edgecity.live"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-dark.png"><img alt="Edge City" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
 <a href="https://www.cosmos-institute.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-dark.png"><img alt="Cosmos Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
 <a href="https://foresight.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/foresight-institute-row-dark.png"><img alt="Foresight Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/foresight-institute-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
@@ -103,6 +129,13 @@
 
 <sub><b>با حمایت:</b> <a href="https://www.edgecity.live">Edge&nbsp;City</a> (SHIFT&nbsp;Grants) و Cosmos&nbsp;Institute · <b>عضو:</b> Foresight AI&nbsp;Node · <b>معرفی‌شده در:</b> Berkeley RDI&nbsp;Summit و DRC</sub>
 
-سپاسگزاریم.
+<details>
+<summary>به زبان‌های دیگر بخوانید</summary>
 
-<sub>نام پیشین InfiniteZero، DIN بود؛ این نام هنوز در کد دیده می‌شود. تماس: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
+
+</details>
+
+<sub>نام پیشین آن DIN بود. در کد، شرکت‌کنندگان «clients» نامیده می‌شوند. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+
+</div>

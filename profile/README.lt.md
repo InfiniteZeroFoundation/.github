@@ -1,83 +1,105 @@
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
-  <img alt="InfiniteZero: atneškite DI prie duomenų, o ne duomenis prie DI. Atviras federacinio mokymosi protokolas, koordinuojamas išmaniųjų sutarčių Ethereum tinkle." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/hero-dark.svg">
+  <img alt="Infinitezero: DI keliauja pas duomenis, o ne duomenys pas DI." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/hero-light.svg" width="100%">
 </picture>
+</p>
+
 <sub>Šis puslapis išverstas iš <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">anglų kalbos versijos</a> padedant dirbtiniam intelektui. Gimtakalbių pataisymai laukiami.</sub>
 
-<p align="center">
-<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Išbandykite DevNet</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Prisidėkite</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">Prisijunkite prie pokalbio</a> · <a href="https://giveth.io/project/infinitezero-network">Paremkite</a></b>
-</p>
+Infinitezero yra atvirojo kodo tinklas, kuriame žmonės kartu moko DI, kiekvienas naudodamas savo duomenis. Niekam nereikia jų atiduoti.
 
-<p align="center">
-<img alt="Sukurta Ethereum pagrindu" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
-<img alt="Licencija: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
-<img alt="Kuria bendruomenės nariai 4 žemynuose" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
-</p>
-
-> Internetas dalijosi informacija.\
-> Atvirasis kodas dalijosi kodu.\
-> **InfiniteZero dalijasi mokymusi, o ne duomenimis.**
-
-<details>
-<summary>Skaityti kitomis kalbomis</summary>
-
-[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
-
-</details>
+**[Svetainė](https://infinitezero.network)** &nbsp;·&nbsp; **[Pradėkite](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md)** &nbsp;·&nbsp; **[Dokumentacija](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/README.md)** &nbsp;·&nbsp; **[Baltoji&nbsp;knyga](https://github.com/InfiniteZeroFoundation/White-Paper)** &nbsp;·&nbsp; **[Pirmosios&nbsp;užduotys](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)**
 
 ## Kaip tai veikia
 
+Tarkime, grupė žmonių nori DI, kuris skaitytų rankraštį, bet niekas nenori atiduoti savo užrašų.
+
+1. **Pradžia.** Modelio savininkas paskelbia pradinį modelį ir atidaro raundą.
+2. **Mokymas.** Kiekvieno žmogaus kompiuteris tobulina jį naudodamas jo paties užrašus. Užrašai lieka ten, o siunčiamas tik modelio atnaujinimas.
+3. **Tikrinimas.** Auditoriai išbando kiekvieną atnaujinimą ir atmeta tuos, kurie nepraeina patikros.
+4. **Sujungimas.** Agregatoriai sujungia likusius į naują bendrą modelį, paruoštą kitam raundui.
+
+Galiausiai grupė turi kartu sukurtą modelį, o kiekvienas užrašas tebėra ten, kur buvo.
+
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
-  <img alt="Kaip vyksta mokymo raundas: modelio savininkas atidaro raundą, klientai moko modelį savo duomenimis ir siunčia modelio atnaujinimus, auditoriai įvertina kiekvieną atnaujinimą, agregatoriai sujungia patvirtintus atnaujinimus į bendrą modelį, kuris grąžinamas klientams kitam raundui. Išmaniosios sutartys Ethereum tinkle saugo užstatus ir fiksuoja kiekvieną raundą." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-dark.svg">
+  <img alt="Vienas raundas, pavaizduotas kaip apskritimas su keturiais sunumeruotais žingsniais. 1, Pradžia: modelio savininkas atidaro raundą. 2, Mokymas: dalyviai moko modelį su savo duomenimis. 3, Tikrinimas: auditoriai įvertina kiekvieną atnaujinimą. 4, Sujungimas: agregatoriai sujungia tuos, kurie praėjo patikrą. Kiekvienas raundas įrašomas viešai." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-light.svg" width="430">
 </picture>
 </p>
 
-- **Mokymas vyksta ten, kur yra duomenys.** Įrenginį palieka tik modelio atnaujinimai; neapdoroti duomenys – niekada.
-- **Nėra vieno rezultatų sargo.** Užstatą įnešę validatoriai tikrina ir sujungia kiekvieną atnaujinimą, o sukčiaujantys validatoriai gali prarasti savo užstatą.
-- **Viešas įrašas.** Kodas ir kiekvieno raundo įrašas blokų grandinėje prieinami visiems.
+Modelio savininkas atidaro ir uždaro kiekvieną žingsnį. Išmaniosios sutartys užtikrina taisyklių laikymąsi ir įrašo kiekvieną raundą viešoje blokų grandinėje. Kol kas modelio atnaujinimai yra vieši.
+
+**Dabar įsivaizduokite tūkstančius tokių ratų visame pasaulyje.** Nešiojamasis kompiuteris Lagose, traktorius Argentinoje, klasė Karačyje, dulkių siurblys robotas Toronte. Kiekvienas šiek tiek išmoktų ten, kur yra, ir perduotų tai toliau.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/world-dark.svg">
+  <img alt="Gaublys, nusėtas daugybe mažų apskritimų; kiekvienas žymi vieną mokymo raundą, juos jungia blankios linijos. Centre nėra jokio apskritimo. Paveikslas rodo, kur tinklas juda, o ne kas jį šiandien valdo." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/world-light.svg" width="480">
+</picture>
+</p>
+
+Apie internetą negalvojate. Jis tiesiog yra, fone. Siekiame, kad toks būtų ir mokymasis, visur, kur žmonės nuspręs prisijungti. Šiandien tai nedidelis bandomasis tinklas, kurio raundai atidaromi rankiniu būdu.
+
+**Kūrėjams:** tas pats raundas `dincli` kūrimo versijoje. Ranka rašyti skaitmenys (MNIST) yra nuo pradžios iki galo išbandytas pavyzdys.
+
+| Žingsnis | Kas | Komanda | Kas siunčiama |
+|:--|:--|:--|:--|
+| **Mokymas** | Dalyvis | `dincli client train-lms` | Kol kas nieko |
+| **Siuntimas** | Dalyvis | `dincli client submit-lm` | Atnaujinimas į IPFS, jo turinio ID į blokų grandinę |
+| **Tikrinimas** | Auditorius | `dincli auditor lms-evaluation evaluate` | Užantspauduotas įvertinimas, atskleidžiamas vėliau |
+| **Sujungimas** | Agregatorius | `dincli aggregator aggregate-t1`, tada `aggregate-t2` | Sujungtas modelis į IPFS, užantspauduotas turinio ID į blokų grandinę |
+
+Kiekvienai komandai reikia ir modelio ID. Tikrinimas ir Sujungimas įrašo rezultatus blokų grandinėje tik tada, kai pridedate `--submit`. Žr. [nuoseklų vadovą](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md).
+
+## Iš ko tai sukurta
+
+| Dalis | Ką ji daro |
+|:--|:--|
+| **Sutartys** | Solidity, išbandytos su Foundry. Užstatai, auditas, agregavimas ir mokesčiai. |
+| **`dincli`** | Python komandinės eilutės įrankis kiekvienam vaidmeniui tinkle. |
+| **Modelio paslaugos** | Naudokite savo Python kodą mokymui, vertinimui ir agregavimui. |
+| **IPFS** | Saugo modelius ir atnaujinimus. Blokų grandinė įrašo jų turinio ID. |
+
+## Greitas startas
+
+Reikia Python 3.12 arba naujesnės versijos.
+
+```bash
+git clone https://github.com/InfiniteZeroFoundation/DevNet
+cd DevNet
+pip install -e .
+dincli --help
+```
+
+Taip įdiegiama kūrimo versija. Norėdami prisijungti prie veikiančio bandomojo tinklo, vadovaukitės [Pradėkite](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md). Norėdami dirbti su sutartimis, žr. [kūrimo aplinkos paruošimą](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/DEVELOPMENT_SETUP.md).
 
 ## Kur esame šiandien
 
-> **Vyksta mūsų pirmasis DevNet 2.0 raundas.** 2026 m. gruodį devyni agregatoriai, devyni auditoriai ir devyni klientai, veikiantys pačių bendruomenės narių kompiuteriuose, įskaitant Raspberry Pi 5, pradėjo kartu mokyti bendrą modelį. Pirmieji vietiniai modeliai pasiekė nuo 92 iki 95 % rezultatą.
+- **Veikia:** bandomasis tinklas, Optimism Sepolia, tik su bandomaisiais žetonais. Tikėkitės klaidų ir atstatymų.
+- **Vyksta:** pirmasis kitos versijos raundas, prisidedančiųjų kompiuteriuose nuo 2026 m. gruodžio.
+- **Dar neprivatu:** modelio atnaujinimai šiandien yra vieši. Šifravimas ir diferencinis privatumas dar projektuojami.
+- **Toliau:** maždaug dešimties validatorių grupė tik su kvietimais, tada viešas bandomasis tinklas, tada pagrindinis tinklas (mainnet). [Veiksmų planas](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)
 
-- **DevNet 1.0 veikia** Optimism Sepolia bandomajame tinkle, tik su bandomaisiais žetonais. Tikėkitės klaidų ir atstatymų.
-- **Privatumas dar kuriamas.** Šiuo metu modelio atnaujinimai yra vieši; šifravimas ir diferencinis privatumas projektuojami atvirai.
-- **Toliau:** grupė tik su kvietimais, tada viešas bandomasis tinklas, tada pagrindinis tinklas (mainnet).
-
-**Prisijunkite prie pirmosios grupės.** Kai DevNet 2.0 bus paleistas, pakviesime apie dešimt validatorių kartu su mumis palaikyti tinklą. Norite vienos iš vietų? [Parašykite mums grupės užklausoje (issue)](https://github.com/InfiniteZeroFoundation/DevNet/issues/423).
-
-## Pradėkite
+## Dalyvaukite
 
 <table>
-<tr>
-<td width="33%" valign="top"><b>Naudokite</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">Paleiskite mazgą</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">Apmokykite modelį</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">Prijunkite programėlę</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">Atveskite bendruomenę</a></td>
-<td width="33%" valign="top"><b>Susipažinkite</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/White-Paper">Baltoji knyga (white paper)</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">Dokumentacija</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">Veiksmų planas</a></td>
-<td width="33%" valign="top"><b>Prisijunkite</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Užduotys pradedantiesiems</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">Prisidėjimo vadovas</a><br>
-<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">Diskusijos</a><br>
-<a href="https://giveth.io/project/infinitezero-network">Paremkite per Giveth</a></td>
-</tr>
+<tbody><tr>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md"><b>Mokykite savo kompiuteryje</b></a><br>Užstato nereikia.</td>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation"><b>Paleiskite validatorių</b></a><br>Auditoriai ir agregatoriai įneša užstatą ir gali jo netekti, jei sukčiauja.</td>
+</tr></tbody>
+<tbody><tr>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/issues/423"><b>Pradėkite modelį</b></a><br>Paprašykite prisijungti prie pirmosios grupės.</td>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md"><b>Prisidėkite kodu</b></a><br>Perskaitykite prisidėjimo vadovą.</td>
+</tr></tbody>
 </table>
 
-<p>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="Prisidėję nariai" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="Užduotys pradedantiesiems" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="Paskutinis pakeitimas" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
-</p>
+[Ką&nbsp;galima&nbsp;mokyti](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md) · [Prijunkite&nbsp;programą](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md) · [Atsiveskite&nbsp;bendruomenę](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md) · [Diskusijos](https://github.com/InfiniteZeroFoundation/DevNet/discussions) · [Giveth](https://giveth.io/project/infinitezero-network)
 
 ## Kas tai kuria
 
-Atvira tyrėjų ir kūrėjų bendruomenė keturiuose žemynuose. Abraham Nash parašė [baltąją knygą (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) studijuodamas informatikos doktorantūroje Oksfordo universitete.
+[Atvira bendruomenė](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) keturiuose žemynuose. Abraham Nash parašė [baltąją knygą (white paper)](https://github.com/InfiniteZeroFoundation/White-Paper) studijuodamas informatikos doktorantūroje Oksfordo universitete.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>
@@ -91,8 +113,6 @@ Atvira tyrėjų ir kūrėjų bendruomenė keturiuose žemynuose. Abraham Nash pa
   <a href="https://github.com/0xzoz"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/0xzoz.png" width="64" height="64" alt="0xzoz" /></a>
 </p>
 
-<sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
-
 <p>
 <a href="https://www.edgecity.live"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-dark.png"><img alt="Edge City" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
 <a href="https://www.cosmos-institute.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-dark.png"><img alt="Cosmos Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
@@ -103,6 +123,11 @@ Atvira tyrėjų ir kūrėjų bendruomenė keturiuose žemynuose. Abraham Nash pa
 
 <sub><b>Remia:</b> <a href="https://www.edgecity.live">Edge&nbsp;City</a> (SHIFT&nbsp;Grants) ir Cosmos&nbsp;Institute · <b>Narystė:</b> Foresight AI&nbsp;Node · <b>Projektą pristatė:</b> Berkeley RDI&nbsp;Summit ir DRC</sub>
 
-Ačiū.
+<details>
+<summary>Skaityti kitomis kalbomis</summary>
 
-<sub>Anksčiau InfiniteZero vadinosi DIN; šis pavadinimas vis dar pasitaiko kode. Kontaktai: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [ქართული](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ka.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
+
+</details>
+
+<sub>Anksčiau vadinosi DIN. Kode dalyviai vadinami „clients“. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>

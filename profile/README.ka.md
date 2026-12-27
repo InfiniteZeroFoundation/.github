@@ -1,83 +1,105 @@
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-dark.svg">
-  <img alt="InfiniteZero: მიიტანეთ AI მონაცემებთან და არა მონაცემები AI-სთან. ღია პროტოკოლი ფედერაციული სწავლებისთვის, რომელსაც Ethereum-ზე განთავსებული სმარტ-კონტრაქტები კოორდინირებს." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/hero-dark.svg">
+  <img alt="Infinitezero: AI მიდის მონაცემებთან და არა მონაცემები AI-სთან." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/hero-light.svg" width="100%">
 </picture>
+</p>
+
 <sub>ეს გვერდი <a href="https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md">ინგლისური ვერსიიდან</a> AI-ის დახმარებით ითარგმნა. მშობლიურ ენაზე მოლაპარაკეთა შესწორებები მისასალმებელია.</sub>
 
-<p align="center">
-<b><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">სცადეთ DevNet</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">შეიტანეთ წვლილი</a> · <a href="https://t.me/+h46VS3AnO384ZGI8">შემოუერთდით ჩატს</a> · <a href="https://giveth.io/project/infinitezero-network">მხარდაჭერა</a></b>
-</p>
+Infinitezero არის ღია კოდის ქსელი, სადაც ადამიანები ერთად წვრთნიან AI-ს, თითოეული საკუთარი მონაცემებით. მათი გადაცემა არავის უწევს.
 
-<p align="center">
-<img alt="აგებულია Ethereum-ზე" src="https://img.shields.io/badge/Built%20on-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white">
-<img alt="ლიცენზია: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat">
-<img alt="შექმნილია 4 კონტინენტის კონტრიბუტორების მიერ" src="https://img.shields.io/badge/Built%20by-contributors%20on%204%20continents-2E7D32?style=flat">
-</p>
-
-> ინტერნეტმა ინფორმაცია გააზიარა.\
-> ღია წყარომ კოდი გააზიარა.\
-> **InfiniteZero აზიარებს სწავლებას და არა მონაცემებს.**
-
-<details>
-<summary>წაიკითხეთ სხვა ენებზე</summary>
-
-[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
-
-</details>
+**[ვებგვერდი](https://infinitezero.network)** &nbsp;·&nbsp; **[დაწყება](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md)** &nbsp;·&nbsp; **[დოკუმენტაცია](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/README.md)** &nbsp;·&nbsp; **[თეთრი&nbsp;წიგნი](https://github.com/InfiniteZeroFoundation/White-Paper)** &nbsp;·&nbsp; **[ამოცანები&nbsp;დამწყებთათვის](https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)**
 
 ## როგორ მუშაობს
 
+ვთქვათ, ადამიანთა ჯგუფს სურს AI, რომელიც ხელნაწერს კითხულობს, მაგრამ საკუთარი ჩანაწერების გადაცემა არავის უნდა.
+
+1. **დაწყება.** მოდელის მფლობელი აქვეყნებს საწყის მოდელს და ხსნის რაუნდს.
+2. **წვრთნა.** თითოეული ადამიანის კომპიუტერი მოდელს მისივე ჩანაწერებით აუმჯობესებს. ჩანაწერები ადგილზე რჩება და იგზავნება მხოლოდ მოდელის განახლება.
+3. **შემოწმება.** აუდიტორები ამოწმებენ თითოეულ განახლებას და გამორიცხავენ მათ, რომლებიც შემოწმებას ვერ გადის.
+4. **გაერთიანება.** აგრეგატორები დანარჩენებს ახალ საერთო მოდელად აერთიანებენ, რომელიც მზადაა შემდეგი რაუნდისთვის.
+
+საბოლოოდ ჯგუფს აქვს ერთად შექმნილი მოდელი, ხოლო ყოველი ჩანაწერი ისევ იქ არის, სადაც იყო.
+
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-dark.svg">
-  <img alt="როგორ მიმდინარეობს სწავლების რაუნდი: მოდელის მფლობელი ხსნის რაუნდს, კლიენტები მოდელს საკუთარ მონაცემებზე წვრთნიან და მოდელის განახლებებს აგზავნიან, აუდიტორები თითოეულ განახლებას აფასებენ, აგრეგატორები დამტკიცებულ განახლებებს საერთო მოდელში აერთიანებენ, რომელიც შემდეგი რაუნდისთვის კლიენტებს უბრუნდება. Ethereum-ზე განთავსებული სმარტ-კონტრაქტები სტეიკებს ინახავენ და თითოეულ რაუნდს აღრიცხავენ." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/loop-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-dark.svg">
+  <img alt="ერთი რაუნდი, გამოსახული წრედ ოთხი დანომრილი ნაბიჯით. 1, დაწყება: მოდელის მფლობელი ხსნის რაუნდს. 2, წვრთნა: მონაწილეები წვრთნიან საკუთარი მონაცემებით. 3, შემოწმება: აუდიტორები აფასებენ თითოეულ განახლებას. 4, გაერთიანება: აგრეგატორები აერთიანებენ მათ, რომლებმაც შემოწმება გაიარა. ყოველი რაუნდი საჯაროდ აღირიცხება." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/round-light.svg" width="430">
 </picture>
 </p>
 
-- **სწავლება იქ მიმდინარეობს, სადაც მონაცემებია.** მოწყობილობას მხოლოდ მოდელის განახლებები ტოვებს; ნედლი მონაცემები — არასოდეს.
-- **შედეგებს ერთი მეკარე არ აკონტროლებს.** სტეიკის მქონე ვალიდატორები ამოწმებენ და აერთიანებენ ყველა განახლებას, ხოლო თაღლითმა ვალიდატორებმა შეიძლება თავიანთი სტეიკი დაკარგონ.
-- **საჯარო ჩანაწერი.** კოდი და თითოეული რაუნდის ონ-ჩეინ ჩანაწერი ყველასთვის ღიაა.
+მოდელის მფლობელი ხსნის და ხურავს თითოეულ ნაბიჯს. სმარტ კონტრაქტები უზრუნველყოფს წესების დაცვას და ყოველ რაუნდს საჯარო ბლოკჩეინზე აღრიცხავს. მოდელის განახლებები ჯერჯერობით საჯაროა.
+
+**ახლა წარმოიდგინეთ ათასობით ასეთი წრე მთელ მსოფლიოში.** ლეპტოპი ლაგოსში, ტრაქტორი არგენტინაში, საკლასო ოთახი კარაჩიში, რობოტი მტვერსასრუტი ტორონტოში. თითოეული ცოტას ისწავლიდა იქ, სადაც არის, და ნასწავლს სხვებს გადასცემდა.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/world-dark.svg">
+  <img alt="გლობუსი მრავალი პატარა წრით, რომელთაგან თითოეული წვრთნის ერთ რაუნდს აღნიშნავს და რომლებიც მკრთალი ხაზებითაა შეერთებული. ცენტრში წრე არ არის. სურათი აჩვენებს, საით მიდის ქსელი, და არა იმას, ვინ მართავს მას დღეს." src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/world-light.svg" width="480">
+</picture>
+</p>
+
+ინტერნეტზე არ ფიქრობთ. ის უბრალოდ არსებობს, ფონად. ჩვენ ვმუშაობთ, რომ სწავლაც ასეთი გახდეს ყველგან, სადაც ადამიანები შემოერთებას გადაწყვეტენ. დღეს ეს მცირე სატესტო ქსელია, რომლის რაუნდებიც ხელით იხსნება.
+
+**დეველოპერებისთვის:** იგივე რაუნდი `dincli`-ის სამუშაო (development) ვერსიაში. ხელნაწერი ციფრები (MNIST) არის მაგალითი, რომელიც თავიდან ბოლომდე შემოწმებულია.
+
+| ნაბიჯი | ვინ | ბრძანება | რა იგზავნება |
+|:--|:--|:--|:--|
+| **წვრთნა** | მონაწილე | `dincli client train-lms` | ჯერ არაფერი |
+| **გაგზავნა** | მონაწილე | `dincli client submit-lm` | განახლება IPFS-ზე, მისი შიგთავსის ID ბლოკჩეინზე |
+| **შემოწმება** | აუდიტორი | `dincli auditor lms-evaluation evaluate` | დალუქული ქულა, რომელიც მოგვიანებით გამჟღავნდება |
+| **გაერთიანება** | აგრეგატორი | `dincli aggregator aggregate-t1`, შემდეგ `aggregate-t2` | გაერთიანებული მოდელი IPFS-ზე, დალუქული შიგთავსის ID ბლოკჩეინზე |
+
+თითოეულ ბრძანებას მოდელის ID-იც სჭირდება. „შემოწმება“ და „გაერთიანება“ შედეგებს ბლოკჩეინზე მხოლოდ მაშინ აღრიცხავს, როცა `--submit`-ს დაამატებთ. იხილეთ [ნაბიჯ-ნაბიჯ სახელმძღვანელო](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md).
+
+## რითია აგებული
+
+| ნაწილი | რას აკეთებს |
+|:--|:--|
+| **კონტრაქტები** | Solidity, შემოწმებული Foundry-ით. სტეიკინგი, აუდიტი, აგრეგაცია და საკომისიოები. |
+| **`dincli`** | Python-ის ბრძანების ხაზის ხელსაწყო ქსელის ყველა როლისთვის. |
+| **მოდელის სერვისები** | გამოიყენეთ საკუთარი Python კოდი წვრთნისთვის, შეფასებისთვის და აგრეგაციისთვის. |
+| **IPFS** | ინახავს მოდელებსა და განახლებებს. ბლოკჩეინი მათი შიგთავსის ID-ებს აღრიცხავს. |
+
+## სწრაფი დაწყება
+
+გჭირდებათ Python 3.12 ან უფრო ახალი.
+
+```bash
+git clone https://github.com/InfiniteZeroFoundation/DevNet
+cd DevNet
+pip install -e .
+dincli --help
+```
+
+ეს აყენებს სამუშაო (development) ვერსიას. მოქმედ სატესტო ქსელში შესაერთებლად მიჰყევით გვერდს [დაწყება](https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md). კონტრაქტებზე სამუშაოდ იხილეთ [დეველოპმენტის გარემოს გამართვა](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/DEVELOPMENT_SETUP.md).
 
 ## სად ვართ დღეს
 
-> **ჩვენი პირველი DevNet 2.0 რაუნდი მიმდინარეობს.** 2026 წლის დეკემბერში ცხრა აგრეგატორმა, ცხრა აუდიტორმა და ცხრა კლიენტმა, რომლებიც კონტრიბუტორების საკუთარ მანქანებზე, მათ შორის Raspberry Pi 5-ზე, მუშაობენ, ერთად დაიწყეს საერთო მოდელის წვრთნა. ადრეულმა ლოკალურმა მოდელებმა 92-დან 95%-მდე შედეგი აჩვენეს.
+- **მუშაობს:** სატესტო ქსელი Optimism Sepolia-ზე, მხოლოდ სატესტო ტოკენებით. მოელოდეთ ხარვეზებსა და გადატვირთვებს.
+- **მიმდინარეობს:** შემდეგი ვერსიის პირველი რაუნდი, კონტრიბუტორების საკუთარ კომპიუტერებზე 2026 წლის დეკემბრიდან.
+- **ჯერ არ არის კონფიდენციალური:** მოდელის განახლებები დღეს საჯაროა. დაშიფვრა და დიფერენციალური კონფიდენციალურობა ჯერ პროექტდება.
+- **შემდეგი ნაბიჯი:** დაახლოებით ათი ვალიდატორის ჯგუფი, მხოლოდ მოწვევით, შემდეგ საჯარო ტესტნეტი, შემდეგ მეინნეტი. [გეგმა](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md)
 
-- **DevNet 1.0 მუშაობს** Optimism Sepolia-ს სატესტო ქსელში, მხოლოდ სატესტო ტოკენებით. მოელოდეთ ხარვეზებსა და გადატვირთვებს.
-- **კონფიდენციალურობაზე მუშაობა ჯერ კიდევ მიმდინარეობს.** მოდელის განახლებები დღეს საჯაროა; დაშიფვრა და დიფერენციალური კონფიდენციალურობა ღიად პროექტდება.
-- **შემდეგი ნაბიჯი:** მხოლოდ მოწვევით შექმნილი ჯგუფი, შემდეგ საჯარო ტესტნეტი, შემდეგ მეინნეტი.
-
-**შემოუერთდით პირველ ჯგუფს.** DevNet 2.0-ის გაშვების შემდეგ დაახლოებით ათ ვალიდატორს მოვიწვევთ, რომ ჩვენთან ერთად მართონ ქსელი. გსურთ ერთ-ერთი ადგილი? [გვითხარით ჯგუფის issue-ში](https://github.com/InfiniteZeroFoundation/DevNet/issues/423).
-
-## დაწყება
+## შემოგვიერთდით
 
 <table>
-<tr>
-<td width="33%" valign="top"><b>გამოიყენეთ</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md">გაუშვით კვანძი</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md">გაწვრთენით მოდელი</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md">დააკავშირეთ აპლიკაცია</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md">მოიყვანეთ საზოგადოება</a></td>
-<td width="33%" valign="top"><b>შეისწავლეთ</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/White-Paper">თეთრი წიგნი</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation">დოკუმენტაცია</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/ROADMAP.md">საგზაო რუკა</a></td>
-<td width="33%" valign="top"><b>შემოგვიერთდით</b><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">ამოცანები დამწყებთათვის</a><br>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md">წვლილის შეტანის სახელმძღვანელო</a><br>
-<a href="https://t.me/+h46VS3AnO384ZGI8">Telegram</a> · <a href="https://signal.group/#CjQKICVqJ0Ri3KGCZOsf8A3dhmg8GC_vc1MBmBrq0JV7lIr6EhBCOwElVHvE0swjO8kSk7ky">Signal</a> · <a href="https://github.com/InfiniteZeroFoundation/DevNet/discussions">დისკუსიები</a><br>
-<a href="https://giveth.io/project/infinitezero-network">მხარდაჭერა Giveth-ზე</a></td>
-</tr>
+<tbody><tr>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/main/Documentation/GettingStarted.md"><b>გაწვრთენით საკუთარ კომპიუტერზე</b></a><br>დეპოზიტი საჭირო არ არის.</td>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation"><b>გაუშვით ვალიდატორი</b></a><br>აუდიტორებს და აგრეგატორებს შეაქვთ დეპოზიტი და თაღლითობის შემთხვევაში შეიძლება დაკარგონ.</td>
+</tr></tbody>
+<tbody><tr>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/issues/423"><b>დაიწყეთ მოდელი</b></a><br>მოითხოვეთ პირველ ჯგუფში გაწევრიანება.</td>
+<td width="50%" valign="top"><a href="https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Developer/CONTRIBUTING.md"><b>შემოიტანეთ კოდი</b></a><br>წაიკითხეთ კონტრიბუტორის სახელმძღვანელო.</td>
+</tr></tbody>
 </table>
 
-<p>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors"><img alt="კონტრიბუტორები" src="https://img.shields.io/github/contributors/InfiniteZeroFoundation/DevNet?style=flat&label=contributors"></a>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="ამოცანები დამწყებთათვის" src="https://img.shields.io/github/issues/InfiniteZeroFoundation/DevNet/good%20first%20issue?style=flat&label=good%20first%20issues"></a>
-<a href="https://github.com/InfiniteZeroFoundation/DevNet/commits/develop"><img alt="ბოლო კომიტი" src="https://img.shields.io/github/last-commit/InfiniteZeroFoundation/DevNet/develop?style=flat&label=last%20commit"></a>
-</p>
+[რისი&nbsp;გაწვრთნა&nbsp;შეიძლება](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/what-can-be-trained.md) · [აპლიკაციის&nbsp;დაკავშირება](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/guides/client-onboarding.md) · [თქვენი&nbsp;საზოგადოების&nbsp;მოყვანა](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/partner-introduction.md) · [დისკუსიები](https://github.com/InfiniteZeroFoundation/DevNet/discussions) · [Giveth](https://giveth.io/project/infinitezero-network)
 
 ## ვინ ქმნის
 
-მკვლევრებისა და დეველოპერების ღია საზოგადოება ოთხ კონტინენტზე. Abraham Nash-მა [თეთრი წიგნი](https://github.com/InfiniteZeroFoundation/White-Paper) ოქსფორდის უნივერსიტეტში კომპიუტერულ მეცნიერებებში დოქტორანტურაში სწავლისას დაწერა.
+[ღია საზოგადოება](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) ოთხ კონტინენტზე. Abraham Nash-მა [თეთრი წიგნი](https://github.com/InfiniteZeroFoundation/White-Paper) ოქსფორდის უნივერსიტეტში კომპიუტერულ მეცნიერებებში დოქტორანტურაში სწავლისას დაწერა.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>
@@ -91,8 +113,6 @@
   <a href="https://github.com/0xzoz"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/0xzoz.png" width="64" height="64" alt="0xzoz" /></a>
 </p>
 
-<sub><a href="https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors">All contributors →</a></sub>
-
 <p>
 <a href="https://www.edgecity.live"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-dark.png"><img alt="Edge City" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/edge-city-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
 <a href="https://www.cosmos-institute.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-dark.png"><img alt="Cosmos Institute" src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/assets/supporters/cosmos-institute-row-light.png" height="52" align="absmiddle"></picture></a>&nbsp;&nbsp;&emsp;&emsp;
@@ -103,6 +123,11 @@
 
 <sub><b>მხარდამჭერები:</b> <a href="https://www.edgecity.live">Edge&nbsp;City</a> (SHIFT&nbsp;Grants) და Cosmos&nbsp;Institute · <b>წევრობა:</b> Foresight AI&nbsp;Node · <b>პროექტი წარმოადგინეს:</b> Berkeley RDI&nbsp;Summit და DRC</sub>
 
-გმადლობთ.
+<details>
+<summary>წაიკითხეთ სხვა ენებზე</summary>
 
-<sub>InfiniteZero-ს ადრე DIN ერქვა; ეს სახელი კოდში ჯერ კიდევ გვხვდება. კონტაქტი: [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
+[English](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.md) · [العربية](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ar.md) · [Deutsch](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.de.md) · [Español](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.es.md) · [Eesti](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.et.md) · [فارسی](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fa.md) · [Suomi](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fi.md) · [Français](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.fr.md) · [हिन्दी](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.hi.md) · [Íslenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.is.md) · [Italiano](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.it.md) · [日本語](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ja.md) · [Lietuvių](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lt.md) · [Latviešu](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.lv.md) · [Norsk](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.no.md) · [Polski](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pl.md) · [Português](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.pt.md) · [Русский](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ru.md) · [Српски](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.rs.md) · [संस्कृतम्](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sa.md) · [Svenska](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sv.md) · [Kiswahili](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.sw.md) · [اردو](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.ur.md) · [Tiếng Việt](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.vi.md) · [中文](https://github.com/InfiniteZeroFoundation/.github/blob/main/profile/README.zh.md)
+
+</details>
+
+<sub>ადრე ერქვა DIN. კოდში მონაწილეებს „clients“ ეწოდებათ. [abrahamnash@protonmail.com](mailto:abrahamnash@protonmail.com) · Apache-2.0</sub>
