@@ -97,7 +97,7 @@ This installs the development version. To join the live test network, follow [Ge
 
 ## Who builds it
 
-An [open community](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) on four continents, founded at the University of&nbsp;Oxford.
+An [open community](https://github.com/InfiniteZeroFoundation/DevNet/graphs/contributors) on four continents. Abraham Nash started it and wrote the [white paper](https://github.com/InfiniteZeroFoundation/White-Paper) while doing his PhD in computer science at the University of&nbsp;Oxford.
 
 <p>
   <a href="https://github.com/umeradl"><img src="https://raw.githubusercontent.com/InfiniteZeroFoundation/.github/main/profile/avatars/umeradl.png" width="64" height="64" alt="umeradl" /></a>
