@@ -53,7 +53,7 @@
 | **جانچ** | آڈیٹر | `dincli auditor lms-evaluation evaluate` | ایک مہر بند اسکور، جو بعد میں ظاہر کیا جاتا ہے |
 | **یکجائی** | ایگریگیٹر | `dincli aggregator aggregate-t1`، پھر `aggregate-t2` | یکجا ماڈل IPFS پر، ایک مہر بند کانٹینٹ ID بلاک چین پر |
 
-ہر کمانڈ کو ماڈل کی ID بھی درکار ہے۔ جانچ اور یکجائی اپنے نتائج بلاک چین پر صرف اسی وقت درج کرتی ہیں جب آپ `--submit` شامل کریں۔ [مرحلہ وار گائیڈ](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md) دیکھیں۔
+ہر کمانڈ کو ماڈل کی ID بھی درکار ہے۔ جانچ اور یکجائی اپنے نتائج بلاک چین پر صرف اسی وقت درج کرتی ہیں جب آپ <code dir="ltr">--submit</code> شامل کریں۔ [مرحلہ وار گائیڈ](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md) دیکھیں۔
 
 ## یہ کس چیز سے بنا ہے
 

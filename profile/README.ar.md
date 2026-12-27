@@ -53,7 +53,7 @@
 | **الفحص** | مدقق | `dincli auditor lms-evaluation evaluate` | درجة مختومة يُكشف عنها لاحقًا |
 | **الدمج** | مجمّع | `dincli aggregator aggregate-t1`، ثم `aggregate-t2` | النموذج المدموج إلى IPFS، ومعرّف محتوى مختوم إلى سلسلة الكتل |
 
-يحتاج كل أمر أيضًا إلى معرّف النموذج. لا تُسجَّل نتائج الفحص والدمج على سلسلة الكتل إلا عند إضافة `--submit`. راجع [الدليل خطوة بخطوة](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md).
+يحتاج كل أمر أيضًا إلى معرّف النموذج. لا تُسجَّل نتائج الفحص والدمج على سلسلة الكتل إلا عند إضافة <code dir="ltr">--submit</code>. راجع [الدليل خطوة بخطوة](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md).
 
 ## بماذا بُنيت
 

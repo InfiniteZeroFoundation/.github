@@ -53,7 +53,7 @@
 | **بررسی** | حسابرس | `dincli auditor lms-evaluation evaluate` | امتیازی مهرشده که بعداً آشکار می‌شود |
 | **ترکیب** | تجمیع‌کننده | `dincli aggregator aggregate-t1`، سپس `aggregate-t2` | مدل ترکیب‌شده به IPFS، شناسهٔ محتوای مهرشده به بلاک‌چین |
 
-هر فرمان به شناسهٔ مدل هم نیاز دارد. «بررسی» و «ترکیب» فقط وقتی نتایج را روی بلاک‌چین ثبت می‌کنند که `--submit` را اضافه کنید. [راهنمای گام‌به‌گام](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md) را ببینید.
+هر فرمان به شناسهٔ مدل هم نیاز دارد. «بررسی» و «ترکیب» فقط وقتی نتایج را روی بلاک‌چین ثبت می‌کنند که <code dir="ltr">--submit</code> را اضافه کنید. [راهنمای گام‌به‌گام](https://github.com/InfiniteZeroFoundation/DevNet/blob/develop/Documentation/public/getting-started.md) را ببینید.
 
 ## با چه ساخته شده است
 
